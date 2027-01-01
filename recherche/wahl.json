@@ -163,6 +163,26 @@
 ]
 },
 {
+"u": "https://www.roemertherme.at/files/roemertherme/Headerbilder/03%20%281%29.jpg",
+"a": "Dame in der Sauna mit Aufgusskübel und Handtüchern",
+"w": "sauna",
+"g": [
+1920,
+460,
+538
+]
+},
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/social-1080/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1yb2VtZXJ0aGVybWUtYmFkZW4vTm9lQzI1X1dXXzI0Ml9Sb2VtZXJ0aGVybWUuanBn?v=1740995341&s=YRoR2ptMPWrFSxUNsk6RA2",
+"a": "og",
+"w": "home",
+"g": [
+1080,
+608,
+237
+]
+},
+{
 "u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1yb2VtZXJ0aGVybWUtYmFkZW4vTm9lQzI1X1dXXzI0Ml9Sb2VtZXJ0aGVybWUuanBn?v=1740995341&s=EjQVOtisSeBeFWammIQXlu",
 "a": "Römertherme Baden",
 "w": "home",
@@ -180,6 +200,16 @@
 1073,
 460,
 124
+]
+},
+{
+"u": "https://www.roemertherme.at/files/roemertherme/Headerbilder/02.jpg",
+"a": "Römertherme Innenbecken",
+"w": "home",
+"g": [
+1920,
+460,
+972
 ]
 }
 ],
@@ -3331,6 +3361,376 @@
 983,
 291
 ]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2Fsauna_test_769b9a2250.jpg&w=1080&q=65",
+"a": "Banner Hintergrundbild",
+"w": "sauna",
+"g": [
+983,
+983,
+111
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSauna_Ticket_Damenrunde_93702cc003.jpg&w=1080&q=80",
+"a": "Drei Damen liegen Rückwerts auf der Saunabank neben einander.",
+"w": "sauna",
+"g": [
+600,
+580,
+48
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSauna_Stubalmsauna_Panorama_5ba0c494d1.jpg&w=1920&q=80",
+"a": "Blick in die Stubalmsauna. Dame mit Handtuch steht neben Heizkessel und blickt aus der Fen",
+"w": "sauna",
+"g": [
+1476,
+1060,
+196
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSauna_Gmoaalmsauna_9f8a0dac91.jpg&w=1920&q=80",
+"a": "Blick in die Gmoaalmsauna. Zu sehen ist eine dreireihige Saunabank und der Heizkessel.",
+"w": "sauna",
+"g": [
+1107,
+795,
+210
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSauna_Zigoellerkogelsauna_661abf5f1d.jpg&w=1920&q=80",
+"a": "6 Damen im Handtuch sitzen nebeneinander aufgereiht auf der Saunabank und amüsieren sich.",
+"w": "sauna",
+"g": [
+1107,
+795,
+135
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSauna_Helarium_5f1ad4b807.jpg&w=1920&q=80",
+"a": "Dame mit Handtuch sitz mit ausgestreckten Beinen auf Saunabank.",
+"w": "sauna",
+"g": [
+1476,
+1060,
+89
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSauna_Dampfsauna_5b2f23380e.jpg&w=1920&q=80",
+"a": "Glaswand mit Dampf belegt auf der Spa Day steht.",
+"w": "sauna",
+"g": [
+1476,
+1060,
+124
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSauna_Sole_Dom_bf2242633d.jpg&w=1280&q=80",
+"a": "Blick in den Sole Dom. Zu sehen ist der Salzkristall in der Mitte und rund herum 9 Liegen.",
+"w": "sauna",
+"g": [
+738,
+530,
+79
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSauna_Infrarotkabine_133dce5a63.jpg&w=1920&q=80",
+"a": "Zwei Damen und ein Herr beim verweilen in den Liegestühlen. ",
+"w": "sauna",
+"g": [
+1107,
+795,
+51
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSauna_Tropenhoehle_b1b856197e.jpg&w=1280&q=80",
+"a": "Dame steht im Badeanzug unter der offenen Dusche im Tropenwald der Therme NOVA.",
+"w": "sauna",
+"g": [
+738,
+530,
+106
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSauna_Blick_Panoramasauna_ad040abcab.jpg&w=1280&q=80",
+"a": "Dame mit Badetuch steht an der Glasfront der Stubalmsauna der Therme NOVA und blickt nach ",
+"w": "sauna",
+"g": [
+944,
+944,
+90
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSauna_Saunieren_mit_Ausblick_3c39aa87d3.jpg&w=1280&q=80",
+"a": "Dame sitz auf der mittleren Saunabank und blickt durch das Panoramafenster auf die Landsch",
+"w": "sauna",
+"g": [
+944,
+944,
+135
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSauna_Saunadach_ce1a1c1b22.jpg&w=1920&q=80",
+"a": "Saunadach der Therme NOVA mit Liegestühlen.",
+"w": "sauna",
+"g": [
+1920,
+680,
+120
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSauna_Saunadach_Liegestuehle_6536633b87.jpg&w=1280&q=80",
+"a": "Blick auf das Saunadach der Therme NOVA. Zu sehen sind drei Liegestühle, und ein Schirm.",
+"w": "sauna",
+"g": [
+944,
+944,
+95
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSauna_Saunadach_mit_Liegen_08704f2ec7.jpg&w=1280&q=80",
+"a": "Blick auf das Saunadach der Therme NOVA. Zu sehen sind drei Liegestühle, und ein Schirm.",
+"w": "sauna",
+"g": [
+944,
+1314,
+155
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSauna_Aussenbereich_der_Stubalmsauna_8564106309.jpg&w=1280&q=80",
+"a": "Blick auf den Außenbereich, das Gebäude, der Stubalmsauna.",
+"w": "sauna",
+"g": [
+944,
+678,
+100
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSauna_Blick_auf_Bewegungspark_8a49936cf3.jpg&w=1280&q=80",
+"a": "Blick auf die hügelige Landschaft der Lipizzanerheimat. Im Vordergrund der Bewegungspark.",
+"w": "sauna",
+"g": [
+944,
+678,
+117
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSauna_Paerchen_im_Whirlpool_beba4b0582.jpg&w=1280&q=80",
+"a": "Pärchen im Whirlpool.",
+"w": "sauna",
+"g": [
+944,
+944,
+56
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSauna_Blick_aus_der_Stubalmsauna_24d493d90d.jpg&w=1280&q=80",
+"a": "Blick durch das Panoramafenster der Stubalmsauna auf das Gebäude vom Hotel NOVA.",
+"w": "sauna",
+"g": [
+944,
+944,
+112
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSauna_Blick_am_Saunadach_55182ebb53.jpg&w=1280&q=80",
+"a": "Blick auf das Saunadach der Therme NOVA.  Zu sehen sind unterschiedliche Pflanzen in große",
+"w": "sauna",
+"g": [
+944,
+944,
+191
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSauna_Paerchen_auf_Saunadach_6592daff19.jpg&w=1280&q=80",
+"a": "Pärchen im Bademantel steht am Saunadach der Therme NOVA und blickt auf die umliegende Lan",
+"w": "sauna",
+"g": [
+944,
+678,
+74
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSauna_Geschichtliche_Entwicklung_235c4e8a5b.jpg&w=1920&q=80",
+"a": "Blick auf das Saunadach in Abendstimmung. Zu sehen sind Leuchten, Liegen und Grünbewuchs.",
+"w": "sauna",
+"g": [
+1004,
+721,
+112
+]
+},
+{
+"u": "https://inspiring-cheese-9011cca98e.media.strapiapp.com/Design_ohne_Titel_1_c3be630066.png",
+"a": "bg",
+"w": "sauna",
+"g": [
+500,
+500,
+2
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSaunabar_Thekenansicht_Titelbild_4476f2f68f.jpg&w=1920&q=65",
+"a": "",
+"w": "sauna",
+"g": [
+1920,
+704,
+97
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSaunabar_Thekenansicht_mobil_e5d218742d.jpg&w=1080&q=65",
+"a": "Blick auf die Theke der Saunabar.",
+"w": "sauna",
+"g": [
+1080,
+1080,
+105
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSaunabar_Sitzbereich_c8967fc08b.jpg&w=1280&q=80",
+"a": "Blick auf den Sitzbereich der Saunabar.",
+"w": "sauna",
+"g": [
+708,
+708,
+92
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSaunabar_Frauen_an_der_Bar_mit_Getraenk_33b5abc153.jpg&w=1280&q=80",
+"a": "Zwei Damen im Bademantel stehen an der Bar, davor eine Dame die am Tisch sitzt.",
+"w": "sauna",
+"g": [
+708,
+509,
+58
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSaunabar_Saunaspritzer_fa2fd562cf.jpg&w=1280&q=80",
+"a": "Im Vordergrund ein gelbliches Getränk mit einer Scheibe Limette und einem Rosmarinzweig in",
+"w": "sauna",
+"g": [
+944,
+944,
+63
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FSaunabar_Jumbo_0f8c78037d.jpg&w=1920&q=80",
+"a": "",
+"w": "sauna",
+"g": [
+1920,
+550,
+156
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FThermenticket_8ca6ef5ab0.jpg&w=1080&q=80",
+"a": "Aus der Vogelperspektive: Dame liegt am Rand des Thermenbeckens.",
+"w": "sauna",
+"g": [
+600,
+580,
+31
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FEvents_Mondritual_c0ed5054db.jpg&w=1920&q=80",
+"a": "",
+"w": "sauna",
+"g": [
+1506,
+1092,
+207
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FEvents_Mondritual_mobil_5b4067fc13.jpg&w=1920&q=80",
+"a": "",
+"w": "sauna",
+"g": [
+983,
+983,
+125
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FDesign_ohne_Titel_27_c0fbf39957.jpg&w=1080&q=80",
+"a": "",
+"w": "sauna",
+"g": [
+600,
+580,
+47
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FPlatzhalter_FOTO_2_8c56002bac.png&w=828&q=80",
+"a": "",
+"w": "home",
+"g": [
+480,
+321,
+3
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FHome_Titelbild_Sommer_in_der_Therme_NOVA_95ddddd603.jpg&w=1920&q=65",
+"a": "",
+"w": "home",
+"g": [
+1800,
+960,
+361
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FHome_Titelbild_Sommer_in_der_Therme_NOVA_mobil_1b2b7bd469.jpg&w=1080&q=65",
+"a": "Banner Hintergrundbild",
+"w": "home",
+"g": [
+996,
+1650,
+237
+]
+},
+{
+"u": "https://www.novakoeflach.at/_vercel/image?url=https%3A%2F%2Finspiring-cheese-9011cca98e.media.strapiapp.com%2FHome_Thermenticket_buchen_66c5877d81.jpg&w=1080&q=80",
+"a": "",
+"w": "home",
+"g": [
+600,
+580,
+39
+]
 }
 ],
 "grimming": [
@@ -5543,6 +5943,56 @@
 ],
 "felsentherme": [
 {
+"u": "https://www.felsentherme.com/fileadmin/_processed_/2/4/csm__MAX8612_ea1f8d3f8f.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1200,
+768,
+128
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/2/4/csm__MAX8612_3e17f607ff.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+992,
+661,
+100
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/2/4/csm__MAX8612_a2e94906cd.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1600,
+1065,
+208
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/2/4/csm__MAX8612_43f1f482f7.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1920,
+1278,
+261
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/2/4/csm__MAX8612_f98042bb5c.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+2500,
+1664,
+378
+]
+},
+{
 "u": "https://www.felsentherme.com/fileadmin/_processed_/2/8/csm_Felsentherme_Sommer_Saunabereich_von_oben_mit_Felsen_WEB__C__Marktl_Photography--4_7ac696e499.webp",
 "a": "",
 "w": "sauna",
@@ -5563,23 +6013,73 @@
 ]
 },
 {
-"u": "https://www.felsentherme.com/fileadmin/_processed_/3/8/csm_Felsentherme-Erlebnisbecken-3-1920x1067_b17f5edc46.jpg",
+"u": "https://www.felsentherme.com/fileadmin/_processed_/2/8/csm_Felsentherme_Sommer_Saunabereich_von_oben_mit_Felsen_WEB__C__Marktl_Photography--4_076f965bd4.png",
 "a": "",
 "w": "sauna",
 "g": [
-1200,
-768,
-180
+1620,
+1080,
+2520
 ]
 },
 {
-"u": "https://www.felsentherme.com/fileadmin/_processed_/2/4/csm__MAX8612_a2e94906cd.jpg",
+"u": "https://www.felsentherme.com/fileadmin/_processed_/2/8/csm_Felsentherme_Sommer_Saunabereich_von_oben_mit_Felsen_WEB__C__Marktl_Photography--4_076c1651bf.webp",
 "a": "",
 "w": "sauna",
 "g": [
-1600,
-1065,
-208
+980,
+654,
+89
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/2/8/csm_Felsentherme_Sommer_Saunabereich_von_oben_mit_Felsen_WEB__C__Marktl_Photography--4_7bf91f6697.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+980,
+654,
+152
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/2/8/csm_Felsentherme_Sommer_Saunabereich_von_oben_mit_Felsen_WEB__C__Marktl_Photography--4_b88de132f1.png",
+"a": "",
+"w": "sauna",
+"g": [
+980,
+654,
+1034
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/2/8/csm_Felsentherme_Sommer_Saunabereich_von_oben_mit_Felsen_WEB__C__Marktl_Photography--4_ee7656fdc6.webp",
+"a": "",
+"w": "sauna",
+"g": [
+760,
+507,
+55
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/2/8/csm_Felsentherme_Sommer_Saunabereich_von_oben_mit_Felsen_WEB__C__Marktl_Photography--4_3ecc6901ae.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+760,
+507,
+94
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/2/8/csm_Felsentherme_Sommer_Saunabereich_von_oben_mit_Felsen_WEB__C__Marktl_Photography--4_175912f05b.png",
+"a": "",
+"w": "sauna",
+"g": [
+760,
+507,
+636
 ]
 },
 {
@@ -5593,6 +6093,96 @@
 ]
 },
 {
+"u": "https://www.felsentherme.com/fileadmin/_processed_/6/f/csm_Wellness_in_Gastein_Winter_Moodley_zertifiziert__c__Gasteinertal_Tourismus_GmbH__Marktl__21__412b24f291.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1618,
+910,
+224
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/6/f/csm_Wellness_in_Gastein_Winter_Moodley_zertifiziert__c__Gasteinertal_Tourismus_GmbH__Marktl__21__20505c1ee6.png",
+"a": "",
+"w": "sauna",
+"g": [
+1618,
+910,
+1475
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/6/f/csm_Wellness_in_Gastein_Winter_Moodley_zertifiziert__c__Gasteinertal_Tourismus_GmbH__Marktl__21__17ddf853a4.webp",
+"a": "",
+"w": "sauna",
+"g": [
+980,
+552,
+40
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/6/f/csm_Wellness_in_Gastein_Winter_Moodley_zertifiziert__c__Gasteinertal_Tourismus_GmbH__Marktl__21__1b8dce7c6e.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+980,
+552,
+98
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/6/f/csm_Wellness_in_Gastein_Winter_Moodley_zertifiziert__c__Gasteinertal_Tourismus_GmbH__Marktl__21__3bf402fd48.png",
+"a": "",
+"w": "sauna",
+"g": [
+980,
+552,
+705
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/6/f/csm_Wellness_in_Gastein_Winter_Moodley_zertifiziert__c__Gasteinertal_Tourismus_GmbH__Marktl__21__0e7d56ebaf.webp",
+"a": "",
+"w": "sauna",
+"g": [
+760,
+428,
+28
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/6/f/csm_Wellness_in_Gastein_Winter_Moodley_zertifiziert__c__Gasteinertal_Tourismus_GmbH__Marktl__21__9ca6534aac.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+760,
+428,
+64
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/6/f/csm_Wellness_in_Gastein_Winter_Moodley_zertifiziert__c__Gasteinertal_Tourismus_GmbH__Marktl__21__c54194b77b.png",
+"a": "",
+"w": "sauna",
+"g": [
+760,
+428,
+450
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/6/f/csm_Wellness_in_Gastein_Winter_Moodley_zertifiziert__c__Gasteinertal_Tourismus_GmbH__Marktl__21__eec2518e6c.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1618,
+910,
+224
+]
+},
+{
 "u": "https://www.felsentherme.com/fileadmin/_processed_/7/2/csm_Solegrotte2_2e9a5e607c.webp",
 "a": "",
 "w": "sauna",
@@ -5603,6 +6193,116 @@
 ]
 },
 {
+"u": "https://www.felsentherme.com/fileadmin/_processed_/7/2/csm_Solegrotte2_4ee6086716.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1080,
+810,
+138
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/7/2/csm_Solegrotte2_f2937c9b30.png",
+"a": "",
+"w": "sauna",
+"g": [
+1080,
+810,
+1037
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/7/2/csm_Solegrotte2_275b1659ee.webp",
+"a": "",
+"w": "sauna",
+"g": [
+980,
+735,
+44
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/7/2/csm_Solegrotte2_1fb44b2dc5.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+980,
+735,
+115
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/7/2/csm_Solegrotte2_0bdef38883.png",
+"a": "",
+"w": "sauna",
+"g": [
+980,
+735,
+951
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/7/2/csm_Solegrotte2_115817e8e8.webp",
+"a": "",
+"w": "sauna",
+"g": [
+760,
+570,
+30
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/7/2/csm_Solegrotte2_1f8fc474b0.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+760,
+570,
+73
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/7/2/csm_Solegrotte2_4fced92970.png",
+"a": "",
+"w": "sauna",
+"g": [
+760,
+570,
+606
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/3/8/csm_Felsentherme-Erlebnisbecken-3-1920x1067_b17f5edc46.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1200,
+768,
+180
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/b/e/csm_FTBannerWeb_e116cf7d95.jpg",
+"a": "",
+"w": "home",
+"g": [
+1200,
+768,
+146
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/b/e/csm_FTBannerWeb_b92621f505.jpg",
+"a": "",
+"w": "home",
+"g": [
+992,
+663,
+108
+]
+},
+{
 "u": "https://www.felsentherme.com/fileadmin/_processed_/b/e/csm_FTBannerWeb_d020864b00.jpg",
 "a": "",
 "w": "home",
@@ -5610,6 +6310,16 @@
 1600,
 1069,
 244
+]
+},
+{
+"u": "https://www.felsentherme.com/fileadmin/_processed_/b/e/csm_FTBannerWeb_bf1b9b05d8.jpg",
+"a": "",
+"w": "home",
+"g": [
+1920,
+1283,
+300
 ]
 }
 ],
@@ -6541,6 +7251,46 @@
 2381,
 1939
 ]
+},
+{
+"u": "https://www.kaerntentherme.com/fileadmin/prodesign_basic/templates/gfx/sidebar_2021/liegen/root_liege.png",
+"a": "",
+"w": "home",
+"g": [
+512,
+512,
+3
+]
+},
+{
+"u": "https://www.kaerntentherme.com/fileadmin/prodesign_basic/templates/gfx/sidebar_2021/liegen/fun_liege.png",
+"a": "",
+"w": "home",
+"g": [
+512,
+512,
+3
+]
+},
+{
+"u": "https://www.kaerntentherme.com/fileadmin/prodesign_basic/templates/gfx/sidebar_2021/liegen/fit_liege.png",
+"a": "",
+"w": "home",
+"g": [
+512,
+512,
+3
+]
+},
+{
+"u": "https://www.kaerntentherme.com/fileadmin/prodesign_basic/templates/gfx/sidebar_2021/liegen/spa_liege.png",
+"a": "",
+"w": "home",
+"g": [
+512,
+512,
+3
+]
 }
 ],
 "roemerbad": [
@@ -7039,6 +7789,166 @@
 ]
 },
 {
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2020%2F02%2Frelax-tagesurlaub-aqua-dome.jpg&w=1920&q=75",
+"a": "Tagesurlaub im AQUA DOME",
+"w": "sauna",
+"g": [
+1920,
+967,
+263
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2020%2F02%2Faquadome-thermenhalle-full.jpg&w=1920&q=75",
+"a": "Innenbecken im AQUA DOME Therme Tirol",
+"w": "sauna",
+"g": [
+1920,
+1278,
+191
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2020%2F03%2F150710_090201-2.jpg&w=1920&q=75",
+"a": "Blick aus dem Wellnessbereich des Aqua-Dome",
+"w": "sauna",
+"g": [
+1920,
+1278,
+157
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F03%2Fadl-bild-de-1080x1080-1.jpg&w=1920&q=75",
+"a": "Berglandschaft mit dampfenden Außenthermenbecken und einer konischen Struktur. Grüner, kre",
+"w": "sauna",
+"g": [
+1920,
+1920,
+424
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F10%2Fheader-meine-leichtigkeit-aqua-dome-tirol-therme-laengenfeld-aspect-ratio-4-3-1.jpg&w=1920&q=75",
+"a": "Inmitten einer verschneiten Berglandschaft genießt man die wohltuende Wärme eines Thermen-",
+"w": "sauna",
+"g": [
+1920,
+1441,
+40
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F10%2Fheader-spa-gipfel-aqua-dome-tirol-therme-laengenfeld-aspect-ratio-4-3.jpg&w=1920&q=75",
+"a": "Eine Person entspannt sich in einer schwach beleuchteten Thermenbadewanne, umgeben von leu",
+"w": "sauna",
+"g": [
+1920,
+1440,
+98
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F10%2Fthermenshop1-aspect-ratio-4-3.jpg&w=1920&q=75",
+"a": "Der Laden besticht durch farbenfrohe Bademoden-Auslagen und schicke Kleiderständer, an den",
+"w": "sauna",
+"g": [
+1920,
+1440,
+435
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F10%2Faquadome-thermenhalle-full-aspect-ratio-1-1-1-scaled.jpg&w=1920&q=75",
+"a": "Der Innenpoolbereich, der einer luxuriösen Therme ähnelt, verfügt über eine große Glaskupp",
+"w": "sauna",
+"g": [
+1920,
+1278,
+185
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F10%2F121210_133859132-1700x800-1-aspect-ratio-1-1.jpg&w=1920&q=75",
+"a": "Eine Hand arrangiert kunstvoll rote Beeren auf einer Platte, begleitet von Feigen, leuchte",
+"w": "sauna",
+"g": [
+1920,
+1920,
+240
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F10%2F150710_134419-1700x800-1-aspect-ratio-1-1.jpg&w=1920&q=75",
+"a": "Teilansicht einer Person, die sich an einem plätschernden Brunnen entspannt, in der Nähe e",
+"w": "sauna",
+"g": [
+1920,
+1920,
+290
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F10%2F150710_083158-1700x800-1-aspect-ratio-1-1.jpg&w=1920&q=75",
+"a": "Ein Mann und eine Frau in Handtüchern entspannen in einer Holzsauna in der Therme. Der Man",
+"w": "sauna",
+"g": [
+1920,
+1920,
+60
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F10%2F150710_085148-1700x800-1-aspect-ratio-1-1-1.jpg&w=1920&q=75",
+"a": "Eine Frau im weißen Bademantel sitzt auf einer Holzfläche in der Therme und blickt mit ruh",
+"w": "sauna",
+"g": [
+1920,
+1920,
+39
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F10%2F150710_104433-1700x800-1-aspect-ratio-1-1.jpg&w=1920&q=75",
+"a": "Nahaufnahme einer Person, die in der Therme eine Hot-Stone-Massage erhält, wobei ihre Händ",
+"w": "sauna",
+"g": [
+1920,
+1920,
+46
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F10%2F150708_142455-1700x800-1-aspect-ratio-1-1-1.jpg&w=1920&q=75",
+"a": "Kerzen, Limetten und Blumen zieren die geschwungene Theke eines Cafés und schaffen eine he",
+"w": "sauna",
+"g": [
+1920,
+1920,
+109
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F10%2F111218_173449ps20-1700x800-1-aspect-ratio-1-1.jpg&w=1920&q=75",
+"a": "Ein modernes architektonisches Meisterwerk: Die UFO-förmige Therme schwebt anmutig über ei",
+"w": "sauna",
+"g": [
+1920,
+1920,
+107
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2024%2F11%2FRelaunch_Therme__DE.jpg&w=1920&q=75",
+"a": "Eine Frau im weißen Bademantel sitzt am Fenster mit Blick auf die schneebedeckten Berge un",
+"w": "sauna",
+"g": [
+1920,
+1080,
+266
+]
+},
+{
 "u": "https://api.aqua-dome.at/wp-content/uploads/2026/01/aquadome-sharepic-ogg.jpg",
 "a": "og",
 "w": "home",
@@ -7046,6 +7956,96 @@
 1200,
 627,
 319
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2026%2F10%2Fworlds-best-mineral-hot-springs-spa-2026-winner-shield.png&w=1920",
+"a": "Emblem des Gewinners der World Spa Awards 2026 für das weltweit beste Mineral- und Thermal",
+"w": "home",
+"g": [
+1920,
+2685,
+535
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2025%2F09%2Fworlds-best-mineral-hot-springs-spa-2025-winner-shield-gold-256.png&w=1920",
+"a": "Gold World Spa Awards Winner 2025 Emblem mit dem Profil einer Person, die einen Wirbel häl",
+"w": "home",
+"g": [
+1920,
+2685,
+535
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2024%2F10%2Fworlds-best-mineral-hot-springs-spa-2024-winner-shield-gold-256.png&w=1920",
+"a": "Goldenes Emblem mit dem Text „World Spa Awards Winner 2024“ und „Worlds Best Mineral & Hot",
+"w": "home",
+"g": [
+1920,
+2580,
+529
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F09%2Fworld-spa-awards.png&w=1920",
+"a": "Logo award world spa awards winner 2018",
+"w": "home",
+"g": [
+1920,
+2580,
+544
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F09%2Ftripadvisor-white.png&w=1920",
+"a": "Logo Tripadvisor Zertifikat fuer Exzellenz",
+"w": "home",
+"g": [
+1920,
+1946,
+272
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F09%2Ftripadvisor-travellers-choice-white.png&w=1920",
+"a": "Logo Tripadvisor_travellers_choice_white",
+"w": "home",
+"g": [
+1920,
+2259,
+356
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F09%2Ffhg-widgets-2022.jpg&w=1920",
+"a": "Logo Award Fallstaff Hotel Guide Best Of Austria 2022",
+"w": "home",
+"g": [
+1920,
+1920,
+34
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F09%2Fbewusst-tirol.png&w=1920",
+"a": "Logo Award Bewusst-Tirol",
+"w": "home",
+"g": [
+1920,
+1882,
+148
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2026%2F01%2FWinter-2026-Thumbnail.png&w=1920&q=45",
+"a": "",
+"w": "home",
+"g": [
+1920,
+1080,
+2813
 ]
 }
 ],
@@ -8119,6 +9119,16 @@
 ],
 "aquanova": [
 {
+"u": "https://niederoesterreich-card.at/image-serve/i/social-1080/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1hcXVhLW5vdmEvTm9lQzI0X1dSQV8yOTdfQXF1YU5vdmEuanBn?v=1740994480&s=0Vd5zGIvwtxOxUP7B5COgx",
+"a": "og",
+"w": "home",
+"g": [
+1080,
+608,
+174
+]
+},
+{
 "u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1hcXVhLW5vdmEvTm9lQzI0X1dSQV8yOTdfQXF1YU5vdmEuanBn?v=1740994480&s=Z3in7myHiOfyr8P36iJvLL",
 "a": "Erlebnis(frei)bad Aqua Nova",
 "w": "home",
@@ -8453,7 +9463,108 @@
 ]
 }
 ],
-"perchtoldsdorf": [],
+"perchtoldsdorf": [
+{
+"u": "https://www.fzz-perchtoldsdorf.at/files/img/251.jpg",
+"a": "",
+"w": "home",
+"g": [
+1400,
+400,
+96
+]
+},
+{
+"u": "https://www.fzz-perchtoldsdorf.at/files/img/252.jpg",
+"a": "",
+"w": "home",
+"g": [
+1400,
+400,
+102
+]
+},
+{
+"u": "https://www.fzz-perchtoldsdorf.at/files/img/253.jpg",
+"a": "",
+"w": "home",
+"g": [
+1400,
+400,
+135
+]
+},
+{
+"u": "https://www.fzz-perchtoldsdorf.at/files/img/254.jpg",
+"a": "",
+"w": "home",
+"g": [
+1400,
+400,
+93
+]
+},
+{
+"u": "https://www.fzz-perchtoldsdorf.at/files/img/255.jpg",
+"a": "",
+"w": "home",
+"g": [
+1400,
+400,
+109
+]
+},
+{
+"u": "https://www.fzz-perchtoldsdorf.at/files/img/256.jpg",
+"a": "",
+"w": "home",
+"g": [
+1400,
+400,
+97
+]
+},
+{
+"u": "https://www.fzz-perchtoldsdorf.at/files/img/257.jpg",
+"a": "",
+"w": "home",
+"g": [
+1400,
+400,
+114
+]
+},
+{
+"u": "https://www.fzz-perchtoldsdorf.at/files/img/258.jpg",
+"a": "",
+"w": "home",
+"g": [
+1400,
+400,
+102
+]
+},
+{
+"u": "https://www.fzz-perchtoldsdorf.at/files/img/259.jpg",
+"a": "",
+"w": "home",
+"g": [
+1400,
+400,
+101
+]
+},
+{
+"u": "https://www.fzz-perchtoldsdorf.at/files/img/260.jpg",
+"a": "",
+"w": "home",
+"g": [
+1400,
+400,
+91
+]
+}
+],
 "raabs": [
 {
 "u": "https://thayatal-vitalbad.at/wp-content/uploads/2026/06/amethystsauna.jpg",
@@ -8608,6 +9719,16 @@
 ],
 "litschau": [
 {
+"u": "https://niederoesterreich-card.at/image-serve/i/social-1080/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1yZWxheC1oYWxsZW5iYWQtbGl0c2NoYXUvaGFsbGVuYmFkLWxpdHNjaGF1LmpwZw?v=1740995292&s=tjySzH8wbIJTEW3t8sVqog",
+"a": "og",
+"w": "home",
+"g": [
+1080,
+608,
+137
+]
+},
+{
 "u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1yZWxheC1oYWxsZW5iYWQtbGl0c2NoYXUvaGFsbGVuYmFkLWxpdHNjaGF1LmpwZw?v=1740995292&s=VGaGtsJQ92GPuCYT2TK7Kq",
 "a": "RELAX - Hallenbad Litschau",
 "w": "home",
@@ -8616,17 +9737,97 @@
 900,
 171
 ]
+},
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1yZWxheC1oYWxsZW5iYWQtbGl0c2NoYXUvU2F1bmEtQmFuamFtaW4tV2FsZC5qcGc?v=1777467591&s=AWBCQnDlacNzqqY-kb1CHl",
+"a": "RELAX - Hallenbad Litschau",
+"w": "home",
+"g": [
+1600,
+900,
+194
+]
+},
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1yZWxheC1oYWxsZW5iYWQtbGl0c2NoYXUvQmFkLVdoaXJscG9vbC1TdGFkdGdlbWVpbmRlLUxpdHNjaGF1LkpQRw?v=1777467594&s=IEakVUtNUNKITWuA5gYK3r",
+"a": "RELAX - Hallenbad Litschau",
+"w": "home",
+"g": [
+1600,
+900,
+193
+]
+},
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1yZWxheC1oYWxsZW5iYWQtbGl0c2NoYXUvUnVoZXJhdW0tQmVuamFtaW4tV2FsZC5qcGc?v=1777467584&s=dG0pDCLSebFxKxhGCVUznJ",
+"a": "RELAX - Hallenbad Litschau",
+"w": "home",
+"g": [
+1600,
+900,
+144
+]
+},
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1yZWxheC1oYWxsZW5iYWQtbGl0c2NoYXUvU3BvcnRiZWNrZW4tQmVuamFtaW4tV2FsZC5qcGc?v=1777467580&s=bmTyhIHosJQFXaTvWnDDpl",
+"a": "RELAX - Hallenbad Litschau",
+"w": "home",
+"g": [
+1600,
+900,
+213
+]
 }
 ],
 "yspertal": [
 {
+"u": "https://niederoesterreich-card.at/image-serve/i/social-1080/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1oYWxsZW5iYWQtdW5kLXNhdW5hLXlzcGVydGFsL0hhbGxlbmJhZC1Zc3BlcnRhbC1OT2UtQ0FSRC1BdXNmbHVnc3ppZWwuanBn?v=1772791854&s=qtZamfXas68ZaO-6iyafyT",
+"a": "og",
+"w": "home",
+"g": [
+1080,
+608,
+172
+]
+},
+{
 "u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1oYWxsZW5iYWQtdW5kLXNhdW5hLXlzcGVydGFsL0hhbGxlbmJhZC1Zc3BlcnRhbC1OT2UtQ0FSRC1BdXNmbHVnc3ppZWwuanBn?v=1772791854&s=qI_16yQQZnGbu5MsViQTdc",
 "a": "Hallenbad Yspertal",
-"w": "sauna",
+"w": "home",
 "g": [
 1600,
 900,
 242
+]
+},
+{
+"u": "https://hallenbad-yspertal.at/wp-content/uploads/2025/09/Familienbad-Kinder-Schwimmen-Yspertal.jpg",
+"a": "og",
+"w": "home",
+"g": [
+2500,
+1875,
+741
+]
+},
+{
+"u": "https://hallenbad-yspertal.at/wp-content/uploads/2025/12/Gutscheine-Hallenbad-Badstueberl-Kletterhalle-Weihnachten-Geschenke-1536x871.jpg",
+"a": "Geschenk Weihnachten Hallenbad",
+"w": "home",
+"g": [
+1536,
+871,
+285
+]
+},
+{
+"u": "https://hallenbad-yspertal.at/wp-content/uploads/2025/09/Familienbad-Kinder-Schwimmen-Yspertal-1536x1152.jpg",
+"a": "Familienbad, Warmwasserbecken, Schwimmen",
+"w": "home",
+"g": [
+1536,
+1152,
+220
 ]
 },
 {
@@ -8640,13 +9841,13 @@
 ]
 },
 {
-"u": "https://hallenbad-yspertal.at/wp-content/uploads/elementor/thumbs/Warmwasserbecken-Familienbad-Erholung-Yspertal-rblb6qezg4aiipjubq5bsrdirl1v05qzlj444gy92g.jpg",
-"a": "Familie, Spaß Hallenbad",
+"u": "https://hallenbad-yspertal.at/wp-content/uploads/2025/09/Kinderschwimmen-Schwimmkurse-Hallenbad-Yspertal-1536x864.jpg",
+"a": "Kinderschwimmen, Schwimmkurse Hallenbad",
 "w": "home",
 "g": [
-1024,
-1700,
-205
+1536,
+864,
+202
 ]
 },
 {
@@ -8670,37 +9871,37 @@
 ]
 },
 {
-"u": "https://hallenbad-yspertal.at/wp-content/uploads/2025/09/Familienbad-Kinder-Schwimmen-Yspertal-1536x1152.jpg",
-"a": "Familienbad, Warmwasserbecken, Schwimmen",
+"u": "https://hallenbad-yspertal.at/wp-content/uploads/2025/10/Solarium-Hallenbad-Yspertal-1536x1022.jpg",
+"a": "Solarium Hallenbad Yspertal",
 "w": "home",
 "g": [
 1536,
-1152,
-220
+1022,
+209
 ]
 },
 {
-"u": "https://hallenbad-yspertal.at/wp-content/uploads/2025/12/Gutscheine-Hallenbad-Badstueberl-Kletterhalle-Weihnachten-Geschenke-1536x871.jpg",
-"a": "Geschenk Weihnachten Hallenbad",
+"u": "https://hallenbad-yspertal.at/wp-content/uploads/elementor/thumbs/Warmwasserbecken-Familienbad-Erholung-Yspertal-rblb6qezg4aiipjubq5bsrdirl1v05qzlj444gy92g.jpg",
+"a": "Familie, Spaß Hallenbad",
 "w": "home",
 "g": [
-1536,
-871,
-285
-]
-},
-{
-"u": "https://hallenbad-yspertal.at/wp-content/uploads/2025/09/Kinderschwimmen-Schwimmkurse-Hallenbad-Yspertal-1536x864.jpg",
-"a": "Kinderschwimmen, Schwimmkurse Hallenbad",
-"w": "home",
-"g": [
-1536,
-864,
-202
+1024,
+1700,
+205
 ]
 }
 ],
 "scheibbs": [
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/social-1080/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1hbGx3ZXR0ZXJiYWQtc2NoZWliYnMvbm9lYzI0X21vdl8yMDVfYWxsd2V0dGVyYmFkc2NoZWliYnMuanBn?v=1740994475&s=ZCrinyI7wxoxz9boOdL_DJ",
+"a": "og",
+"w": "home",
+"g": [
+1080,
+608,
+169
+]
+},
 {
 "u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1hbGx3ZXR0ZXJiYWQtc2NoZWliYnMvbm9lYzI0X21vdl8yMDVfYWxsd2V0dGVyYmFkc2NoZWliYnMuanBn?v=1740994475&s=kIe5zDVoXPqDO_UBFZ-NQu",
 "a": "Allwetterbad Wanne Scheibbs",
@@ -8724,13 +9925,13 @@
 ],
 "gaming": [
 {
-"u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1oYWxsZW5iYWQtdW5kLXNhdW5hLWdhbWluZy9ub2VjMjNfbW9zdF8xNjVfaGFsbGVuYmdhbWluZ18yLmpwZw?v=1740994601&s=8vLAFRHVl1uWwMdUz9rsq7",
-"a": "Hallenbad und Sauna Gaming",
+"u": "https://www.gaming.gv.at/system/web/GetImage.ashx?fileid=3322317&mode=T&width=1298&height=450&cropping=CENTER&cts=1729779303",
+"a": "Hallenbad Gaming",
 "w": "sauna",
 "g": [
-1600,
-900,
-179
+1297,
+450,
+79
 ]
 },
 {
@@ -8742,9 +9943,79 @@
 450,
 211
 ]
+},
+{
+"u": "https://www.gaming.gv.at/system/web/GetImage.ashx?fileid=3344628&mode=T&width=1298&height=450&cropping=CENTER&cts=1732274959",
+"a": "Kartause Gaming",
+"w": "sauna",
+"g": [
+1298,
+450,
+120
+]
+},
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/social-1080/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1oYWxsZW5iYWQtdW5kLXNhdW5hLWdhbWluZy9ub2VjMjNfbW9zdF8xNjVfaGFsbGVuYmdhbWluZ18yLmpwZw?v=1740994601&s=3WxOZeMhZfoPZeLtoov9Cw",
+"a": "og",
+"w": "home",
+"g": [
+1080,
+608,
+103
+]
+},
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1oYWxsZW5iYWQtdW5kLXNhdW5hLWdhbWluZy9ub2VjMjNfbW9zdF8xNjVfaGFsbGVuYmdhbWluZ18yLmpwZw?v=1740994601&s=8vLAFRHVl1uWwMdUz9rsq7",
+"a": "Hallenbad und Sauna Gaming",
+"w": "home",
+"g": [
+1600,
+900,
+179
+]
+},
+{
+"u": "https://www.gaming.gv.at/system/web/GetImage.ashx?fileid=2163495&mode=T&width=800&height=800&cts=1796803693",
+"a": "Neujahrskonzert 2027",
+"w": "home",
+"g": [
+566,
+800,
+121
+]
+},
+{
+"u": "https://www.gaming.gv.at/system/web/GetImage.ashx?fileid=3810934&mode=T&width=800&height=800&cts=1794913232",
+"a": "Faszination Modellbau",
+"w": "home",
+"g": [
+566,
+800,
+117
+]
+},
+{
+"u": "https://www.gaming.gv.at/system/web/GetImage.ashx?fileid=3513650&mode=T&width=800&height=800&cts=1795517471",
+"a": "Body Work Out",
+"w": "home",
+"g": [
+481,
+800,
+95
+]
 }
 ],
 "zwettl": [
+{
+"u": "https://www.zwettlbad.at/system/web/GetImage.ashx?fileid=3827015&mode=T&width=2560&height=800&cropping=CENTER&cts=1796295885",
+"a": "Eine Gruppe von Menschen in einem Schwimmbecken",
+"w": "sauna",
+"g": [
+2000,
+625,
+1544
+]
+},
 {
 "u": "https://www.zwettlbad.at/system/web/getImage.ashx?fileid=3212060&mode=o&cts=1716909093",
 "a": "Ikone",
@@ -8754,13 +10025,43 @@
 2839,
 297
 ]
+},
+{
+"u": "https://www.zwettlbad.at/system/web/GetImage.ashx?fileid=3576375&mode=T&width=560&height=340&cropping=CENTER&cts=1789720101",
+"a": "Utensilien zum Saunaaufguss",
+"w": "home",
+"g": [
+560,
+340,
+41
+]
+},
+{
+"u": "https://www.zwettlbad.at/system/web/GetImage.ashx?fileid=3811051&mode=T&width=560&height=340&cropping=CENTER&cts=1794916737",
+"a": "Weihnachten",
+"w": "home",
+"g": [
+560,
+340,
+30
+]
 }
 ],
 "weitra": [
 {
+"u": "https://niederoesterreich-card.at/image-serve/i/social-1080/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1oYWxsZW5iYWQtdW5kLXNhdW5hLXdlaXRyYS9IYWxsZW5iYWQtV2VpdHJhLU5PZS1DQVJELUF1c2ZsdWdzemllbC5qcGc?v=1772791058&s=IdK552wrrwk0ou02fuUT_X",
+"a": "og",
+"w": "home",
+"g": [
+1080,
+608,
+119
+]
+},
+{
 "u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1oYWxsZW5iYWQtdW5kLXNhdW5hLXdlaXRyYS9IYWxsZW5iYWQtV2VpdHJhLU5PZS1DQVJELUF1c2ZsdWdzemllbC5qcGc?v=1772791058&s=H7i5WQOgJEb0dNZRMTaqOk",
 "a": "Hallenbad und Sauna Weitra",
-"w": "sauna",
+"w": "home",
 "g": [
 1600,
 900,
@@ -8775,6 +10076,36 @@
 1200,
 630,
 111
+]
+},
+{
+"u": "https://www.weitra.at/system/web/GetImage.ashx?fileid=1880599&mode=T&width=1920&height=500&cropping=CENTER&cts=1556114017",
+"a": "Winter_Slider©Helma_Meierhofer",
+"w": "home",
+"g": [
+1920,
+500,
+142
+]
+},
+{
+"u": "https://www.weitra.at/system/web/GetImage.ashx?fileid=1880595&mode=T&width=1920&height=500&cropping=CENTER&cts=1556114016",
+"a": "Hausschachen_Winter3.1Slider©LizaWinkler",
+"w": "home",
+"g": [
+1920,
+500,
+340
+]
+},
+{
+"u": "https://www.weitra.at/system/web/getDocument.ashx?fileid=3786058",
+"a": "",
+"w": "home",
+"g": [
+1920,
+400,
+239
 ]
 }
 ],
@@ -12372,6 +13703,76 @@
 ],
 "sarvar": [
 {
+"u": "https://zcms.hu/sarvarfurdohu/img/slider/069785495fb4c26175b2a0e741dc8fbf.jpg",
+"a": "og",
+"w": "sauna",
+"g": [
+1920,
+380,
+124
+]
+},
+{
+"u": "https://zcms.hu/sarvarfurdohu/img/slider/069785495fb4c26175b2a0e741dc8fbf.webp",
+"a": "",
+"w": "sauna",
+"g": [
+1920,
+380,
+72
+]
+},
+{
+"u": "https://zcms.hu/sarvarfurdohu/img/gallery/thumbs/15ad85f737ac8e30ef558b355b3b8b32.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+500,
+280,
+30
+]
+},
+{
+"u": "https://zcms.hu/sarvarfurdohu/img/gallery/thumbs/eecd66cb52ae6481077c86f46686c314.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+500,
+280,
+29
+]
+},
+{
+"u": "https://zcms.hu/sarvarfurdohu/img/gallery/thumbs/4d39f3f123894d6542dbe2dfccdf6fd4.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+500,
+280,
+23
+]
+},
+{
+"u": "https://zcms.hu/sarvarfurdohu/img/gallery/thumbs/b9ce7a8b878695cda72727664836982e.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+500,
+280,
+28
+]
+},
+{
+"u": "https://zcms.hu/sarvarfurdohu/img/gallery/thumbs/433f9b03fa880a4e9ffdecc4da36fdca.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+500,
+280,
+27
+]
+},
+{
 "u": "https://zcms.hu/sarvarfurdohu/img/gallery/15ad85f737ac8e30ef558b355b3b8b32.jpg",
 "a": "gal ",
 "w": "sauna",
@@ -12422,6 +13823,46 @@
 ]
 },
 {
+"u": "https://zcms.hu/sarvarfurdohu/img/slider/a5d9e1fce469b2f2558a5e73da86bcce.jpg",
+"a": "og",
+"w": "sauna",
+"g": [
+1920,
+380,
+178
+]
+},
+{
+"u": "https://zcms.hu/sarvarfurdohu/img/slider/a5d9e1fce469b2f2558a5e73da86bcce.webp",
+"a": "",
+"w": "sauna",
+"g": [
+1920,
+380,
+93
+]
+},
+{
+"u": "https://zcms.hu/sarvarfurdohu/img/slider/484bb1950ac94bc33a2670aff369e56c.jpg",
+"a": "og",
+"w": "sauna",
+"g": [
+1920,
+380,
+124
+]
+},
+{
+"u": "https://zcms.hu/sarvarfurdohu/img/slider/484bb1950ac94bc33a2670aff369e56c.webp",
+"a": "",
+"w": "sauna",
+"g": [
+1920,
+380,
+72
+]
+},
+{
 "u": "https://zcms.hu/sarvarfurdohu/img/slider/cf35f9e7158bba5b89ff34d053ed3c2d.jpg",
 "a": "og",
 "w": "home",
@@ -12429,6 +13870,26 @@
 1920,
 860,
 245
+]
+},
+{
+"u": "https://zcms.hu/sarvarfurdohu/img/slider/f2c66ce5f6a3eed4e921840e0ac830d3.jpg",
+"a": "og",
+"w": "home",
+"g": [
+1920,
+380,
+178
+]
+},
+{
+"u": "https://zcms.hu/sarvarfurdohu/img/slider/f2c66ce5f6a3eed4e921840e0ac830d3.webp",
+"a": "",
+"w": "home",
+"g": [
+1920,
+380,
+93
 ]
 }
 ],
@@ -12576,7 +14037,28 @@
 ]
 }
 ],
-"zalakaros": [],
+"zalakaros": [
+{
+"u": "https://zalakaros.hu/wp-content/uploads/2025/10/tourist.png",
+"a": "Zalakaros",
+"w": "home",
+"g": [
+512,
+512,
+22
+]
+},
+{
+"u": "https://zalakaros.hu/wp-content/uploads/2025/10/village.png",
+"a": "Zalakaros",
+"w": "home",
+"g": [
+512,
+512,
+22
+]
+}
+],
 "kehida": [
 {
 "u": "https://kehidatermal.hu/wp-content/uploads/2021/01/kehida-termal-szauna-oazis-04.jpg",
@@ -13073,6 +14555,46 @@
 ],
 "gyor": [
 {
+"u": "https://zcms.hu/rabaquellehu/img/slider/028b4b84589a44982cae21d144050862.webp",
+"a": "",
+"w": "sauna",
+"g": [
+1920,
+580,
+90
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/slider/028b4b84589a44982cae21d144050862.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1920,
+580,
+194
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/slider/17fbe8bb547d1aad46fac4ae9d50b5d6.webp",
+"a": "",
+"w": "sauna",
+"g": [
+1920,
+580,
+117
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/slider/17fbe8bb547d1aad46fac4ae9d50b5d6.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1920,
+580,
+789
+]
+},
+{
 "u": "https://zcms.hu/rabaquellehu/img/news/640_520_c079ab098040b6fa3362228dc3550634.jpg",
 "a": "SAKURA Herbarium herbal relax sauna",
 "w": "sauna",
@@ -13080,6 +14602,296 @@
 640,
 520,
 235
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/news/640_520_dfc799c148768bcef791363aeec7bdb7.jpg",
+"a": "ASZO Master sauna",
+"w": "sauna",
+"g": [
+640,
+520,
+244
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/news/640_520_b15586321171cfe0f0ec2b0b191c7b6b.jpg",
+"a": "SENSU-Japanese fan - Silent sauna",
+"w": "sauna",
+"g": [
+640,
+520,
+219
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/news/640_520_0ef821fa9a95037b61e018c31d4c95bf.jpg",
+"a": "ZEN steam cabin",
+"w": "sauna",
+"g": [
+640,
+520,
+277
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/news/640_520_4167bae3b6f4fa0b25cc25a3c2802fd0.jpg",
+"a": "Nikko Infrared sauna",
+"w": "sauna",
+"g": [
+640,
+520,
+200
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/news/640_520_625bac1eeaf20fa976261e4e4d987ce4.jpg",
+"a": "RQ ROUGE – Exclusive Finnish sauna",
+"w": "sauna",
+"g": [
+640,
+520,
+148
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/news/640_520_e770071385b5bfba9ddf5c4da0e87a60.jpg",
+"a": "YIN-YANG Finnish sauna",
+"w": "sauna",
+"g": [
+640,
+520,
+274
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/news/640_520_ea583b70c7fbb34873bd5d9fc317a2c1.jpg",
+"a": "FUJI – Meditative sauna",
+"w": "sauna",
+"g": [
+640,
+520,
+198
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/news/640_520_76bbd7c44c4ed97d81ce0ca465865a0a.jpg",
+"a": "Japanese rest area",
+"w": "sauna",
+"g": [
+640,
+520,
+192
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/news/640_520_1375455b4c17f606a833b8a4fdd7a9e8.jpg",
+"a": "Garagara - ice well",
+"w": "sauna",
+"g": [
+640,
+520,
+154
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/news/640_520_01ab75d5c15fbd599a28ba680d85cdf2.jpg",
+"a": "Medusa - relaxation pool",
+"w": "sauna",
+"g": [
+640,
+520,
+192
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/news/640_520_84d43c92ac917cf8c5d62caf66dfb4e8.jpg",
+"a": "KOI Plunge Pool",
+"w": "sauna",
+"g": [
+640,
+520,
+268
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/slider/e65a71de1baa6c3ba0e4e3299d3e423b.webp",
+"a": "",
+"w": "sauna",
+"g": [
+1920,
+580,
+156
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/slider/e65a71de1baa6c3ba0e4e3299d3e423b.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1920,
+580,
+1008
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/slider/398297523b31f696232569ccc8d3040f.webp",
+"a": "",
+"w": "sauna",
+"g": [
+1920,
+580,
+103
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/slider/398297523b31f696232569ccc8d3040f.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1920,
+580,
+194
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/slider/16695ce2e6611fccb0aff1ed7e674198.webp",
+"a": "",
+"w": "sauna",
+"g": [
+1920,
+580,
+132
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/slider/16695ce2e6611fccb0aff1ed7e674198.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1920,
+580,
+789
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/news/640_520_e3d08d266b12567d668eef64daa15a6e.jpg",
+"a": "SAKURA Herbárium gyógynövényes relax szauna",
+"w": "sauna",
+"g": [
+640,
+520,
+235
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/news/640_520_777e20ea0fda62b11a63b59af1cf00a2.jpg",
+"a": "ASZO Mesterszauna",
+"w": "sauna",
+"g": [
+640,
+520,
+244
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/news/640_520_2b9a3c7f98925af77c80ab4fbb79aab1.jpg",
+"a": "SENSU-Japánlegyező - Csendes szauna",
+"w": "sauna",
+"g": [
+640,
+520,
+219
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/news/640_520_91e4b3fc12651b20994273fe0b5eec63.jpg",
+"a": "ZEN gőzkabin",
+"w": "sauna",
+"g": [
+640,
+520,
+277
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/news/640_520_e9f99ad72c850d102e9ee3ba9a91acf0.jpg",
+"a": "Nikko Infraszauna",
+"w": "sauna",
+"g": [
+640,
+520,
+200
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/news/640_520_ecf08ff82881a40a005419efadfd998c.jpg",
+"a": "RQ ROUGE – Exclusive finn szauna",
+"w": "sauna",
+"g": [
+640,
+520,
+148
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/news/640_520_6e59bfaa91d98f88fc80d33d28a1213b.jpg",
+"a": "YIN-YANG finn szauna",
+"w": "sauna",
+"g": [
+640,
+520,
+232
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/news/640_520_3fb605d56247df9b2d006706e7c102c5.jpg",
+"a": "FUDZSI - Meditatív szauna",
+"w": "sauna",
+"g": [
+640,
+520,
+254
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/news/640_520_4875e60a51751ddcdc442fae184950e3.jpg",
+"a": "Japán pihenő",
+"w": "sauna",
+"g": [
+640,
+520,
+270
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/news/640_520_e22f3b7a0650e289e39ef6fc69ce3582.jpg",
+"a": "Garagara - jégkút",
+"w": "sauna",
+"g": [
+640,
+520,
+154
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/news/640_520_eb89316cd1cffd1b3faa7d2f7905e3e0.jpg",
+"a": "Medusa - pihenő medence",
+"w": "sauna",
+"g": [
+640,
+520,
+256
+]
+},
+{
+"u": "https://zcms.hu/rabaquellehu/img/news/640_520_cbea4a0797e870b4fe94659ad6c51e86.jpg",
+"a": "KOI merülőmedence",
+"w": "sauna",
+"g": [
+640,
+520,
+268
 ]
 },
 {
@@ -13093,6 +14905,16 @@
 ]
 },
 {
+"u": "https://zcms.hu/rabaquellehu/img/slider/69f9ed62687bc0da41b52f0b665c1742.jpg",
+"a": "",
+"w": "home",
+"g": [
+2500,
+1200,
+341
+]
+},
+{
 "u": "https://zcms.hu/rabaquellehu/img/slider/19ef36f56f4908f23a4cda7ea05f5b27.webp",
 "a": "",
 "w": "home",
@@ -13103,13 +14925,13 @@
 ]
 },
 {
-"u": "https://zcms.hu/rabaquellehu/img/slider/27c09578b58b9fbdb96266f570764e05.webp",
+"u": "https://zcms.hu/rabaquellehu/img/slider/19ef36f56f4908f23a4cda7ea05f5b27.jpg",
 "a": "",
 "w": "home",
 "g": [
 2500,
 1200,
-258
+214
 ]
 }
 ],
@@ -13217,26 +15039,6 @@
 ],
 "celldomolk": [
 {
-"u": "https://vulkanfurdo.hu/wp-content/uploads/2025/09/372718-DF7943-FFF7F0-251E1A-E3DCCD-1.png",
-"a": "Vulkán Fürdő logó",
-"w": "sauna",
-"g": [
-686,
-578,
-88
-]
-},
-{
-"u": "https://vulkanfurdo.hu/wp-content/uploads/2025/09/3.png",
-"a": "",
-"w": "sauna",
-"g": [
-1280,
-720,
-1075
-]
-},
-{
 "u": "https://vulkanfurdo.hu/wp-content/uploads/2025/09/Nevtelen-terv-36.png",
 "a": "og",
 "w": "sauna",
@@ -13267,6 +15069,46 @@
 ]
 },
 {
+"u": "https://vulkanfurdo.hu/wp-content/uploads/2025/09/372718-DF7943-FFF7F0-251E1A-E3DCCD-1.png",
+"a": "",
+"w": "home",
+"g": [
+686,
+578,
+88
+]
+},
+{
+"u": "https://vulkanfurdo.hu/wp-content/uploads/2026/06/UTH_2014_10_06_3013-masolat-scaled.png",
+"a": "",
+"w": "home",
+"g": [
+1974,
+2560,
+6832
+]
+},
+{
+"u": "https://vulkanfurdo.hu/wp-content/uploads/2025/09/vulkan-gyogyviz.png",
+"a": "dekorelem, egy dupla kör közepében vonalakkal rajzolt füstölgő vulkán, a kör külső gyűrűjé",
+"w": "home",
+"g": [
+500,
+500,
+55
+]
+},
+{
+"u": "https://vulkanfurdo.hu/wp-content/uploads/2025/09/1-1-e1757323003823.png",
+"a": "",
+"w": "home",
+"g": [
+500,
+676,
+739
+]
+},
+{
 "u": "https://vulkanfurdo.hu/wp-content/uploads/2026/12/FURDONAP_20261229.png",
 "a": "",
 "w": "home",
@@ -13284,6 +15126,16 @@
 1080,
 1080,
 139
+]
+},
+{
+"u": "https://vulkanfurdo.hu/wp-content/uploads/2025/09/3.png",
+"a": "",
+"w": "home",
+"g": [
+1280,
+720,
+1075
 ]
 }
 ],
@@ -14299,16 +16151,6 @@
 ]
 },
 {
-"u": "https://egertermal.hu/wp-content/uploads/2026/10/EU6I6928nr-1-scaled.jpg",
-"a": "Az egri Török Fürdő történelmi medenceterének belső tere",
-"w": "home",
-"g": [
-1707,
-2560,
-591
-]
-},
-{
 "u": "https://egertermal.hu/wp-content/plugins/strand-interactive-map/assets/map.webp",
 "a": "",
 "w": "home",
@@ -14326,6 +16168,76 @@
 1036,
 1518,
 2537
+]
+},
+{
+"u": "https://egertermal.hu/wp-content/uploads/2026/10/EU6I6928nr-1-scaled.jpg",
+"a": "Az egri Török Fürdő történelmi medenceterének belső tere",
+"w": "home",
+"g": [
+1707,
+2560,
+591
+]
+},
+{
+"u": "https://egertermal.hu/wp-content/uploads/2026/09/etlr-poster.jpg",
+"a": "",
+"w": "home",
+"g": [
+540,
+960,
+141
+]
+},
+{
+"u": "https://egertermal.hu/wp-content/uploads/2026/09/etlr-poster-2.jpg",
+"a": "",
+"w": "home",
+"g": [
+540,
+960,
+140
+]
+},
+{
+"u": "https://egertermal.hu/wp-content/uploads/2026/09/etlr-poster-1.jpg",
+"a": "",
+"w": "home",
+"g": [
+540,
+960,
+93
+]
+},
+{
+"u": "https://egertermal.hu/wp-content/uploads/2026/09/etlr-poster-3.jpg",
+"a": "",
+"w": "home",
+"g": [
+540,
+960,
+140
+]
+},
+{
+"u": "https://egertermal.hu/wp-content/uploads/2026/09/etlr-poster-4.jpg",
+"a": "",
+"w": "home",
+"g": [
+540,
+960,
+84
+]
+},
+{
+"u": "https://egertermal.hu/wp-content/uploads/2026/10/etlr-poster.jpg",
+"a": "",
+"w": "home",
+"g": [
+540,
+960,
+98
 ]
 }
 ],
@@ -14433,16 +16345,6 @@
 ],
 "napfeny": [
 {
-"u": "https://www.napfenyfurdoaquapolis.com/_next/image?url=https%3A%2F%2Fadmin.napfenyfurdoaquapolis.com%2Fassets%2F1e237c6e-4293-4959-9a76-9989462fafe0&w=1920&q=75",
-"a": "Finn szaunák (Belső finn szauna és Rönkszauna)",
-"w": "sauna",
-"g": [
-1920,
-1280,
-188
-]
-},
-{
 "u": "https://www.napfenyfurdoaquapolis.com/assets/img/szaunavilag/szauna-1.png",
 "a": "",
 "w": "sauna",
@@ -14460,6 +16362,96 @@
 1664,
 2280,
 1733
+]
+},
+{
+"u": "https://www.napfenyfurdoaquapolis.com/_next/image?url=https%3A%2F%2Fadmin.napfenyfurdoaquapolis.com%2Fassets%2F1e237c6e-4293-4959-9a76-9989462fafe0&w=1920&q=75",
+"a": "Finn szaunák (Belső finn szauna és Rönkszauna)",
+"w": "sauna",
+"g": [
+1920,
+1280,
+188
+]
+},
+{
+"u": "https://www.napfenyfurdoaquapolis.com/_next/image?url=https%3A%2F%2Fadmin.napfenyfurdoaquapolis.com%2Fassets%2F35c69fc6-f477-473a-b999-86b2dfc1fbca&w=1920&q=75",
+"a": "Infraszauna",
+"w": "sauna",
+"g": [
+1920,
+1280,
+211
+]
+},
+{
+"u": "https://www.napfenyfurdoaquapolis.com/_next/image?url=https%3A%2F%2Fadmin.napfenyfurdoaquapolis.com%2Fassets%2F332bb58f-1100-433e-a03e-d43bb62c9ed3&w=1920&q=75",
+"a": "Aroma kabin",
+"w": "sauna",
+"g": [
+1920,
+1280,
+377
+]
+},
+{
+"u": "https://www.napfenyfurdoaquapolis.com/_next/image?url=https%3A%2F%2Fadmin.napfenyfurdoaquapolis.com%2Fassets%2F81b13d45-e306-45bf-a60b-b89ae9f3f03d&w=1920&q=75",
+"a": "Ernő",
+"w": "sauna",
+"g": [
+1365,
+2048,
+180
+]
+},
+{
+"u": "https://www.napfenyfurdoaquapolis.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhungest-white.23fb3c92.png&w=3840&q=75",
+"a": "Impresszum: Hunguest Logo",
+"w": "sauna",
+"g": [
+1454,
+433,
+13
+]
+},
+{
+"u": "https://www.napfenyfurdoaquapolis.com/_next/image?url=https%3A%2F%2Fadmin.napfenyfurdoaquapolis.com%2Fassets%2F65fd6f20-cd42-4312-97e1-7b83a408d3f1&w=1920&q=75",
+"a": "Gőzkabin",
+"w": "sauna",
+"g": [
+1920,
+1280,
+312
+]
+},
+{
+"u": "https://www.napfenyfurdoaquapolis.com/_next/image?url=https%3A%2F%2Fadmin.napfenyfurdoaquapolis.com%2Fassets%2Fd53a05f3-12ec-4a63-951e-e100184a92dc&w=1920&q=75",
+"a": "Sószoba",
+"w": "sauna",
+"g": [
+1920,
+1280,
+164
+]
+},
+{
+"u": "https://www.napfenyfurdoaquapolis.com/_next/image?url=https%3A%2F%2Fadmin.napfenyfurdoaquapolis.com%2Fassets%2Fcfbe0ebb-f3d3-4191-b1bb-e1057e9a7865&w=1920&q=75",
+"a": "Gergő",
+"w": "sauna",
+"g": [
+1365,
+2048,
+189
+]
+},
+{
+"u": "https://www.napfenyfurdoaquapolis.com/_next/image?url=https%3A%2F%2Fadmin.napfenyfurdoaquapolis.com%2Fassets%2F394455a9-e0d1-476c-b5b4-adad3253bbd1&w=1920&q=75",
+"a": "Footer image",
+"w": "sauna",
+"g": [
+1920,
+1080,
+382
 ]
 },
 {
@@ -14500,6 +16492,36 @@
 1024,
 683,
 106
+]
+},
+{
+"u": "https://www.napfenyfurdoaquapolis.com/_next/image?url=https%3A%2F%2Fadmin.napfenyfurdoaquapolis.com%2Fassets%2F25008ab3-7356-42f2-b24d-cccc93884cbf&w=1920&q=75",
+"a": "Fürdő",
+"w": "home",
+"g": [
+1024,
+683,
+56
+]
+},
+{
+"u": "https://www.napfenyfurdoaquapolis.com/_next/image?url=https%3A%2F%2Fadmin.napfenyfurdoaquapolis.com%2Fassets%2F4f9c67a6-6498-4d30-97e0-39a880c52f46&w=1920&q=75",
+"a": "Forrás Spa",
+"w": "home",
+"g": [
+1920,
+1247,
+368
+]
+},
+{
+"u": "https://www.napfenyfurdoaquapolis.com/_next/image?url=https%3A%2F%2Fadmin.napfenyfurdoaquapolis.com%2Fassets%2F7b840b93-6d3d-4a3f-ac92-557effeea573&w=1920&q=75",
+"a": "Halloweeni buli",
+"w": "home",
+"g": [
+1491,
+1055,
+670
 ]
 }
 ],
@@ -15333,6 +17355,26 @@
 ],
 "ptuj": [
 {
+"u": "https://www.sava-hotels-resorts.com/dist/assets/media/izohipsa.png",
+"a": "Contour line",
+"w": "sauna",
+"g": [
+1647,
+1172,
+342
+]
+},
+{
+"u": "https://www.sava-hotels-resorts.com/media/gyvni5fb/wellness_beauty_treatment_tp_dd2016_lowres.jpg?rxy=0.5309257918364164,0.9364502390450019&width=1220&height=604&format=webp&quality=85&v=1dd57c890260770",
+"a": "Eine Frau liegt auf einer Behandlungsliege, während eine Therapeutin eine Gesichtsbehandlu",
+"w": "sauna",
+"g": [
+1220,
+604,
+91
+]
+},
+{
 "u": "https://www.sava-hotels-resorts.com/media/kgepxh2n/flavia-thermal-baths-and-saunas_06_the-ghp-wellness-centre_tp_foto-dd_12-14_low-res.jpg?width=601&height=451&format=webp&quality=85&v=1dd67aaaa679800",
 "a": "Ein Paar steht in einem Wellnessbecken in der Saunawelt Flavia im Grand Hotel Primus. Der ",
 "w": "sauna",
@@ -15343,6 +17385,16 @@
 ]
 },
 {
+"u": "https://www.sava-hotels-resorts.com/media/cxilscx2/massage_medcontour_tp_photovideo_2018.jpg?width=601&height=451&format=webp&quality=85&v=1dd5a36fcba8940",
+"a": "Eine Therapeutin führt mit dem Med-Contour-Gerät eine Rückenmassage bei einer Frau durch, ",
+"w": "sauna",
+"g": [
+601,
+451,
+42
+]
+},
+{
 "u": "https://www.sava-hotels-resorts.com/media/1lekyvka/flavia-thermal-baths-and-saunas_01_the-ghp-wellness-centre_tp_foto-dd_12-14_low-res.jpg?width=601&height=451&format=webp&quality=85&v=1dd67a9cf12c270",
 "a": "Drei Frauen entspannen in einer Sauna der Saunawelt Flavia im Grand Hotel Primus in der Te",
 "w": "sauna",
@@ -15350,16 +17402,6 @@
 601,
 451,
 77
-]
-},
-{
-"u": "https://www.sava-hotels-resorts.com/dist/assets/media/izohipsa.png",
-"a": "Contour line",
-"w": "sauna",
-"g": [
-1647,
-1172,
-342
 ]
 },
 {
@@ -15380,26 +17422,6 @@
 601,
 451,
 38
-]
-},
-{
-"u": "https://www.sava-hotels-resorts.com/media/gyvni5fb/wellness_beauty_treatment_tp_dd2016_lowres.jpg?rxy=0.5309257918364164,0.9364502390450019&width=1220&height=604&format=webp&quality=85&v=1dd57c890260770",
-"a": "Eine Frau liegt auf einer Behandlungsliege, während eine Therapeutin eine Gesichtsbehandlu",
-"w": "sauna",
-"g": [
-1220,
-604,
-91
-]
-},
-{
-"u": "https://www.sava-hotels-resorts.com/media/cxilscx2/massage_medcontour_tp_photovideo_2018.jpg?width=601&height=451&format=webp&quality=85&v=1dd5a36fcba8940",
-"a": "Eine Therapeutin führt mit dem Med-Contour-Gerät eine Rückenmassage bei einer Frau durch, ",
-"w": "sauna",
-"g": [
-601,
-451,
-42
 ]
 },
 {
@@ -16453,6 +18475,366 @@
 675,
 49
 ]
+},
+{
+"u": "https://cms.unitur.eu//media/qkmg1eyu/hotel-atrij.jpg?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+284,
+41
+]
+},
+{
+"u": "https://cms.unitur.eu//media/qoahsyeg/hotel-vital-terme-zrece.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+31
+]
+},
+{
+"u": "https://cms.unitur.eu//media/avajz4w5/hotel_medico_terme_zrece.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+12
+]
+},
+{
+"u": "https://cms.unitur.eu//media/n2fogr0k/vile_terme_zrece3.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+35
+]
+},
+{
+"u": "https://cms.unitur.eu//media/r01gz0xb/hotel-atrij-zrece-rogla2_p6169.jpg?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+283,
+25
+]
+},
+{
+"u": "https://cms.unitur.eu//media/1ubpta5x/rogla_zima_2018_male__024_1029x1080px.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+19
+]
+},
+{
+"u": "https://cms.unitur.eu//media/224fiuyp/terme_zreče_bazeni_notranji6_1920x1080px.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+9
+]
+},
+{
+"u": "https://cms.unitur.eu//media/hthnd0il/savna-vas-savna-na-ganku.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+19
+]
+},
+{
+"u": "https://cms.unitur.eu//media/ii4l2bv0/vile_terme_zrece_zima.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+37
+]
+},
+{
+"u": "https://cms.unitur.eu//media/zp1mqdax/terme_zreče_bazeni6_1920x1080px.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+15
+]
+},
+{
+"u": "https://cms.unitur.eu//media/qwjn2qc1/terme_zreče_bazeni5_1920x1080px.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+23
+]
+},
+{
+"u": "https://cms.unitur.eu//media/1nsdxzdj/terme_zreče_wellness_idila9.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+8
+]
+},
+{
+"u": "https://cms.unitur.eu//media/a2eazcff/osebni-trener-terme-zreče-1.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+22
+]
+},
+{
+"u": "https://cms.unitur.eu//media/ebupb4tr/terme_zreče_zdravstvo_vadba2.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+24
+]
+},
+{
+"u": "https://cms.unitur.eu//media/hopblgrz/terme-zreče-hobotnica.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+25
+]
+},
+{
+"u": "https://cms.unitur.eu//media/umlboa3y/otrosko-veselje-terme-zrece.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+41
+]
+},
+{
+"u": "https://cms.unitur.eu//media/1e4juomn/zicka-kartuzija-24.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+26
+]
+},
+{
+"u": "https://cms.unitur.eu//media/ybglzras/terme_zrece_gozdni_vodni_park_otroci.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+24
+]
+},
+{
+"u": "https://cms.unitur.eu//media/bmihkqht/rogla_adrenalinsko_sankališče_-zlodejevo5_1920x1080px.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+26
+]
+},
+{
+"u": "https://cms.unitur.eu//media/zn0jawqs/rogla-športna-dvorana-ekipa.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+23
+]
+},
+{
+"u": "https://cms.unitur.eu//media/rgsnz210/kolesarka-na-pohorju.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+29
+]
+},
+{
+"u": "https://cms.unitur.eu//media/dvtnmcm4/terme-zrece-pohodnistvo.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+49
+]
+},
+{
+"u": "https://cms.unitur.eu//media/mrrnmeq0/nordijska-hoja.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+30
+]
+},
+{
+"u": "https://cms.unitur.eu//media/mgrpiuqh/medgeneracijski-vadbeni-park-s-seniorji.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+20
+]
+},
+{
+"u": "https://cms.unitur.eu//media/zlmidkba/rogla_dec_23_male_19_1029x1080px.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+30
+]
+},
+{
+"u": "https://cms.unitur.eu//media/poljletb/tek-na-smuceh.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+18
+]
+},
+{
+"u": "https://cms.unitur.eu//media/ff5lbs5m/krpljanje-rogla2.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+32
+]
+},
+{
+"u": "https://cms.unitur.eu//media/udqpc1lz/terme_zreče_zdravstvo_šota3.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+12
+]
+},
+{
+"u": "https://cms.unitur.eu//media/jenoyk0p/terme_zreče_zdravstvo_medico_center_fizioterepija2.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+15
+]
+},
+{
+"u": "https://cms.unitur.eu//media/md4lkx1i/terme-zrece-posvet-pri-zdravniku.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+9
+]
+},
+{
+"u": "https://cms.unitur.eu//media/cbicp0ft/terme-zreče-seminarska-zdruzena.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+16
+]
+},
+{
+"u": "https://cms.unitur.eu//media/axfcjgmk/terme-zrece-poroka-foto.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+41
+]
+},
+{
+"u": "https://cms.unitur.eu//media/q2cbzw0i/terme-zrece-poroka-dekoracija.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+11
+]
+},
+{
+"u": "https://cms.unitur.eu//media/jq0p0gco/rogla-team-building2.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+16
+]
+},
+{
+"u": "https://cms.unitur.eu//media/p4cbaczv/fitnes-terme-zrece.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+22
+]
+},
+{
+"u": "https://cms.unitur.eu//media/zbkhxhjc/terme-zrece-testenine.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+35
+]
 }
 ],
 "snovik": [
@@ -17399,13 +19781,13 @@
 ],
 "aquapalace": [
 {
-"u": "https://www.aquapalace.cz/static/assets/img/world/signpost_saunovysvet.jpg",
-"a": "Wasser- + Saunawelt",
+"u": "https://www.aquapalace.cz/img/gallery/saunovy/4.jpg",
+"a": "og",
 "w": "sauna",
 "g": [
-600,
-400,
-111
+1618,
+1080,
+361
 ]
 },
 {
@@ -17439,23 +19821,13 @@
 ]
 },
 {
-"u": "https://www.aquapalace.cz/static/assets/img/world/signpost_vodnisvet.jpg",
-"a": "Wasserwelt",
+"u": "https://cdn9.aquapalace.cz/im/aqps/0/0/img/bg/header-saunovy_svet.jpg",
+"a": "bg",
 "w": "sauna",
 "g": [
-599,
-400,
-133
-]
-},
-{
-"u": "https://www.aquapalace.cz/img/gallery/saunovy/4.jpg",
-"a": "og",
-"w": "sauna",
-"g": [
-1618,
-1080,
-361
+1920,
+570,
+242
 ]
 },
 {
@@ -17476,6 +19848,26 @@
 1920,
 685,
 386
+]
+},
+{
+"u": "https://www.aquapalace.cz/static/assets/img/world/signpost_vodnisvet.jpg",
+"a": "Wasserwelt",
+"w": "home",
+"g": [
+599,
+400,
+133
+]
+},
+{
+"u": "https://www.aquapalace.cz/static/assets/img/world/signpost_saunovysvet.jpg",
+"a": "Wasser- + Saunawelt",
+"w": "home",
+"g": [
+600,
+400,
+111
 ]
 }
 ],
