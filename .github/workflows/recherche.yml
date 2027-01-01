@@ -1,0 +1,20 @@
+name: Recherche
+on:
+  push:
+    branches: [recherche]
+    paths: ["recherche/freie.py"]
+permissions: { contents: write }
+jobs:
+  lesen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - run: pip install -q requests pillow
+      - run: python recherche/freie.py
+      - run: |
+          git config user.name "thermen-recherche"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add recherche frei && git commit -q -m "Freie Fotos" && git pull -q --rebase && git push -q
