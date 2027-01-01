@@ -300,3 +300,4 @@ textarea::placeholder,.notizfuss input::placeholder{color:var(--leise)}
 .ziel.such .zeile{padding:11px 14px}
 @media (min-width:900px){.tour,.tourtipp,.reise,.umschalter,.weiter,.rkarte,.umschalter~.summe,.umschalter~.fuss,.umschalter~.knopfreihe,.umschalter~.hinweisbox,.umschalter~.warnung{max-width:760px;margin-left:auto;margin-right:auto}}
 .nb{white-space:nowrap}
+.tourtipp .summe .nb{font-size:inherit;color:inherit}

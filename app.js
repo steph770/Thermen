@@ -1,8 +1,8 @@
-import { THERMEN, STAND } from "./daten.js?v=4";
-import { verbinde } from "./sync.js?v=4";
-import config from "./firebase-config.js?v=4";
-import { route as routenplaner } from "./route.js?v=4";
-import { zeitenVon } from "./planer.js?v=4";
+import { THERMEN, STAND } from "./daten.js?v=5";
+import { verbinde } from "./sync.js?v=5";
+import config from "./firebase-config.js?v=5";
+import { route as routenplaner } from "./route.js?v=5";
+import { zeitenVon } from "./planer.js?v=5";
 
 const $ = (s, w = document) => w.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));

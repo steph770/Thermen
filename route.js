@@ -1,5 +1,5 @@
 // Ansicht „Route“: eigene Route mit Anschluss-Vorschlägen und fertige Routen
-import * as P from "./planer.js?v=4";
+import * as P from "./planer.js?v=5";
 
 const REGELN = [["noe", "NÖ-Card einlösen"], ["zeit", "Lange Saunatage"], ["weg", "Wenig Fahrzeit"]];
 const ETAPPEN = [[60, "1 Std."], [90, "1,5 Std."], [150, "2,5 Std."], [240, "4 Std."], [0, "egal"]];
