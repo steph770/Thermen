@@ -1,6 +1,6 @@
-import { THERMEN, STAND } from "./daten.js?v=1";
-import { verbinde } from "./sync.js?v=1";
-import config from "./firebase-config.js?v=1";
+import { THERMEN, STAND } from "./daten.js?v=2";
+import { verbinde } from "./sync.js?v=2";
+import config from "./firebase-config.js?v=2";
 
 const $ = (s, w = document) => w.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -8,6 +8,12 @@ const merk = { lies(k, d) { try { return JSON.parse(localStorage.getItem("therme
 const LAND = { AT: "Österreich", DE: "Bayern", HU: "Ungarn", SI: "Slowenien", CZ: "Tschechien", SK: "Slowakei" };
 const NACH = Object.fromEntries(THERMEN.map((t) => [t.id, t]));
 const HAKEN = '<span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9.5 7.2 13.5 15 5" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>';
+
+// ---------- NÖ-Card: Eintrag im Web, auf Android direkt in der App (ohne App öffnet sich die Webseite) ----------
+const ANDROID = /Android/i.test(navigator.userAgent);
+const noeWeb = (t) => `https://niederoesterreich-card.at/ausflugsziel/${t.nk}`;
+const noeApp = (t) => `intent://niederoesterreich-card.at/ausflugsziel/${t.nk}#Intent;scheme=https;package=com.brainbehind.NOECard;S.browser_fallback_url=${encodeURIComponent(noeWeb(t))};end`;
+const noeZiel = (t) => (ANDROID ? `href="${noeApp(t)}"` : `href="${noeWeb(t)}" target="_blank" rel="noopener"`);
 
 // ---------- Zeit: NÖ-Card-Saison läuft vom 1. April bis 31. März ----------
 const heute = () => { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); };
@@ -62,7 +68,7 @@ function preisText(t) {
 function marken(t) {
   const m = [], d = warDort(t);
   if (d) m.push(`<span class="marke war">Dort am ${ausIso(d).toLocaleDateString("de-AT", { day: "numeric", month: "numeric", year: "numeric" })}</span>`);
-  if (t.noe) m.push(t.noe[0] === "inkl" ? '<span class="marke noe">NÖ-Card mit Sauna</span>' : `<span class="marke noe schwach">NÖ-Card${t.noe[0] === "auf" ? ", Sauna mit Aufpreis" : ", ohne Sauna"}</span>`);
+  if (t.noe) m.push(t.noe[0] === "inkl" ? '<span class="marke noe">NÖ-Card, Sauna gratis</span>' : '<span class="marke noe schwach">NÖ-Card, Sauna mit Aufpreis</span>');
   if (t.wc[0] !== "nein") m.push(`<span class="marke">WellCard${t.wc[0] === "teil" ? " mit Einschränkung" : ""}</span>`);
   if (t.bar === "ja") m.push('<span class="marke">Saunabar</span>');
   if (t.id === "abbach") m.push('<span class="marke warn">Schließt am 1. Februar</span>');
@@ -75,7 +81,7 @@ const suchText = new Map(THERMEN.map((t) => [t.id, [t.n, t.o, LAND[t.l], ...t.s.
 // ---------- Filter ----------
 const CHIPS = [
   ["noe", "NÖ-Card", (t) => !!t.noe],
-  ["noesauna", "NÖ-Card mit Sauna", (t) => t.noe && t.noe[0] === "inkl"],
+  ["noesauna", "NÖ-Card, Sauna gratis", (t) => t.noe && t.noe[0] === "inkl"],
   ["wc", "WellCard", (t) => t.wc[0] !== "nein"],
   ["offen", "Noch nicht dort", (t) => !warDort(t)],
   ["warm", "Whirlpool oder Warmbecken", hatWarm],
@@ -130,13 +136,14 @@ function zeigeNoe() {
   const zeile = (t) => {
     const d = warDort(t), p = pausiert(t);
     return `<div class="ziel"><button type="button" class="haken" role="checkbox" aria-checked="${!!d}" aria-label="${esc(t.n)}: NÖ-Card eingelöst" data-haken="${t.id}">${HAKEN}</button>
-      <button type="button" class="zeile" data-auf="${t.id}"><h3>${esc(t.n)}</h3><p>${esc(t.o)}, ${fahrt(t.m)}</p><p>${esc(t.noe[1])}</p>
-      ${d ? `<p class="da">Eingelöst am ${schoen(d)}</p>` : p ? `<p class="pause">Derzeit nicht gültig, nur ${tagMonat(t.noe[3])} bis ${tagMonat(t.noe[4])}</p>` : ""}</button></div>`;
+      <button type="button" class="zeile" data-auf="${t.id}"><h3>${esc(t.n)}</h3><p>${esc(t.o)}, ${fahrt(t.m)}</p><p>${esc(t.noe[1])}${t.noe[0] === "auf" ? `. ${esc(t.noe[2].split(". ")[0].replace(/\.$/, ""))}` : ""}</p>
+      ${d ? `<p class="da">Eingelöst am ${schoen(d)}</p>` : p ? `<p class="pause">Derzeit nicht gültig, nur ${tagMonat(t.noe[3])} bis ${tagMonat(t.noe[4])}</p>` : ""}</button>
+      <a class="hin" ${noeZiel(t)} aria-label="${esc(t.n)} ${ANDROID ? "in der NÖ-Card-App" : "auf niederoesterreich-card.at"} öffnen"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4H4v12h12v-4M11.5 3.5h5v5M16 4l-7 7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>`;
   };
   const gruppe = (k, n, u) => { const l = alle.filter((t) => t.noe[0] === k); return `<h2 class="gruppe">${n}</h2><p>${u}</p><div class="ziele">${l.map(zeile).join("")}</div>`; };
   $("#inhalt").innerHTML = `<div class="saison"><p class="gross">${da} von ${alle.length} eingelöst</p><p>Saison ${j}/${String(j + 1).slice(2)}, ${rest === 0 ? "heute ist der letzte Tag" : `noch ${rest} ${rest === 1 ? "Tag" : "Tage"} bis 31. März`}</p><div class="balken"><i style="width:${(da / alle.length) * 100}%"></i></div></div>
-    ${gruppe("inkl", "Sauna inklusive", "Hier ist die Sauna mit der Karte gratis.")}${gruppe("auf", "Sauna gegen Aufpreis", "Das Bad ist gratis, die Sauna kostet extra.")}${gruppe("ohne", "Bad ohne Sauna", "Die Karte gilt nur fürs Bad.")}
-    <p class="fuss">Jedes Ziel gilt einmal pro Saison. Am 1. April beginnt die neue Saison, dann sind alle Häkchen wieder offen. Die Einträge der alten Saison bleiben gespeichert. Angaben laut niederoesterreich-card.at, Stand ${STAND}.${j > 2026 ? " Die Leistungen stammen noch aus der Saison 2026/27." : ""}</p>`;
+    ${gruppe("inkl", "Sauna inklusive", "Hier ist die Sauna mit der Karte gratis.")}${gruppe("auf", "Sauna gegen Aufpreis", "Das Bad ist gratis, die Sauna kostet extra.")}
+    <p class="fuss">Hier stehen nur Ziele, bei denen die Sauna gratis ist oder gegen Aufpreis dazukommt. Der Pfeil rechts öffnet den Eintrag ${ANDROID ? "in der NÖ-Card-App" : "auf niederoesterreich-card.at"}. Jedes Ziel gilt einmal pro Saison. Am 1. April beginnt die neue Saison, dann sind alle Häkchen wieder offen. Die Einträge der alten Saison bleiben gespeichert. Angaben laut niederoesterreich-card.at, Stand ${STAND}.${j > 2026 ? " Die Leistungen stammen noch aus der Saison 2026/27." : ""}</p>`;
 }
 const FARBE = (t) => (t.noe ? "#E0A800" : t.wc[0] !== "nein" ? "#1F6F6B" : "#3E8FB0");
 function zeigeKarte() {
@@ -189,7 +196,7 @@ function detailHtml(t) {
     <section><h3>Saunen</h3><p class="unter">${t.sn ? `${t.sn}${t.sg ? " laut Betreiber" : ""}, samt Dampfbädern und Infrarot${t.sg && t.s.length < t.sn ? ". Nicht alle sind einzeln angeführt" : ""}` : "Der Betreiber nennt keine genaue Anzahl"}</p>${t.s.length ? `<ul class="sprossen">${t.s.map((x) => sprosse(x)).join("")}</ul>` : ""}</section>
     <section><h3>Becken im Saunabereich</h3>${becken}</section>
     <section><h3>Eure Karten</h3>
-      ${t.noe ? `<div class="kasten noe"><h4>NÖ-Card: ${esc(t.noe[1])}</h4><p>${esc(t.noe[2] || "Einmal pro Saison.")}</p></div>` : t.l === "AT" ? '<div class="kasten"><h4>Keine NÖ-Card</h4><p>Nicht im Programm der Niederösterreich-Card.</p></div>' : ""}
+      ${t.noe ? `<div class="kasten noe"><h4>NÖ-Card: ${esc(t.noe[1])}</h4><p>${esc(t.noe[2] || "Einmal pro Saison.")}</p><div class="links"><a class="knopf" ${noeZiel(t)}>${ANDROID ? "In der NÖ-Card-App öffnen" : "NÖ-Card-Eintrag öffnen"}</a>${ANDROID ? `<a class="knopf" href="${noeWeb(t)}" target="_blank" rel="noopener">Eintrag auf der Webseite</a>` : ""}</div></div>` : t.l === "AT" ? '<div class="kasten"><h4>Keine NÖ-Card</h4><p>Nicht im Programm der Niederösterreich-Card.</p></div>' : ""}
       <div class="kasten"><h4>${wc}</h4><p>${esc(t.wc[1] || "Steht nicht auf der Partnerliste der WellCard.")}</p></div></section>
     <section><h3>Weiter</h3><div class="links"><a class="knopf haupt" href="https://www.google.com/maps/dir/?api=1&destination=${orte}" target="_blank" rel="noopener">Route starten</a>
       <a class="knopf" href="${esc(t.url)}" target="_blank" rel="noopener">Webseite</a>${t.su ? `<a class="knopf" href="${esc(t.su)}" target="_blank" rel="noopener">Saunabereich</a>` : ""}${t.pu ? `<a class="knopf" href="${esc(t.pu)}" target="_blank" rel="noopener">Preise</a>` : ""}

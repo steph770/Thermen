@@ -95,6 +95,8 @@ main{padding:4px 16px 0;outline:none}
 .haken[aria-checked=true] svg{opacity:1;transform:none}
 .haken path{stroke:var(--flaeche)}
 .ziel .zeile{flex:1;min-width:0;padding:12px 14px 12px 0}
+.ziel .hin{flex:none;width:52px;display:grid;place-items:center;color:var(--kachel);border-left:1px solid var(--linie)}
+.ziel .hin svg{width:20px;height:20px}
 .ziel h3{font-size:16.5px;font-weight:650;line-height:1.25}
 .ziel p{font-size:14.5px;color:var(--leise)}
 .ziel .da{color:var(--kachel);font-weight:600}
@@ -161,6 +163,8 @@ dl{margin:0}
 .kasten+.kasten{margin-top:10px}
 .kasten h4{margin:0 0 3px;font-size:16px;font-weight:650}
 .kasten p{font-size:15px}
+.kasten .links{margin-top:12px;grid-template-columns:1fr}
+.kasten .links .knopf{grid-column:auto}
 .kasten.noe{box-shadow:inset 0 0 0 2px var(--gelb)}
 .hinweis{background:var(--warn-fl);color:var(--warn);border-radius:14px;padding:12px 14px;font-size:15px;margin:16px 16px 0}
 .links{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
