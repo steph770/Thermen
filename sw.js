@@ -1,7 +1,7 @@
 // App-Gerüst: Netz zuerst (Updates kommen sofort an), offline aus dem Zwischenspeicher. Lokale Fotos: Zwischenspeicher zuerst.
-const V = "5";
+const V = "6";
 const GERUEST = `thermen-v${V}`, FOTOS = "thermen-fotos-v1";
-const DATEIEN = ["./", "index.html", `app.css?v=${V}`, `app.js?v=${V}`, `daten.js?v=${V}`, `sync.js?v=${V}`, `route.js?v=${V}`, `planer.js?v=${V}`, `wege.js?v=${V}`, `zeiten.js?v=${V}`, `firebase-config.js?v=${V}`, "fonts/fonts.css?v=1", "fonts/mona-latin.woff2", "fonts/mona-latin-ext.woff2", "vendor/leaflet.css?v=1", "vendor/leaflet.js?v=1", "manifest.webmanifest", "icons/therme.svg", "icons/therme-192.png"];
+const DATEIEN = ["./", "index.html", `app.css?v=${V}`, `app.js?v=${V}`, `daten.js?v=${V}`, `sync.js?v=${V}`, `route.js?v=${V}`, `planer.js?v=${V}`, `minikarte.js?v=${V}`, `wege.js?v=${V}`, `zeiten.js?v=${V}`, `firebase-config.js?v=${V}`, "fonts/fonts.css?v=1", "fonts/mona-latin.woff2", "fonts/mona-latin-ext.woff2", "vendor/leaflet.css?v=1", "vendor/leaflet.js?v=1", "manifest.webmanifest", "icons/therme.svg", "icons/therme-192.png"];
 
 self.addEventListener("install", (e) => e.waitUntil(caches.open(GERUEST).then((c) => c.addAll(DATEIEN)).then(() => self.skipWaiting())));
 self.addEventListener("activate", (e) => e.waitUntil(

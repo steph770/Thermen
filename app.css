@@ -237,6 +237,11 @@ textarea::placeholder,.notizfuss input::placeholder{color:var(--leise)}
 .rkarte{height:210px;border-radius:18px;overflow:hidden;border:1px solid var(--linie);background:var(--kachel-hell);z-index:0}
 .nr{width:26px;height:26px;border-radius:50%;background:#1F6F6B;color:#fff;border:2px solid #fff;display:grid;place-items:center;font:700 13px/1 "Mona Sans",sans-serif;box-shadow:0 1px 4px rgba(0,0,0,.4)}
 .nr.start{background:#10302E}
+.nr svg{width:15px;height:15px}
+.fahrzeit{height:20px;border-radius:10px;background:#fff;color:#10302E;font:650 12px/20px "Mona Sans",sans-serif;text-align:center;white-space:nowrap;box-shadow:0 0 0 1px rgba(16,48,46,.18),0 1px 3px rgba(0,0,0,.25);font-variant-numeric:tabular-nums}
+.fahrzeit.zurueck{color:#54706D}
+.rkarte .leaflet-control-attribution{font-size:10px;padding:0 5px;line-height:1.5;background:rgba(255,255,255,.8);color:#333}
+.rkarte .leaflet-control-attribution a{color:#1F6F6B}
 .hinweisbox{background:var(--kachel-hell);border-radius:16px;padding:12px 14px;margin-top:12px;display:grid;gap:10px;font-size:15px}
 .hinweisbox .knopf{justify-self:start}
 
@@ -247,6 +252,8 @@ textarea::placeholder,.notizfuss input::placeholder{color:var(--leise)}
 .tagpunkt:last-child::before{display:none}
 .tagpunkt::after{content:"";position:absolute;left:0;top:4px;width:16px;height:16px;border-radius:50%;background:var(--glut2);border:3px solid var(--dampf);box-sizing:border-box;box-shadow:0 0 0 2px var(--glut2)}
 .tagpunkt.start::after,.tagpunkt.heimpunkt::after,.tagpunkt.leerpunkt::after{background:var(--dampf);box-shadow:0 0 0 2px var(--kachel)}
+.tagpunkt.mitnr::after{display:none}
+.tagpunkt>.nr{position:absolute;left:-5px;top:-1px;border:0;box-shadow:0 0 0 3px var(--dampf)}
 .tagpunkt h3{font-size:16.5px;font-weight:700;font-stretch:104%;line-height:1.4}
 .tagpunkt.drueber .halt{opacity:.72}
 .ablauf{list-style:none;margin:2px 0 0;padding:0;color:var(--leise);font-size:15px}
@@ -283,12 +290,24 @@ textarea::placeholder,.notizfuss input::placeholder{color:var(--leise)}
 .etappe select{font-weight:600}
 .tourtipp{background:var(--flaeche);border-radius:18px;padding:14px;margin-top:14px}
 .tourtipp .summe{margin:0 0 8px}
-.tourtipp ol{list-style:none;margin:0;padding:0}
-.tourtipp li{display:flex;gap:12px;padding:9px 0;border-top:1px solid var(--linie)}
-.tourtipp li>b{width:26px;flex:none;font-weight:650;color:var(--kachel);padding-top:1px}
+.tourtipp .rkarte{height:200px;border-radius:13px}
+.tourtipp .rkarte.hoch{height:250px}
+/* Stationen: dieselben Nummern wie auf der Karte, dazwischen die Fahrzeit der Etappe */
+.stationen{list-style:none;margin:14px 0 0;padding:0}
+.stationen li{position:relative;padding-left:38px}
+.stationen li::before{content:"";position:absolute;left:11.5px;top:0;bottom:0;width:3px;background:var(--kachel);opacity:.45}
+.stationen li:first-child::before{top:13px}
+.stationen li:last-child::before{bottom:auto;height:13px}
+.station{min-height:26px}
+.station>.nr{position:absolute;left:0;top:0;border:0;box-shadow:0 0 0 2px var(--flaeche)}
+.station>.nr.start{background:var(--tinte);color:var(--flaeche)}
+.station p{font-size:14.5px;padding-top:3px}
+.station .zeile{width:100%;min-height:44px;display:block;padding-top:1px}
+.etappe2{font-size:14px;color:var(--leise);padding-top:5px;padding-bottom:7px}
+.etappe2 b{color:var(--kachel);font-weight:650}
 .tourtipp .zeile{flex:1;min-width:0}
 .tourtipp strong{display:block;font-weight:650;line-height:1.25}
-.tourtipp span{font-size:14.5px;color:var(--leise)}
+.tourtipp .zeile span{font-size:14.5px;color:var(--leise)}
 .tourtipp .knopf{width:100%;margin-top:10px}
 .eingabe{display:grid;gap:6px;font-weight:600;font-size:15px}
 .eingabe input{font-weight:400}
@@ -300,4 +319,3 @@ textarea::placeholder,.notizfuss input::placeholder{color:var(--leise)}
 .ziel.such .zeile{padding:11px 14px}
 @media (min-width:900px){.tour,.tourtipp,.reise,.umschalter,.weiter,.rkarte,.umschalter~.summe,.umschalter~.fuss,.umschalter~.knopfreihe,.umschalter~.hinweisbox,.umschalter~.warnung{max-width:760px;margin-left:auto;margin-right:auto}}
 .nb{white-space:nowrap}
-.tourtipp .summe .nb{font-size:inherit;color:inherit}

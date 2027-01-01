@@ -1,5 +1,6 @@
 // Ansicht „Route“: eigene Route mit Anschluss-Vorschlägen und fertige Routen
-import * as P from "./planer.js?v=5";
+import * as P from "./planer.js?v=6";
+import { minikarten, pin } from "./minikarte.js?v=6";
 
 const REGELN = [["noe", "NÖ-Card einlösen"], ["zeit", "Lange Saunatage"], ["weg", "Wenig Fahrzeit"]];
 const ETAPPEN = [[60, "1 Std."], [90, "1,5 Std."], [150, "2,5 Std."], [240, "4 Std."], [0, "egal"]];
@@ -9,7 +10,8 @@ const svg = (k) => `<svg viewBox="0 0 20 20" aria-hidden="true"><path d="${PFEIL
 export function route(k) {
   const { $, esc, fahrt, merk, THERMEN, NACH, LAND } = k;
   let modus = merk.lies("rmodus", "eigen"), gew = merk.lies("rgew", { noe: 1, zeit: 1, weg: 1 }), wahl = { laender: [], etappe: 150, ...merk.lies("rwahl", {}) };
-  let mehr = 5, karte = null, linie = null, zuvor = null, wartend = new Set(), speicher = { k: "", v: [] }, strassen = new Map(), sucht = false, rsuche = "";
+  const karten = minikarten(merk);
+  let mehr = 5, zuvor = null, wartend = new Set(), speicher = { k: "", v: [] }, sucht = false, rsuche = "";
 
   // ---------- Plan ----------
   function neuerPlan(stopps = []) {
@@ -62,6 +64,7 @@ export function route(k) {
     return f.art === "direkt" ? `<p class="hin">${z} Fahrt, Ankunft ${uhrzeit(f.an)}.</p>` : "";
   }
   function halt(f, i, p, e) {
+    const nr = e.tage.slice(0, i + 1).filter((x) => x.t).length;
     const n = p.stopps.length, tun = `<div class="tun"><button type="button" data-r="hoch" data-i="${i}" ${i ? "" : "disabled"} aria-label="Einen Tag früher">${svg("hoch")}</button><button type="button" data-r="runter" data-i="${i}" ${i < n - 1 ? "" : "disabled"} aria-label="Einen Tag später">${svg("runter")}</button><button type="button" data-r="weg" data-i="${i}" aria-label="Entfernen">${svg("weg")}</button></div>`;
     if (f.leer) return `<li class="tagpunkt leerpunkt"><h3>${tagName(f.datum)}</h3><div class="halt"><div class="obenauf"><p>Tag ohne Therme</p>${tun}</div></div></li>`;
     const t = f.t, warn = [], z = P.zeitenVon(t.id);
@@ -75,7 +78,7 @@ export function route(k) {
     if (f.fest && !f.zu) hin.push("Feiertag, Zeiten können abweichen.");
     if (z && z.h) hin.push(z.h); else if (z && z.q !== "s" && !f.zu) hin.push(z.q === "t" ? "Zeiten der Therme, die Sauna kann kürzer offen sein." : "Zeiten nicht vom Betreiber, bitte prüfen.");
     if (f.noe && k.saison(f.datum) !== k.saison()) hin.push("Dafür braucht ihr die neue NÖ-Card ab 1. April.");
-    return `<li class="tagpunkt ${f.drueber ? "drueber" : ""}"><h3>${tagName(f.datum)}</h3><div class="halt">
+    return `<li class="tagpunkt mitnr ${f.drueber ? "drueber" : ""}">${pin(nr)}<h3>${tagName(f.datum)}</h3><div class="halt">
       <div class="obenauf"><button type="button" class="zeile" data-auf="${t.id}"><strong>${esc(t.n)}</strong><span>${esc(t.o)}${t.l === "AT" ? "" : `, ${LAND[t.l]}`}</span></button>${tun}</div>
       ${anfahrt(f, i, p)}${f.zu || !f.dauer ? "" : `${band(f)}<p class="sauna"><b>Sauna ${spanne(f)} Uhr</b>, ${dauer(f.dauer)}${f.heimzu ? ", dann Heimfahrt" : ""}</p>`}
       ${kartenmarken(f)}${warn.map((x) => `<p class="warnung">${x}</p>`).join("")}${hin.length ? `<p class="klein">${hin.join(" ")}</p>` : ""}</div></li>`;
@@ -112,7 +115,7 @@ export function route(k) {
         <div class="knopfreihe">${a.liste.length > mehr ? '<button type="button" class="knopf" data-r="mehr">Mehr zeigen</button>' : ""}<button type="button" class="knopf" data-r="suchen">Selbst aussuchen</button>${n ? '<button type="button" class="knopf" data-r="leertag">Tag ohne Therme</button>' : ""}</div></section>`;
     } else if (n) weiter = '<p class="unter voll">Jeder Tag bis zur Rückkehr ist verplant. Für mehr Thermen die Rückkehr nach hinten schieben.</p>';
     return `${vorbei && n ? '<p class="warnung">Diese Reise liegt in der Vergangenheit. <button type="button" class="link" data-r="neuzeit">Auf das nächste Wochenende legen</button></p>' : ""}
-      ${n ? `<p class="summe">${summe(e)}</p><div id="rkarte" class="rkarte"></div>` : ""}
+      ${n ? `<p class="summe">${summe(e)}</p><div class="rkarte" data-karte="eigen"></div>` : ""}
       ${besser ? `<div class="hinweisbox"><p>In anderer Reihenfolge geht es besser: ${besser.map((s) => esc(NACH[s.id].n)).join(", dann ")}.</p><button type="button" class="knopf" data-r="ordnen">So umreihen</button></div>` : ""}
       ${n ? `<ol class="tour">${aufbruch(e, p)}${e.tage.map((f, i) => halt(f, i, p, e)).join("")}${heimfahrt(e, p)}</ol>` : ""}
       ${weiter}
@@ -126,6 +129,17 @@ export function route(k) {
   }
 
   // ---------- Fertige Routen ----------
+  function tourtipp({ e }, i, p) {
+    const r = e.r, h = e.heim, heim = esc(p.heim.n), womo = esc(p.womo.n), weg = `${dauer(r.weg)}`;
+    const ab = `${tagName(p.ab, false)} ${uhrzeit(r.ab)} ab ${heim}${r.womo ? `${r.weg ? `, ${weg} nach ${womo}` : ""}, ${r.weg ? "dort " : ""}${uhrzeit(r.start)}\u00a0weiter` : ""}`;
+    const an = `${h.spaetestens ? "Spätestens " : ""}${r.womo && r.weg ? `${uhrzeit(h.velm)} in ${womo}, ${weg} nach ${heim}, Ankunft\u00a0${uhrzeit(h.an)}` : `${uhrzeit(h.an)} zurück in ${heim}`}`;
+    const fahrtzeile = (m, text) => `<li class="etappe2"><b>${dauer(m)}</b>${text}</li>`;
+    return `<article class="tourtipp"><p class="summe">${summe(e)}</p><div class="rkarte ${e.tage.length > 4 ? "hoch" : ""}" data-karte="${i}"></div>
+      <ol class="stationen"><li class="station">${pin("")}<p>${ab}</p></li>${e.tage.map((f, j) => `${fahrtzeile(f.fahrt, f.art === "vorabend" ? " am Vorabend" : f.art === "morgens" ? ` ab ${uhrzeit(f.los)}` : "")}
+        <li class="station">${pin(j + 1)}<button type="button" class="zeile" data-auf="${f.t.id}"><strong>${esc(f.t.n)}</strong><span>${wtag(f.datum)}, Sauna ${spanne(f)}${f.noe ? `, <span class="nb">NÖ-Card${f.begrenzt ? ` ${f.t.nl} Std.` : ""}</span>` : ""}</span></button></li>`).join("")}
+        ${fahrtzeile(h.fahrt, ` ${h.spaetestens ? "spätestens " : ""}ab ${uhrzeit(h.los)}`)}<li class="station">${pin("")}<p>${an}</p></li></ol>
+      <button type="button" class="knopf haupt" data-r="nimm" data-i="${i}">Diese Route übernehmen</button></article>`;
+  }
   function fertige(p) {
     const key = JSON.stringify([p.ab, p.zu, p.heim, p.womo, p.mitWomo, gew, wahl, k.stempel()]);
     if (speicher.k !== key) speicher = { k: key, v: P.vorschlaege({ ...p, stopps: [] }, ctx, gew, { ...wahl, anzahl: 6 }) };
@@ -133,32 +147,21 @@ export function route(k) {
     return `<section class="weiter"><h2>${n > 0 ? `${n} ${n === 1 ? "Thermentag" : "Thermentage"}, ${r.n} ${r.n === 1 ? "Nacht" : "Nächte"}` : "Zu kurz"}</h2>${regelChips()}
       <div class="auswahl laender" role="group" aria-label="Länder">${Object.entries(LAND).map(([x, name]) => `<button type="button" class="chip" data-r="land" data-k="${x}" aria-pressed="${wahl.laender.includes(x)}">${name}</button>`).join("")}</div>
       <label class="etappe">Höchstens zwischen zwei Thermen<select id="r-etappe">${ETAPPEN.map(([m, t]) => `<option value="${m}" ${m === wahl.etappe ? "selected" : ""}>${t}</option>`).join("")}</select></label></section>
-      ${v.length ? v.map((x, i) => `<article class="tourtipp"><p class="summe">${summe(x.e)}</p><ol>${x.e.tage.map((f) => `<li><b>${tagName(f.datum, false)}</b><button type="button" class="zeile" data-auf="${f.t.id}"><strong>${esc(f.t.n)}</strong><span>${f.art === "vorabend" ? `${dauer(f.fahrt)} Fahrt am Vorabend` : `${dauer(f.fahrt)} Fahrt`}. Sauna ${spanne(f)}${f.noe ? `. NÖ-Card${f.begrenzt ? ` ${f.t.nl} Std.` : ""}` : ""}</span></button></li>`).join("")}</ol>
-        <p class="klein">${uhrzeit(x.e.heim.an)} zurück in ${esc(p.heim.n)}${x.e.heim.spaetestens ? ", spätestens" : ""}</p><button type="button" class="knopf haupt" data-r="nimm" data-i="${i}">Diese Route übernehmen</button></article>`).join("") : '<div class="leer"><p>Mit diesen Vorgaben gibt es keine Route. Mehr Länder, längere Etappen oder ein längerer Zeitraum helfen.</p></div>'}
+      ${v.length ? v.map((x, i) => tourtipp(x, i, p)).join("") : '<div class="leer"><p>Mit diesen Vorgaben gibt es keine Route. Mehr Länder, längere Etappen oder ein längerer Zeitraum helfen.</p></div>'}
       <p class="fuss">Eine Therme pro Tag, möglichst vom Aufsperren bis zum Schluss. NÖ-Card-Eintritte mit Zeitlimit und Bäder mit kurzen Öffnungszeiten kommen bevorzugt auf den Abreisetag. Thermen unter 50 Minuten von zu Hause schlage ich nur für den Abreisetag vor. Favoriten zählen etwas mehr. ${THERMEN.filter((t) => !P.kenntZeiten(t.id)).length} Thermen ohne bekannte Öffnungszeiten fehlen hier, in der eigenen Route gehen sie trotzdem.</p>`;
   }
 
   // ---------- Zeichnen ----------
   function zeige() {
     const p = plan(); ortePruefen(p);
-    if (karte) { karte.remove(); karte = null; }
+    karten.zu();
     $("#inhalt").innerHTML = `<div class="umschalter" role="group" aria-label="Art der Planung"><button type="button" data-r="modus" data-k="eigen" aria-pressed="${modus === "eigen"}">Meine Route</button><button type="button" data-r="modus" data-k="fertig" aria-pressed="${modus === "fertig"}">Vorschläge</button></div>
       ${reisezeit(p)}${modus === "eigen" ? eigene(p) : fertige(p)}`;
-    if (modus === "eigen" && p.stopps.some((s) => s.id)) zeichneKarte(p);
+    karten.auf([...document.querySelectorAll("[data-karte]")].map((el) => [el, kartendaten(el.dataset.karte === "eigen" ? P.rechne(p, ctx) : speicher.v[+el.dataset.karte].e)]).filter(([el, d]) => d || el.remove()));
   }
-  function zeichneKarte(p) {
-    const el = $("#rkarte"); if (!el || !window.L) { if (el) el.remove(); return; }
-    const r = P.rahmen(p), th = p.stopps.map((s) => NACH[s.id]).filter(Boolean), punkte = [r.basis.p, ...th.map((t) => t.p), r.basis.p];
-    karte = L.map(el, { zoomControl: false, attributionControl: true, scrollWheelZoom: false, dragging: false, touchZoom: false, doubleClickZoom: false, boxZoom: false, keyboard: false, zoomSnap: 0.25, zoomAnimation: false });
-    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(karte);
-    const pin = (x, text, kl) => L.marker(x, { interactive: false, keyboard: false, icon: L.divIcon({ className: "", html: `<div class="nr ${kl}">${text}</div>`, iconSize: [26, 26], iconAnchor: [13, 13] }) }).addTo(karte);
-    linie = L.polyline(strassen.get(punkte.join()) || punkte, { color: "#1F6F6B", weight: 4, opacity: 0.85 }).addTo(karte);
-    pin(r.basis.p, "", "start"); let i = 0; p.stopps.forEach((s, j) => { if (NACH[s.id]) pin(NACH[s.id].p, j + 1, ""); i++; });
-    karte.fitBounds(L.latLngBounds(punkte).pad(0.14), { animate: false });
-    const key = punkte.join(), hier = linie;
-    if (!strassen.has(key)) fetch(`https://router.project-osrm.org/route/v1/driving/${punkte.map((x) => `${x[1]},${x[0]}`).join(";")}?overview=simplified&geometries=geojson`).then((a) => (a.ok ? a.json() : null)).then((j) => {
-      if (!j || !j.routes || !j.routes[0]) return; const l = j.routes[0].geometry.coordinates.map(([a, b]) => [b, a]); strassen.set(key, l); if (linie === hier && karte) hier.setLatLngs(l);
-    }).catch(() => {});
+  function kartendaten(e) {
+    const th = e.tage.filter((f) => f.t); if (!th.length) return null;
+    return { punkte: [e.r.basis.p, ...th.map((f) => f.t.p), e.r.basis.p], zeiten: [...th.map((f) => f.fahrt), e.heim.fahrt] };
   }
 
   // ---------- Eigene Orte: suchen und Fahrzeiten laden ----------
@@ -240,5 +243,5 @@ export function route(k) {
     if (t.id === "r-zu" && t.value) { if (t.value <= p.ab) { k.melde("Die Rückkehr muss nach der Abfahrt liegen"); return k.zeichne(); } sichere({ ...p, zu: t.value }); }
     if (t.id === "r-etappe") { wahl.etappe = +t.value; merk.setz("rwahl", wahl); k.zeichne(); }
   }
-  return { zeige, klick, geaendert, dazu, eingabe(t) { if (t.id === "r-suche") { rsuche = t.value; suchListe(); } }, zu() { if (karte) { karte.remove(); karte = null; } }, drin: (id) => plan().stopps.some((s) => s.id === id) };
+  return { zeige, klick, geaendert, dazu, eingabe(t) { if (t.id === "r-suche") { rsuche = t.value; suchListe(); } }, zu: karten.zu, drin: (id) => plan().stopps.some((s) => s.id === id) };
 }
