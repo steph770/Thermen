@@ -1,0 +1,21 @@
+{
+"seiten": {
+"https://www.vodnyrajvyhne.sk/verify?redirect=/": [
+"SK",
+"EN",
+"Bezpečnostné overenie",
+"Čakám na overenie...",
+"Prečo toto vidím?",
+"Ochrana pred botmi",
+"Súkromie používateľov",
+"Prevencia DDoS",
+"Powered by hCaptcha"
+]
+},
+"fehler": [
+"https://www.sauny-vyhne.sk/ Error",
+"https://www.termalnekupalevyhne.sk/ Error"
+],
+"links": {},
+"bilder": []
+}

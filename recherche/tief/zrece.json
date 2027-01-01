@@ -1,0 +1,592 @@
+{
+"seiten": {
+"https://www.terme-zrece.eu/de/": [
+"Reservierung",
+"Fenster schließen",
+"Unterkunft auswählen",
+"Wählen Sie ein Datum aus",
+"Verfügbarkeit prüfen",
+"4",
+"Zurück zur Startseite",
+"Helfen",
+"Politika zasebnosti",
+"Nujno potrebni",
+"Izvedbeni",
+"Ciljanje",
+"Funkcionalnost",
+"Nerazvrščeni",
+"Dovoli piškotke",
+"Ne dovolim piškotkov",
+"Pokaži podrobnosti"
+],
+"https://www.terme-zrece.eu/en/": [
+"Terme Zreče | Terme Zreče",
+"Reservation",
+"Close window",
+"Select accomodation",
+"Select a date",
+"Check availability",
+"4",
+"Back to home page",
+"Help",
+"Politika zasebnosti",
+"Nujno potrebni",
+"Izvedbeni",
+"Ciljanje",
+"Funkcionalnost",
+"Nerazvrščeni",
+"Dovoli piškotke",
+"Ne dovolim piškotkov",
+"Pokaži podrobnosti"
+],
+"https://www.terme-zrece.eu/en/wellness-and-spa/sauna-village": [
+"Saunas with a Pohorje touch - Savna vas | Terme Zreče",
+"4",
+"Back to home page",
+"Help",
+"Politika zasebnosti",
+"Nujno potrebni",
+"Izvedbeni",
+"Ciljanje",
+"Funkcionalnost",
+"Nerazvrščeni",
+"Dovoli piškotke",
+"Ne dovolim piškotkov",
+"Pokaži podrobnosti"
+],
+"https://www.terme-zrece.eu/de/thermalbecken-und-wellness/saunadorf": [
+"4",
+"Zurück zur Startseite",
+"Helfen",
+"Politika zasebnosti",
+"Nujno potrebni",
+"Izvedbeni",
+"Ciljanje",
+"Funkcionalnost",
+"Nerazvrščeni",
+"Dovoli piškotke",
+"Ne dovolim piškotkov",
+"Pokaži podrobnosti"
+],
+"https://www.terme-zrece.eu/de/aktuelles-angebot/preislisten/preisliste-saundorf": [
+"4",
+"Zurück zur Startseite",
+"Helfen",
+"Politika zasebnosti",
+"Nujno potrebni",
+"Izvedbeni",
+"Ciljanje",
+"Funkcionalnost",
+"Nerazvrščeni",
+"Dovoli piškotke",
+"Ne dovolim piškotkov",
+"Pokaži podrobnosti"
+],
+"https://www.terme-zrece.eu/en/current-offer/price-lists/price-list-sauna-village": [
+"4",
+"Back to home page",
+"Help",
+"Politika zasebnosti",
+"Nujno potrebni",
+"Izvedbeni",
+"Ciljanje",
+"Funkcionalnost",
+"Nerazvrščeni",
+"Dovoli piškotke",
+"Ne dovolim piškotkov",
+"Pokaži podrobnosti"
+],
+"https://www.terme-zrece.eu/en/current-offer/price-lists": [
+"Price lists | Terme Zreče",
+"Politika zasebnosti",
+"Nujno potrebni",
+"Izvedbeni",
+"Ciljanje",
+"Funkcionalnost",
+"Nerazvrščeni",
+"Dovoli piškotke",
+"Ne dovolim piškotkov",
+"Pokaži podrobnosti"
+],
+"https://www.terme-zrece.eu/de/aktuelles-angebot/preislisten": [
+"Politika zasebnosti",
+"Nujno potrebni",
+"Izvedbeni",
+"Ciljanje",
+"Funkcionalnost",
+"Nerazvrščeni",
+"Dovoli piškotke",
+"Ne dovolim piškotkov",
+"Pokaži podrobnosti"
+],
+"https://www.terme-zrece.eu/en/current-offer/price-lists/summer-activities": [
+"4",
+"Back to home page",
+"Help",
+"Politika zasebnosti",
+"Nujno potrebni",
+"Izvedbeni",
+"Ciljanje",
+"Funkcionalnost",
+"Nerazvrščeni",
+"Dovoli piškotke",
+"Ne dovolim piškotkov",
+"Pokaži podrobnosti"
+],
+"https://www.terme-zrece.eu/en/current-offer/price-lists/winter-activities": [
+"4",
+"Back to home page",
+"Help",
+"Politika zasebnosti",
+"Nujno potrebni",
+"Izvedbeni",
+"Ciljanje",
+"Funkcionalnost",
+"Nerazvrščeni",
+"Dovoli piškotke",
+"Ne dovolim piškotkov",
+"Pokaži podrobnosti"
+]
+},
+"fehler": [],
+"links": {
+"https://www.terme-zrece.eu/de/aktuelles-angebot/preislisten": "Prislisten",
+"https://www.terme-zrece.eu/de/aktuelles-angebot/preislisten/sommeraktivitaeten": "Sommeraktivitäten",
+"https://www.terme-zrece.eu/de/aktuelles-angebot/preislisten/termalni-bazeni": "Termalni bazeni",
+"https://www.terme-zrece.eu/de/aktuelles-angebot/preislisten/preisliste-saundorf": "Preisliste Saundorf",
+"https://www.terme-zrece.eu/de/aktuelles-angebot/preislisten/winteraktivitaeten": "Winteraktivitäten",
+"https://www.terme-zrece.eu/de/thermalbecken-und-wellness/saunadorf": "Saunadorf",
+"https://www.terme-zrece.eu/en/current-offer/price-lists": "Price lists",
+"https://www.terme-zrece.eu/en/current-offer/price-lists/summer-activities": "Summer activities",
+"https://www.terme-zrece.eu/en/current-offer/price-lists/price-list-thermal-pools": "Price list thermal pools",
+"https://www.terme-zrece.eu/en/current-offer/price-lists/price-list-sauna-village": "Price list Sauna village",
+"https://www.terme-zrece.eu/en/current-offer/price-lists/winter-activities": "Winter activities",
+"https://www.terme-zrece.eu/en/wellness-and-spa/sauna-village": "Sauna village",
+"https://www.terme-zrece.eu/sl/wellness-and-spa/sauna-village": "SL",
+"https://www.terme-zrece.eu/de/wellness-and-spa/sauna-village": "DE",
+"https://www.terme-zrece.eu/it/wellness-and-spa/sauna-village": "IT",
+"https://www.terme-zrece.eu/hr/wellness-and-spa/sauna-village": "HR",
+"https://www.terme-zrece.eu/sl/thermalbecken-und-wellness/saunadorf": "SL",
+"https://www.terme-zrece.eu/en/thermalbecken-und-wellness/saunadorf": "EN",
+"https://www.terme-zrece.eu/it/thermalbecken-und-wellness/saunadorf": "IT",
+"https://www.terme-zrece.eu/hr/thermalbecken-und-wellness/saunadorf": "HR",
+"https://www.terme-zrece.eu/sl/aktuelles-angebot/preislisten/preisliste-saundorf": "SL",
+"https://www.terme-zrece.eu/en/aktuelles-angebot/preislisten/preisliste-saundorf": "EN",
+"https://www.terme-zrece.eu/it/aktuelles-angebot/preislisten/preisliste-saundorf": "IT",
+"https://www.terme-zrece.eu/hr/aktuelles-angebot/preislisten/preisliste-saundorf": "HR",
+"https://www.terme-zrece.eu/sl/current-offer/price-lists/price-list-sauna-village": "SL",
+"https://www.terme-zrece.eu/de/current-offer/price-lists/price-list-sauna-village": "DE",
+"https://www.terme-zrece.eu/it/current-offer/price-lists/price-list-sauna-village": "IT",
+"https://www.terme-zrece.eu/hr/current-offer/price-lists/price-list-sauna-village": "HR",
+"https://www.terme-zrece.eu/sl/current-offer/price-lists/summer-activities": "SL",
+"https://www.terme-zrece.eu/de/current-offer/price-lists/summer-activities": "DE",
+"https://www.terme-zrece.eu/it/current-offer/price-lists/summer-activities": "IT",
+"https://www.terme-zrece.eu/hr/current-offer/price-lists/summer-activities": "HR",
+"https://www.terme-zrece.eu/sl/current-offer/price-lists/winter-activities": "SL",
+"https://www.terme-zrece.eu/de/current-offer/price-lists/winter-activities": "DE",
+"https://www.terme-zrece.eu/it/current-offer/price-lists/winter-activities": "IT",
+"https://www.terme-zrece.eu/hr/current-offer/price-lists/winter-activities": "HR"
+},
+"bilder": [
+{
+"u": "https://cms.unitur.eu//media/qkmg1eyu/hotel-atrij.jpg?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+284,
+41
+]
+},
+{
+"u": "https://cms.unitur.eu//media/qoahsyeg/hotel-vital-terme-zrece.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+31
+]
+},
+{
+"u": "https://cms.unitur.eu//media/avajz4w5/hotel_medico_terme_zrece.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+12
+]
+},
+{
+"u": "https://cms.unitur.eu//media/n2fogr0k/vile_terme_zrece3.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+35
+]
+},
+{
+"u": "https://cms.unitur.eu//media/r01gz0xb/hotel-atrij-zrece-rogla2_p6169.jpg?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+283,
+25
+]
+},
+{
+"u": "https://cms.unitur.eu//media/1ubpta5x/rogla_zima_2018_male__024_1029x1080px.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+19
+]
+},
+{
+"u": "https://cms.unitur.eu//media/224fiuyp/terme_zreče_bazeni_notranji6_1920x1080px.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+9
+]
+},
+{
+"u": "https://cms.unitur.eu//media/hthnd0il/savna-vas-savna-na-ganku.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+19
+]
+},
+{
+"u": "https://cms.unitur.eu//media/ii4l2bv0/vile_terme_zrece_zima.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+37
+]
+},
+{
+"u": "https://cms.unitur.eu//media/zp1mqdax/terme_zreče_bazeni6_1920x1080px.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+15
+]
+},
+{
+"u": "https://cms.unitur.eu//media/qwjn2qc1/terme_zreče_bazeni5_1920x1080px.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+23
+]
+},
+{
+"u": "https://cms.unitur.eu//media/1nsdxzdj/terme_zreče_wellness_idila9.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+8
+]
+},
+{
+"u": "https://cms.unitur.eu//media/a2eazcff/osebni-trener-terme-zreče-1.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+22
+]
+},
+{
+"u": "https://cms.unitur.eu//media/ebupb4tr/terme_zreče_zdravstvo_vadba2.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+24
+]
+},
+{
+"u": "https://cms.unitur.eu//media/hopblgrz/terme-zreče-hobotnica.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+25
+]
+},
+{
+"u": "https://cms.unitur.eu//media/umlboa3y/otrosko-veselje-terme-zrece.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+41
+]
+},
+{
+"u": "https://cms.unitur.eu//media/1e4juomn/zicka-kartuzija-24.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+26
+]
+},
+{
+"u": "https://cms.unitur.eu//media/ybglzras/terme_zrece_gozdni_vodni_park_otroci.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+24
+]
+},
+{
+"u": "https://cms.unitur.eu//media/bmihkqht/rogla_adrenalinsko_sankališče_-zlodejevo5_1920x1080px.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+26
+]
+},
+{
+"u": "https://cms.unitur.eu//media/zn0jawqs/rogla-športna-dvorana-ekipa.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+23
+]
+},
+{
+"u": "https://cms.unitur.eu//media/rgsnz210/kolesarka-na-pohorju.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+29
+]
+},
+{
+"u": "https://cms.unitur.eu//media/dvtnmcm4/terme-zrece-pohodnistvo.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+49
+]
+},
+{
+"u": "https://cms.unitur.eu//media/mrrnmeq0/nordijska-hoja.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+30
+]
+},
+{
+"u": "https://cms.unitur.eu//media/mgrpiuqh/medgeneracijski-vadbeni-park-s-seniorji.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+20
+]
+},
+{
+"u": "https://cms.unitur.eu//media/zlmidkba/rogla_dec_23_male_19_1029x1080px.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+30
+]
+},
+{
+"u": "https://cms.unitur.eu//media/poljletb/tek-na-smuceh.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+18
+]
+},
+{
+"u": "https://cms.unitur.eu//media/ff5lbs5m/krpljanje-rogla2.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+32
+]
+},
+{
+"u": "https://cms.unitur.eu//media/udqpc1lz/terme_zreče_zdravstvo_šota3.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+12
+]
+},
+{
+"u": "https://cms.unitur.eu//media/jenoyk0p/terme_zreče_zdravstvo_medico_center_fizioterepija2.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+15
+]
+},
+{
+"u": "https://cms.unitur.eu//media/md4lkx1i/terme-zrece-posvet-pri-zdravniku.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+9
+]
+},
+{
+"u": "https://cms.unitur.eu//media/cbicp0ft/terme-zreče-seminarska-zdruzena.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+16
+]
+},
+{
+"u": "https://cms.unitur.eu//media/axfcjgmk/terme-zrece-poroka-foto.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+41
+]
+},
+{
+"u": "https://cms.unitur.eu//media/q2cbzw0i/terme-zrece-poroka-dekoracija.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+11
+]
+},
+{
+"u": "https://cms.unitur.eu//media/jq0p0gco/rogla-team-building2.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+16
+]
+},
+{
+"u": "https://cms.unitur.eu//media/p4cbaczv/fitnes-terme-zrece.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+22
+]
+},
+{
+"u": "https://cms.unitur.eu//media/zbkhxhjc/terme-zrece-testenine.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+35
+]
+},
+{
+"u": "https://cms.unitur.eu//media/3panszvl/rogla_adrenalinsko_sankališče_-zlodejevo7_3840x2160px.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+22
+]
+},
+{
+"u": "https://cms.unitur.eu//media/23pnjrqb/joga-terme-zrece.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+32
+]
+},
+{
+"u": "https://cms.unitur.eu//media/azvlzc0h/medgeneracijski-vadbeni-park-10.webp?width=500",
+"a": "",
+"w": "home",
+"g": [
+500,
+281,
+37
+]
+},
+{
+"u": "https://cms.unitur.eu/media/hthnd0il/savna-vas-savna-na-ganku.webp?width=1200",
+"a": "og",
+"w": "sauna",
+"g": [
+1200,
+675,
+79
+]
+}
+]
+}

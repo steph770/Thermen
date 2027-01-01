@@ -1,0 +1,595 @@
+{
+"seiten": {
+"https://www.avita.at/de/therme/sauna-garten-eden": [
+"Sauna Garten Eden | Sauna in Bad Tatzmannsdorf – Avita",
+"Zustimmung",
+"Details",
+"[#IABV2SETTINGS#]",
+"Über Cookies",
+"Mehr anzeigen",
+"[#GPC_BANNER_ICON#]",
+"[#GPC_TOAST_TEXT#]",
+"Einwilligungsauswahl",
+"Notwendig",
+"Präferenzen",
+"Statistiken",
+"Marketing",
+"Details zeigen",
+"11",
+"Notwendige Cookies helfen dabei, eine Webseite nutzbar zu machen, indem sie Grundfunktionen wie Seitennavigation und Zugriff auf sichere Bereiche der Webseite ermöglichen. Die Webseite kann ohne diese Cookies n",
+"Cookiebot",
+"1",
+"CookieConsent",
+"Maximale Speicherdauer",
+": 1 Jahr",
+"Typ",
+": HTTP-Cookie",
+"Google",
+"7",
+"test_cookie",
+": 1 Tag",
+"_GRECAPTCHA",
+": 180 Tage",
+"_grecaptcha",
+": Beständig",
+": HTML Local Storage",
+"rc::a",
+"rc::b",
+": Sitzung",
+"rc::c",
+"rc::f",
+"ct.captcha-delivery.com",
+"dd_testcookie",
+"thefork.com",
+"datadome",
+"www.avita.at",
+"PHPSESSID",
+"0",
+"10",
+"Microsoft",
+"4",
+"_clck",
+"_clsk",
+"c.gif",
+": Pixel-Tracker",
+"_cltk",
+"avita.at",
+"2",
+"FPID",
+": 400 Tage",
+"FPLC",
+"load.mes.avita.at",
+"3",
+"_ga",
+": 2 Jahre",
+"_ga_#",
+"_xsd",
+"utm_content",
+"24",
+"Meta Platforms, Inc.",
+"_fbp",
+": 3 Monate",
+"lastExternalReferrer",
+"lastExternalReferrerTime",
+"_gcl_au",
+"pagead/1p-user-list/#",
+"13",
+"_uetsid",
+"_uetvid",
+"_uetsid_exp",
+"_uetvid_exp",
+"MR [x2]",
+": 7 Tage",
+"MUID [x2]",
+"SRM_B",
+"ANONCHK",
+"SM",
+"_gcl_ls",
+"5",
+"stape_uid",
+"Anstehend",
+"utm_campaign",
+"utm_medium",
+"utm_source",
+"utm_term",
+"Nicht klassifiziert",
+"9",
+"application.dailypoint.com",
+"snaptidlive",
+"_sbpee",
+"pixel.byspotify.com",
+"__spdt",
+"webbox3.interalp-touristik.com",
+"ia_auth",
+"widget.thefork.com",
+"ddOriginalReferrer",
+"referer",
+"user_agent",
+"[#BULK_CONSENT_TITLE#]",
+"[#BULK_CONSENT_DOMAINS#]",
+"aktualisiert",
+"[#IABV2_TITLE#]",
+"[#IABV2_BODY_INTRO#]",
+"[#IABV2_BODY_PREFERENCE_INTRO#]",
+"[#IABV2_LABEL_PURPOSES#]",
+"[#IABV2_BODY_PURPOSES_INTRO#]",
+"[#IABV2_BODY_PURPOSES#]",
+"[#IABV2_LABEL_FEATURES#]",
+"[#IABV2_BODY_FEATURES_INTRO#]",
+"[#IABV2_BODY_FEATURES#]",
+"[#IABV2_LABEL_PARTNERS#]",
+"[#IABV2_BODY_PARTNERS_INTRO#]",
+"[#IABV2_BODY_PARTNERS#]",
+"Ablehnen",
+"Auswahl erlauben",
+"Anpassen",
+"Alle zulassen",
+"Zum Hauptinhalt springen",
+"Silvester in der Therme",
+"31.12.2026 | 17:30",
+"Prickelnde Wellnesstage",
+"3 Nächte",
+"ab € 1.333",
+"ab € 222",
+"Spa Suite Sparkling",
+"70 Min.",
+"€ 194",
+"Suche",
+"Buchen Sie Ihren Aufenthalt",
+"Zimmer buchen",
+"Hotel-Angebote",
+"Thermentickets & Liegen",
+"Tagespakete",
+"Spa Treatments",
+"Gutscheine",
+"Unsere",
+"Kontakt",
+"Hotel",
+"resort@avita.at",
+"+43 3353 8990-0",
+"Therme",
+"therme@avita.at",
+"+43 3353 8990-610",
+"Spa"
+]
+},
+"fehler": [],
+"links": {
+"https://www.avita.at/de/therme/sauna-garten-eden": "Zustimmung",
+"https://www.avita.at/de/therme/oeffnungszeiten-preise": "Öffnungszeiten & Preise",
+"https://shop.avita.at/tickets/category/": "Thermentickets & Liegen",
+"https://www.avita.at/en/thermal-spa/sauna-garten-eden": "EN"
+},
+"bilder": [
+{
+"u": "https://www.avita.at/bilder/hotel/aussenansicht/333/image-thumb__333__seoOgImage/avita-aussenansicht-therme-und-hotel-avita-resort.cadaaaf0.jpg",
+"a": "og",
+"w": "sauna",
+"g": [
+1536,
+1024,
+299
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/ruhebereiche/deluxe-deck/580/image-thumb__580__mainNavigationTeaser/deluxe-deck-detail-picknick-frizzante-michaelgreoessingerfotografie~-~media--72cf3f9c--query@2x.90ae8cec.webp",
+"a": "",
+"w": "sauna",
+"g": [
+720,
+890,
+21
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/ruhebereiche/deluxe-deck/580/image-thumb__580__mainNavigationTeaser/deluxe-deck-detail-picknick-frizzante-michaelgreoessingerfotografie~-~media--72cf3f9c--query@2x.90ae8cec.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+720,
+890,
+59
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/ruhebereiche/deluxe-deck/580/image-thumb__580__mainNavigationTeaser/deluxe-deck-detail-picknick-frizzante-michaelgreoessingerfotografie@2x.b8edb10c.webp",
+"a": "",
+"w": "sauna",
+"g": [
+810,
+1000,
+24
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/ruhebereiche/deluxe-deck/580/image-thumb__580__mainNavigationTeaser/deluxe-deck-detail-picknick-frizzante-michaelgreoessingerfotografie@2x.b8edb10c.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+810,
+1000,
+71
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/ruhebereiche/deluxe-deck/576/image-thumb__576__mainNavigationTeaser/deluxe-deck-paar-geht-entlang-der-liegen-michaelgreoessingerfotografie~-~media--72cf3f9c--query@2x.f2e93987.webp",
+"a": "",
+"w": "sauna",
+"g": [
+720,
+890,
+37
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/ruhebereiche/deluxe-deck/576/image-thumb__576__mainNavigationTeaser/deluxe-deck-paar-geht-entlang-der-liegen-michaelgreoessingerfotografie~-~media--72cf3f9c--query@2x.f2e93987.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+720,
+890,
+96
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/ruhebereiche/deluxe-deck/576/image-thumb__576__mainNavigationTeaser/deluxe-deck-paar-geht-entlang-der-liegen-michaelgreoessingerfotografie@2x.832fe071.webp",
+"a": "",
+"w": "sauna",
+"g": [
+810,
+1000,
+43
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/ruhebereiche/deluxe-deck/576/image-thumb__576__mainNavigationTeaser/deluxe-deck-paar-geht-entlang-der-liegen-michaelgreoessingerfotografie@2x.832fe071.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+810,
+1000,
+115
+]
+},
+{
+"u": "https://www.avita.at/bilder/spa/spa-behandlungen/819/image-thumb__819__mainNavigationTeaser/spa-suite-sparkling~-~media--72cf3f9c--query@2x.1d7cfdc6.webp",
+"a": "",
+"w": "sauna",
+"g": [
+720,
+890,
+50
+]
+},
+{
+"u": "https://www.avita.at/bilder/spa/spa-behandlungen/819/image-thumb__819__mainNavigationTeaser/spa-suite-sparkling~-~media--72cf3f9c--query@2x.1d7cfdc6.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+720,
+890,
+107
+]
+},
+{
+"u": "https://www.avita.at/bilder/spa/spa-behandlungen/819/image-thumb__819__mainNavigationTeaser/spa-suite-sparkling@2x.fe5200cd.webp",
+"a": "",
+"w": "sauna",
+"g": [
+810,
+1000,
+61
+]
+},
+{
+"u": "https://www.avita.at/bilder/spa/spa-behandlungen/819/image-thumb__819__mainNavigationTeaser/spa-suite-sparkling@2x.fe5200cd.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+810,
+1000,
+132
+]
+},
+{
+"u": "https://www.avita.at/bilder/hotel/zimmer/wellnesszimmer-premium/495/image-thumb__495__booking_overlay/wellnesszimmer-premium-zimmeransicht-avita-resort@2x.52d0d638.webp",
+"a": "",
+"w": "sauna",
+"g": [
+600,
+600,
+34
+]
+},
+{
+"u": "https://www.avita.at/bilder/hotel/zimmer/wellnesszimmer-premium/495/image-thumb__495__booking_overlay/wellnesszimmer-premium-zimmeransicht-avita-resort@2x.52d0d638.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+600,
+600,
+62
+]
+},
+{
+"u": "https://www.avita.at/bilder/hotel/hotel-wellnessbereich/379/image-thumb__379__booking_overlay/infinity-pool-paar-am-rand-mit-ausblick-michaelgreoessingerfotografie@2x.103fcb97.webp",
+"a": "",
+"w": "sauna",
+"g": [
+600,
+600,
+24
+]
+},
+{
+"u": "https://www.avita.at/bilder/hotel/hotel-wellnessbereich/379/image-thumb__379__booking_overlay/infinity-pool-paar-am-rand-mit-ausblick-michaelgreoessingerfotografie@2x.103fcb97.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+600,
+600,
+53
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/ruhebereiche/ruheraeume-sauna/ruheraum-meditativ/781/image-thumb__781__booking_overlay/ruheraum-meditativ-avita-resort@2x.56b97869.webp",
+"a": "",
+"w": "sauna",
+"g": [
+600,
+600,
+38
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/ruhebereiche/ruheraeume-sauna/ruheraum-meditativ/781/image-thumb__781__booking_overlay/ruheraum-meditativ-avita-resort@2x.56b97869.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+600,
+600,
+77
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/ruhebereiche/day-spa-lounge/608/image-thumb__608__booking_overlay/day-spa-lounge-gemeinsame-auszeit-avita-resort@2x.1dfd72fb.webp",
+"a": "",
+"w": "sauna",
+"g": [
+600,
+600,
+19
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/ruhebereiche/day-spa-lounge/608/image-thumb__608__booking_overlay/day-spa-lounge-gemeinsame-auszeit-avita-resort@2x.1dfd72fb.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+600,
+600,
+49
+]
+},
+{
+"u": "https://www.avita.at/bilder/spa/spa-behandlungen/712/image-thumb__712__booking_overlay/premium-spa-hot-stone-seitenansicht-avita-resort@2x.ee7d1d52.webp",
+"a": "",
+"w": "sauna",
+"g": [
+600,
+600,
+3
+]
+},
+{
+"u": "https://www.avita.at/bilder/spa/spa-behandlungen/712/image-thumb__712__booking_overlay/premium-spa-hot-stone-seitenansicht-avita-resort@2x.ee7d1d52.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+600,
+600,
+13
+]
+},
+{
+"u": "https://www.avita.at/bilder/hotel/bar-lobby/351/image-thumb__351__booking_overlay/hotelbar-detail-getraenkekarte-michaelgreoessingerfotografie@2x.d33cd971.webp",
+"a": "",
+"w": "sauna",
+"g": [
+600,
+600,
+14
+]
+},
+{
+"u": "https://www.avita.at/bilder/hotel/bar-lobby/351/image-thumb__351__booking_overlay/hotelbar-detail-getraenkekarte-michaelgreoessingerfotografie@2x.d33cd971.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+600,
+600,
+38
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/garten-eden/schneesauna/646/image-thumb__646__teaserRow/schneesauna-mann-mit-schnee-bad-tatzmannsdorf-tourismus-karl-schrotter~-~media--76b1bdfe--query@2x.d69f8df8.webp",
+"a": "",
+"w": "sauna",
+"g": [
+846,
+600,
+13
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/garten-eden/schneesauna/646/image-thumb__646__teaserRow/schneesauna-mann-mit-schnee-bad-tatzmannsdorf-tourismus-karl-schrotter~-~media--76b1bdfe--query@2x.d69f8df8.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+846,
+600,
+43
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/garten-eden/schneesauna/646/image-thumb__646__teaserRow/schneesauna-mann-mit-schnee-bad-tatzmannsdorf-tourismus-karl-schrotter~-~media--92aa2fb2--query@2x.3d62dd46.webp",
+"a": "",
+"w": "sauna",
+"g": [
+998,
+708,
+17
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/garten-eden/schneesauna/646/image-thumb__646__teaserRow/schneesauna-mann-mit-schnee-bad-tatzmannsdorf-tourismus-karl-schrotter~-~media--92aa2fb2--query@2x.3d62dd46.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+998,
+708,
+56
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/garten-eden/schneesauna/646/image-thumb__646__teaserRow/schneesauna-mann-mit-schnee-bad-tatzmannsdorf-tourismus-karl-schrotter~-~media--0f9b86cf--query@2x.96df6b75.webp",
+"a": "",
+"w": "sauna",
+"g": [
+624,
+416,
+8
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/garten-eden/schneesauna/646/image-thumb__646__teaserRow/schneesauna-mann-mit-schnee-bad-tatzmannsdorf-tourismus-karl-schrotter~-~media--0f9b86cf--query@2x.96df6b75.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+624,
+416,
+26
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/garten-eden/schneesauna/646/image-thumb__646__teaserRow/schneesauna-mann-mit-schnee-bad-tatzmannsdorf-tourismus-karl-schrotter~-~media--3f079e97--query@2x.1439de73.webp",
+"a": "",
+"w": "sauna",
+"g": [
+746,
+496,
+11
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/garten-eden/schneesauna/646/image-thumb__646__teaserRow/schneesauna-mann-mit-schnee-bad-tatzmannsdorf-tourismus-karl-schrotter~-~media--3f079e97--query@2x.1439de73.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+746,
+496,
+34
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/garten-eden/schneesauna/646/image-thumb__646__teaserRow/schneesauna-mann-mit-schnee-bad-tatzmannsdorf-tourismus-karl-schrotter~-~media--72cf3f9c--query@2x.d2bed788.webp",
+"a": "",
+"w": "sauna",
+"g": [
+706,
+470,
+10
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/garten-eden/schneesauna/646/image-thumb__646__teaserRow/schneesauna-mann-mit-schnee-bad-tatzmannsdorf-tourismus-karl-schrotter~-~media--72cf3f9c--query@2x.d2bed788.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+706,
+470,
+32
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/garten-eden/schneesauna/646/image-thumb__646__teaserRow/schneesauna-mann-mit-schnee-bad-tatzmannsdorf-tourismus-karl-schrotter@2x.bd75aa47.webp",
+"a": "",
+"w": "sauna",
+"g": [
+672,
+448,
+9
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/garten-eden/schneesauna/646/image-thumb__646__teaserRow/schneesauna-mann-mit-schnee-bad-tatzmannsdorf-tourismus-karl-schrotter@2x.bd75aa47.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+672,
+448,
+29
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/sauna-garten-eden/233/image-thumb__233__teaserRow/uhudler-sauna-c-avita-resort~-~media--76b1bdfe--query@2x.dd3a6e41.webp",
+"a": "",
+"w": "sauna",
+"g": [
+846,
+600,
+51
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/sauna-garten-eden/233/image-thumb__233__teaserRow/uhudler-sauna-c-avita-resort~-~media--76b1bdfe--query@2x.dd3a6e41.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+846,
+600,
+105
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/sauna-garten-eden/233/image-thumb__233__teaserRow/uhudler-sauna-c-avita-resort~-~media--92aa2fb2--query@2x.ae59b6d7.webp",
+"a": "",
+"w": "sauna",
+"g": [
+998,
+708,
+68
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/sauna-garten-eden/233/image-thumb__233__teaserRow/uhudler-sauna-c-avita-resort~-~media--92aa2fb2--query@2x.ae59b6d7.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+998,
+708,
+143
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/sauna-garten-eden/233/image-thumb__233__teaserRow/uhudler-sauna-c-avita-resort~-~media--0f9b86cf--query@2x.f6fe2124.webp",
+"a": "",
+"w": "sauna",
+"g": [
+624,
+416,
+29
+]
+},
+{
+"u": "https://www.avita.at/bilder/therme/sauna-garten-eden/233/image-thumb__233__teaserRow/uhudler-sauna-c-avita-resort~-~media--0f9b86cf--query@2x.f6fe2124.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+624,
+416,
+57
+]
+}
+]
+}
