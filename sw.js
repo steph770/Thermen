@@ -1,5 +1,5 @@
 // App-Gerüst: Netz zuerst (Updates kommen sofort an), offline aus dem Zwischenspeicher. Lokale Fotos: Zwischenspeicher zuerst.
-const V = "2";
+const V = "3";
 const GERUEST = `thermen-v${V}`, FOTOS = "thermen-fotos-v1";
 const DATEIEN = ["./", "index.html", `app.css?v=${V}`, `app.js?v=${V}`, `daten.js?v=${V}`, `sync.js?v=${V}`, `firebase-config.js?v=${V}`, "fonts/fonts.css?v=1", "fonts/mona-latin.woff2", "fonts/mona-latin-ext.woff2", "vendor/leaflet.css?v=1", "vendor/leaflet.js?v=1", "manifest.webmanifest", "icons/therme.svg", "icons/therme-192.png"];
 

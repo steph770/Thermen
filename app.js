@@ -1,6 +1,6 @@
-import { THERMEN, STAND } from "./daten.js?v=2";
-import { verbinde } from "./sync.js?v=2";
-import config from "./firebase-config.js?v=2";
+import { THERMEN, STAND } from "./daten.js?v=3";
+import { verbinde } from "./sync.js?v=3";
+import config from "./firebase-config.js?v=3";
 
 const $ = (s, w = document) => w.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -74,7 +74,8 @@ function marken(t) {
   if (t.id === "abbach") m.push('<span class="marke warn">Schließt am 1. Februar</span>');
   return m.length ? `<div class="marken">${m.join("")}</div>` : "";
 }
-const bild = (b, t, extra = "") => `<img src="${esc(b.u)}" alt="${esc(b.w === "a" ? `${t.n}, Außenansicht` : `${t.n}, Saunabereich`)}" loading="lazy" decoding="async" ${b.u.startsWith("bilder/") ? "" : 'referrerpolicy="no-referrer"'} ${extra}>`;
+const WAS = { a: "Außenansicht", s: "Saunabereich", b: "Badebereich" };
+const bild = (b, t, extra = "") => `<img src="${esc(b.u)}" alt="${esc(`${t.n}, ${WAS[b.w]}`)}" loading="lazy" decoding="async" ${b.u.startsWith("bilder/") ? "" : 'referrerpolicy="no-referrer"'} ${extra}>`;
 const host = (u) => { try { return new URL(u).host.replace(/^www\./, ""); } catch (e) { return u; } };
 const suchText = new Map(THERMEN.map((t) => [t.id, [t.n, t.o, LAND[t.l], ...t.s.map((x) => x[0]), ...(t.b || []).map((x) => x[0]), t.x].join(" ").toLowerCase()]));
 
@@ -113,7 +114,7 @@ function zeichne() {
   ({ liste: zeigeListe, noe: zeigeNoe, karte: zeigeKarte }[ansicht] || zeigeListe)();
 }
 function karteHtml(t) {
-  const a = t.bi.filter((b) => b.w === "a"), s = t.bi.filter((b) => b.w === "s");
+  const a = t.bi.filter((b) => b.w === "a"), s = t.bi.filter((b) => b.w !== "a");
   const b = [...a.slice(0, 1), ...s.slice(0, a.length ? 2 : 3)]; if (b.length < 3) b.push(...a.slice(1, 4 - b.length));
   return `<article class="karte"><button type="button" class="oeffnen" data-auf="${t.id}">
     <div class="mosaik n${Math.min(3, b.length)}">${b.length ? b.slice(0, 3).map((x) => bild(x, t)).join("") : "Kein Foto verfügbar"}</div>
@@ -177,7 +178,7 @@ function sprosse(x, blau) {
   return `<li class="sprosse"><span>${esc(x[0])}</span><span class="g ${g ? "" : "kg"}">${g || "keine Angabe"}</span>${x[2] ? `<span class="strich"><i style="left:${Math.min(97, auf(x[2][0]))}%;width:${Math.max(0, auf(x[2][1]) - auf(x[2][0]))}%;background:${blau ? "var(--sole)" : glut((x[2][0] + x[2][1]) / 2)}"></i></span>` : ""}</li>`;
 }
 function detailHtml(t) {
-  const a = t.bi.filter((b) => b.w === "a"), s = t.bi.filter((b) => b.w === "s"), frei = t.bi.filter((b) => b.q), betr = t.bi.length > frei.length;
+  const a = t.bi.filter((b) => b.w === "a"), s = t.bi.filter((b) => b.w !== "a"), frei = t.bi.filter((b) => b.q), betr = t.bi.length > frei.length;
   const TEXT = { nackt: ["Textilfrei", ""], gemischt: ["Teils textilfrei", "Zonen oder Tage mit Badekleidung"], badekleidung: ["Mit Badekleidung", ""], "?": ["Keine Angabe", t.l === "AT" || t.l === "DE" ? "In Österreich und Bayern meist textilfrei" : ""] }[t.t];
   const orte = encodeURIComponent(`${t.n}, ${t.o}`);
   const becken = t.t === "badekleidung" ? '<p class="unter">In diesem Bad gilt überall Badekleidung, es gibt keinen Nacktbereich mit Becken.</p>'
@@ -185,7 +186,7 @@ function detailHtml(t) {
     : `<p class="unter">${t.b.length} ${t.b.length === 1 ? "Becken" : "Beckenarten"}${t.t === "?" ? ". Ob hier Badekleidung gilt, steht nicht auf der Webseite" : ""}</p><ul class="sprossen">${t.b.map((x) => sprosse(x, true)).join("")}</ul>`;
   const wc = { ja: "WellCard gilt", teil: "WellCard mit Einschränkung", nein: "Keine WellCard" }[t.wc[0]];
   return `<div class="innen"><div class="zurueck"><button type="button" data-zu><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Zurück</button></div>
-    ${t.bi.length ? `<div class="galerie">${[...a, ...s].map((b) => `<figure>${bild(b, t)}<figcaption>${b.w === "a" ? "Außen" : "Saunabereich"}</figcaption></figure>`).join("")}</div>
+    ${t.bi.length ? `<div class="galerie">${[...a, ...s].map((b) => `<figure>${bild(b, t)}<figcaption>${b.w === "a" ? "Außen" : WAS[b.w]}</figcaption></figure>`).join("")}</div>
     <p class="nachweis">${frei.map((b) => `Außenfoto: <a href="${esc(b.l)}" target="_blank" rel="noopener">${esc(b.q)}</a>`).join("<br>")}${frei.length && betr ? "<br>" : ""}${betr ? `${frei.length ? "Übrige Fotos" : "Fotos"}: ${esc(host(t.url))}, direkt von der Webseite des Betreibers geladen` : ""}</p>` : ""}
     <div class="kopfteil"><h2>${esc(t.n)}</h2><p class="ort">${esc(t.o)}, ${LAND[t.l]}</p>${t.x ? `<p class="x">${esc(t.x)}</p>` : ""}${abhakenHtml(t)}</div>
     ${t.h ? `<p class="hinweis">${esc(t.h)}</p>` : ""}
