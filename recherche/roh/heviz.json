@@ -1,0 +1,103 @@
+{
+"id": "heviz",
+"fehler": [],
+"seiten": {
+"HOME https://spaheviz.hu/": [
+"RU >> 26°C",
+"8380 Hévíz, Dr. Schulhof Vilmos sétány 1. >> GPS: N 46° 47,188', E 17° 11,460'",
+"Medencefürdő nyitvatartás és árak",
+"E-mail: elojegyzes@spaheviz.hu >> 26°C"
+],
+"SAUNA https://spaheviz.hu/en/lake-bath/therapy-and-wellness.html": [
+"RU >> 26°C",
+"The wellness department in the Festetics Day Spa provides a relaxing and rejuvenating experience with its the sauna therapy sessions and jacuzzi.",
+"8380 Hévíz, Dr. Schulhof Vilmos sétány 1. >> GPS: N 46° 47,188', E 17° 11,460'",
+"Poolbath",
+"Hotel Spa Hévíz**** >> 26°C"
+],
+"SAUNA https://spaheviz.hu/de/seebad/therapie-und-wellness.html": [
+"RU >> 26°C",
+"8380 Hévíz, Dr. Schulhof Vilmos sétány 1. >> GPS: N 46° 47,188', E 17° 11,460'",
+"Hotel Spa Hévíz**** >> 26°C"
+],
+"PREIS https://jegy.spaheviz.hu/en/shopping/category/admission-tickets": [
+"Tickets and passes with wellness and sauna access",
+"Details / 2-hour ticket / Valid for 2 hours of bathing and a single entry. If the time limit is exceeded, a su >> 3 000 Ft",
+"Valid for 2 hours of bathing and a single entry. If the time limit is exceeded, a surcharge will be charged fo >> Electronic (0 Ft)",
+"Type of delivery: / Electronic (0 Ft) / Total >> 0 Ft",
+"Details / 2-hour senior ticket / Entitles the holder to 2 hours of bathing with a single admission. A surcharg >> 2 500 Ft",
+"Entitles the holder to 2 hours of bathing with a single admission. A surcharge applies for every additional 30 >> Electronic (0 Ft)",
+"Details / 2-hour student ticket / Entitles the holder to 2 hours of bathing with a single admission. A surchar >> 2 500 Ft",
+"Details / 2-hour child ticket / Entitles the holder to 2 hours of bathing with a single admission. A surcharge >> 1 500 Ft",
+"Details / 2-hour group ticket / Discounted 2-hour admission for groups of 20 or more, paid in one transaction. >> 2 500 Ft",
+"Discounted 2-hour admission for groups of 20 or more, paid in one transaction. Valid for a single admission; a >> Electronic (0 Ft)"
+],
+"PREIS https://jegy.spaheviz.hu/de/einkaufen/kategorie/eintrittskarten": [
+"Eintrittskarten und Dauerkarten mit Wellness- und Saunabereich",
+"Details / 2-Stunden-Ticket / Berechtigt zu 2 Stunden Badezeit und einmaligem Eintritt. Bei Zeitüberschreitung  >> 3 000 Ft",
+"Berechtigt zu 2 Stunden Badezeit und einmaligem Eintritt. Bei Zeitüberschreitung wird für jede angefangene hal >> Elektronisch (0 Ft)",
+"Übernahmemodus: / Elektronisch (0 Ft) / insgesamt >> 0 Ft",
+"Details / 2-Stunden-Ticket für Senioren / Berechtigt zu 2 Stunden Badezeit und einmaligem Eintritt. Bei Zeitüb >> 2 500 Ft",
+"Details / 2-Stunden-Ticket für Schüler und Studenten / Berechtigt zu 2 Stunden Badezeit und einmaligem Eintrit >> 2 500 Ft",
+"Details / 2-Stunden-Ticket für Kinder / Berechtigt zu 2 Stunden Badezeit und einmaligem Eintritt. Bei Zeitüber >> 1 500 Ft",
+"Details / 2-Stunden-Gruppenticket / Ermäßigter 2-Stunden-Eintritt für Gruppen ab 20 Personen, bei Zahlung in e >> 2 500 Ft",
+"Ermäßigter 2-Stunden-Eintritt für Gruppen ab 20 Personen, bei Zahlung in einem Gesamtbetrag. Berechtigt zum ei >> Elektronisch (0 Ft)"
+],
+"PREIS https://jegy.spaheviz.hu/vasarlas/kategoria/belepojegyek": [
+"Belépők és bérletek a wellness- és szaunavilág használatával",
+"Részletek / 2 órás belépőjegy / 2 órás fürdőzésre, egyszeri belépésre jogosít. Időtúllépés esetén minden megke >> 3 000 Ft",
+"2 órás fürdőzésre, egyszeri belépésre jogosít. Időtúllépés esetén minden megkezdett 30 perc után pótdíjat szám >> Elektronikus (0 Ft)",
+"Átvétel módja: / Elektronikus (0 Ft) / összesen >> 0 Ft",
+"Részletek / Senior 2 órás jegy / 2 órás fürdőzésre, egyszeri belépésre jogosít. Időtúllépés esetén minden megk >> 2 500 Ft",
+"Részletek / Diák 2 órás jegy / 2 órás fürdőzésre, egyszeri belépésre jogosít. Időtúllépés esetén minden megkez >> 2 500 Ft",
+"Részletek / Gyerek 2 órás jegy / 2 órás fürdőzésre, egyszeri belépésre jogosít. Időtúllépés esetén minden megk >> 1 500 Ft",
+"Részletek / Csoportos 2 órás jegy / Kedvezményes 2 órás belépőjegy csoportoknak, 20 főtől, egy összegben fizet >> 2 500 Ft",
+"Kedvezményes 2 órás belépőjegy csoportoknak, 20 főtől, egy összegben fizetve. Egyszeri belépésre jogosít, időt >> Elektronikus (0 Ft)"
+],
+"PREIS https://spaheviz.hu/cimke/jegy/esemenyek.html": []
+},
+"home": "https://spaheviz.hu/",
+"titel": "Hévízi Szent András Reumakórház és Gyógyfürdő",
+"bilder": [
+{
+"u": "https://spaheviz.hu/images/media/67/a0/9b/c6/67a09bc669a23455603791.jpg",
+"a": "og",
+"w": "home",
+"g": [
+1920,
+1440,
+413
+]
+},
+{
+"u": "https://spaheviz.hu/images/media/67/a0/89/11/67a0891137e6b084729981.jpg",
+"a": "og",
+"w": "sauna",
+"g": [
+1920,
+1281,
+222
+]
+},
+{
+"u": "https://spaheviz.hu/build/images/nis2.png",
+"a": "NIS2",
+"w": "sauna",
+"g": [
+1052,
+1529,
+32
+]
+},
+{
+"u": "https://spaheviz.hu/images/media/67/9c/93/00/679c9300cd5ca166377115.jpg",
+"a": "og",
+"w": "sauna",
+"g": [
+1920,
+1281,
+222
+]
+}
+]
+}

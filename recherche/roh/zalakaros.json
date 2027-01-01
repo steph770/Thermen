@@ -1,0 +1,9 @@
+{
+"id": "zalakaros",
+"fehler": [
+"https://www.furdo-zalakaros.hu/: ConnectTimeout",
+"https://zalakarosfurdo.hu/: SSLError",
+"https://www.zalakarosfurdo.hu/: SSLError"
+],
+"seiten": {}
+}

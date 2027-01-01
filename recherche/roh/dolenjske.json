@@ -1,0 +1,322 @@
+{
+"id": "dolenjske",
+"fehler": [],
+"seiten": {
+"HOME https://www.terme-krka.com/": [
+"Sprostitev in krepitev zdravja – s kopanjem, savnanjem, plesom."
+],
+"SAUNA https://www.terme-krka.com/de/dolenjske-toplice": [
+"Das Vitarium Spa & Beauty ist das Paradies der Thermalbäder, der erfrischenden Wannenbäder, der belebenden Massagen und der stärkenden Saunas.",
+"Die jüngsten Gäste erwarten dort verschiedene Spielgeräte, ein Planschbecken und ein spannendes Abenteuer mit dem frechen Maskottchen Medo Tedo.",
+"erwarten Sie mit erstklassigem Komfort sowie direktem Zugang zu den Pools und einem vielfältigen Wellnessangebot."
+],
+"SAUNA https://www.terme-krka.com/de/vitarium": [
+"Auch Saunen, Thermalbäder und Wellness-Detox-Bäder und -Behandlungen leisten einen wichtigen Beitrag zur Entspannung und Regeneration des Körpers.",
+"Auch wenn der Stress positiv ist, machen sich die Folgen der Adrenalinausschüttung und der längeren Cortisol-Ansammlung bemerkbar.",
+"Ich liebe entgiftende Bäder, Saunen und Meerwasser. Das sind drei Gründe, warum ich vom Strunjaner Detox-Programm so begeistert bin."
+],
+"SAUNA https://www.terme-krka.com/en/dolenjske-toplice": [
+"The Vitarium Spa & Beauty is a lavish land of thermal pools, refreshing baths, energising massages and beneficial saunas.",
+"For young children there is also a play area and splash pools, as well as entertainment provided by Teddy the Bear.",
+"welcome you with top-level comfort and easy access to the pools and a wide range of wellness services."
+],
+"SAUNA https://www.terme-krka.com/en/vitarium": [
+"Saunas, thermal pools and wellness detox baths and treatments also make an important contribution to the relaxation and regeneration of the body.",
+"»I love detox baths, saunas and sea water. These are three reasons why I am enthusiastic about Strunjan's detoxification program."
+]
+},
+"home": "https://www.terme-krka.com/",
+"titel": "Terme Krka",
+"bilder": [
+{
+"u": "https://www.terme-krka.com/assets/Terme-Krka-zdravilisca-in-hoteli__FitWzEyMDAsNjMwXQ.jpg",
+"a": "og",
+"w": "home",
+"g": [
+1200,
+630,
+425
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/960x960/TDT/Oddih-v-Termah-Dolenjske-Toplice__FillWzcwMCw0MDBd_ExtRewriteWyJqcGciLCJ3ZWJwIl0.webp",
+"a": "",
+"w": "sauna",
+"g": [
+700,
+400,
+116
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/960x960/TDT/Oddih-v-Termah-Dolenjske-Toplice__FillWzcwMCw0MDBd.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+700,
+400,
+129
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/Uploads/Dolenjske-Toplice-notranji-bazeni__FillWzcwMCw0MDBd_ExtRewriteWyJKUEciLCJ3ZWJwIl0.webp",
+"a": "",
+"w": "sauna",
+"g": [
+700,
+400,
+54
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/Uploads/Dolenjske-Toplice-notranji-bazeni__FillWzcwMCw0MDBd.JPG",
+"a": "",
+"w": "sauna",
+"g": [
+700,
+400,
+72
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/Uploads/Terme-Dolenjske-Toplice-Zen-Hotel-Wellness__FillWzcwMCw0MDBd_ExtRewriteWyJqcGciLCJ3ZWJwIl0.webp",
+"a": "",
+"w": "sauna",
+"g": [
+700,
+400,
+35
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/Uploads/Terme-Dolenjske-Toplice-Zen-Hotel-Wellness__FillWzcwMCw0MDBd.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+700,
+400,
+59
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/12-Polni-energije-polni-zivljenja/TermeKrka_2024_ForeverYoung_JernejKokol-WEB-43__ScaleMaxWidthWzcwMF0_ExtRewriteWyJqcGciLCJ3ZWJwIl0.webp",
+"a": "",
+"w": "sauna",
+"g": [
+700,
+277,
+62
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/12-Polni-energije-polni-zivljenja/TermeKrka_2024_ForeverYoung_JernejKokol-WEB-43__ScaleMaxWidthWzcwMF0.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+700,
+277,
+71
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/12-Polni-energije-polni-zivljenja/TermeKrka_2024_ForeverYoung_JernejKokol-WEB-43__ScaleMaxWidthWzEwMDBd_ExtRewriteWyJqcGciLCJ3ZWJwIl0.webp",
+"a": "",
+"w": "sauna",
+"g": [
+1000,
+396,
+111
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/12-Polni-energije-polni-zivljenja/TermeKrka_2024_ForeverYoung_JernejKokol-WEB-43__ScaleMaxWidthWzEwMDBd.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1000,
+396,
+129
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/12-Polni-energije-polni-zivljenja/TermeKrka_2024_ForeverYoung_JernejKokol-WEB-43__ScaleMaxWidthWzE5MDBd_ExtRewriteWyJqcGciLCJ3ZWJwIl0.webp",
+"a": "",
+"w": "sauna",
+"g": [
+1900,
+751,
+265
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/12-Polni-energije-polni-zivljenja/TermeKrka_2024_ForeverYoung_JernejKokol-WEB-43__ScaleMaxWidthWzE5MDBd.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1900,
+751,
+341
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/Uploads/vsebina/Terme-Dolenjske-Toplice-zen4__ScaleMaxWidthWzUwMF0_ExtRewriteWyJqcGciLCJ3ZWJwIl0.webp",
+"a": "",
+"w": "sauna",
+"g": [
+500,
+250,
+21
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/Uploads/vsebina/Terme-Dolenjske-Toplice-zen4__ScaleMaxWidthWzUwMF0.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+500,
+250,
+31
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/Uploads/vsebina/Terme-Dolenjske-Toplice-zen4__ScaleMaxWidthWzE5MDBd_ExtRewriteWyJqcGciLCJ3ZWJwIl0.webp",
+"a": "",
+"w": "sauna",
+"g": [
+1700,
+850,
+105
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/Uploads/vsebina/Terme-Dolenjske-Toplice-zen4__ScaleMaxWidthWzE5MDBd.jpg",
+"a": "Terme Dolenjske Toplice zen4",
+"w": "sauna",
+"g": [
+1700,
+850,
+122
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/Uploads/vsebina/Terme-Dolenjske-Toplice-masaze__ScaleMaxWidthWzUwMF0_ExtRewriteWyJqcGciLCJ3ZWJwIl0.webp",
+"a": "",
+"w": "sauna",
+"g": [
+500,
+375,
+32
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/Uploads/vsebina/Terme-Dolenjske-Toplice-masaze__ScaleMaxWidthWzUwMF0.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+500,
+375,
+42
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/Uploads/vsebina/Terme-Dolenjske-Toplice-masaze__ScaleMaxWidthWzE5MDBd_ExtRewriteWyJqcGciLCJ3ZWJwIl0.webp",
+"a": "",
+"w": "sauna",
+"g": [
+1900,
+1425,
+208
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/Uploads/vsebina/Terme-Dolenjske-Toplice-masaze__ScaleMaxWidthWzE5MDBd.jpg",
+"a": "Terme Dolenjske Toplice masaze",
+"w": "sauna",
+"g": [
+1900,
+1425,
+344
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/Uploads/vsebina/Terme-Dolenjske-Toplice-Balnea-FUN-druzina-__ScaleMaxWidthWzUwMF0_ExtRewriteWyJqcGciLCJ3ZWJwIl0.webp",
+"a": "",
+"w": "sauna",
+"g": [
+500,
+340,
+42
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/Uploads/vsebina/Terme-Dolenjske-Toplice-Balnea-FUN-druzina-__ScaleMaxWidthWzUwMF0.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+500,
+340,
+52
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/Uploads/vsebina/Terme-Dolenjske-Toplice-Balnea-FUN-druzina-__ScaleMaxWidthWzE5MDBd_ExtRewriteWyJqcGciLCJ3ZWJwIl0.webp",
+"a": "",
+"w": "sauna",
+"g": [
+1900,
+1291,
+262
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/Uploads/vsebina/Terme-Dolenjske-Toplice-Balnea-FUN-druzina-__ScaleMaxWidthWzE5MDBd.jpg",
+"a": "Terme Dolenjske Toplice Balnea FUN druzina ",
+"w": "sauna",
+"g": [
+1900,
+1291,
+390
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/Uploads/vsebina/Terme-Dolenjske-Toplice-BalneaArt__ScaleMaxWidthWzUwMF0_ExtRewriteWyJqcGciLCJ3ZWJwIl0.webp",
+"a": "",
+"w": "sauna",
+"g": [
+500,
+375,
+40
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/Uploads/vsebina/Terme-Dolenjske-Toplice-BalneaArt__ScaleMaxWidthWzUwMF0.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+500,
+375,
+53
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/Uploads/vsebina/Terme-Dolenjske-Toplice-BalneaArt__ScaleMaxWidthWzE5MDBd_ExtRewriteWyJqcGciLCJ3ZWJwIl0.webp",
+"a": "",
+"w": "sauna",
+"g": [
+1900,
+1425,
+262
+]
+},
+{
+"u": "https://www.terme-krka.com/assets/Uploads/vsebina/Terme-Dolenjske-Toplice-BalneaArt__ScaleMaxWidthWzE5MDBd.jpg",
+"a": "Terme Dolenjske Toplice BalneaArt",
+"w": "sauna",
+"g": [
+1900,
+1425,
+413
+]
+}
+]
+}

@@ -1,0 +1,10 @@
+{
+"id": "aussee",
+"fehler": [
+"https://www.vitalresort-aussee.at/: ConnectionError",
+"https://www.narzissen-vital-resort.at/: ConnectionError",
+"https://www.badausseevital.at/: ConnectionError",
+"https://www.vitalbad-aussee.at/: SSLError"
+],
+"seiten": {}
+}

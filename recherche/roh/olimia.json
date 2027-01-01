@@ -1,0 +1,43 @@
+{
+"id": "olimia",
+"fehler": [],
+"seiten": {
+"HOME https://www.olimia-group.com/sl/terme-olimia/": [],
+"PREIS https://www.olimia-group.com/de/terme-olimia/geschenkkarten-und-tickets/": [],
+"PREIS https://www.olimia-group.com/en/terme-olimia/gift-cards-and-tickets/": []
+},
+"home": "https://www.olimia-group.com/sl/terme-olimia/",
+"titel": "Terme Olimia",
+"bilder": [
+{
+"u": "https://cms.olimia-group.com/media/g4wheu3r/share-terme-olimia.webp",
+"a": "og",
+"w": "home",
+"g": [
+1200,
+630,
+104
+]
+},
+{
+"u": "https://media.olimia-group.com/media/1q3clhqq/wellness_orhidelia_terme_olimia.webp?width=1920",
+"a": "Wellness Orhidelia Terme Olimia",
+"w": "home",
+"g": [
+1920,
+1080,
+167
+]
+},
+{
+"u": "https://www.olimia-group.com/images/maskota-levcek-oli.webp",
+"a": "",
+"w": "home",
+"g": [
+557,
+851,
+50
+]
+}
+]
+}

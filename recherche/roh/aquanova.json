@@ -1,0 +1,49 @@
+{
+"id": "aquanova",
+"fehler": [
+"https://www.aquanova.at/: HTTP 403"
+],
+"seiten": {
+"HOME https://niederoesterreich-card.at/ausflugsziel/a-aqua-nova": [
+"Die großzügige Saunalandschaft, Restaurant, Friseur, Solarium, Massage und ein Shop runden das Angebot im Haus ab.",
+"Sauna-Tageskarte gegen Aufpreis erhältlich",
+"Einmalige Tageskarte für den Badebereich ohne Sauna",
+"Bade- und Saunaschluss 21 Uhr;",
+"Ersparnis-Check"
+]
+},
+"home": "https://niederoesterreich-card.at/ausflugsziel/a-aqua-nova",
+"titel": "Aqua Nova – Freier Eintritt mit der NÖ-CARD",
+"bilder": [
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/social-1080/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1hcXVhLW5vdmEvTm9lQzI0X1dSQV8yOTdfQXF1YU5vdmEuanBn?v=1740994480&s=0Vd5zGIvwtxOxUP7B5COgx",
+"a": "og",
+"w": "home",
+"g": [
+1080,
+608,
+174
+]
+},
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1hcXVhLW5vdmEvTm9lQzI0X1dSQV8yOTdfQXF1YU5vdmEuanBn?v=1740994480&s=Z3in7myHiOfyr8P36iJvLL",
+"a": "Erlebnis(frei)bad Aqua Nova",
+"w": "home",
+"g": [
+1600,
+900,
+344
+]
+},
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9uaWVkZXJvZXN0ZXJyZWljaC1jYXJkLmF0L2Ntcy9tZWRpYS91c2VyLXN1Ym1pc3Npb25zLzcyOC8wOV9EU0NfMDUwNGtrLmpwZw?v=1737103399&s=oUWy82jegufOnpyY0V8WFc",
+"a": "Erlebnis(frei)bad Aqua Nova",
+"w": "home",
+"g": [
+1600,
+900,
+225
+]
+}
+]
+}

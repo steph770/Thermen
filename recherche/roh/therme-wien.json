@@ -1,0 +1,442 @@
+{
+"id": "therme-wien",
+"fehler": [],
+"seiten": {
+"HOME https://thermewien.at/": [
+"Becken",
+"Sauna",
+"SaunaStein",
+"Tageskarte Therme mit Kabine inkl. Sauna",
+"sauna",
+"Ruhepool zu zweit",
+"mit Drink im Solebecken oder wir gönnen uns gleich einen ganzen Verwöhn- und Wellness-Tag mit Sauna und Massage.",
+"Danach noch in die Sauna und dann im Kaminzimmer nachruhen."
+],
+"SAUNA https://thermewien.at/bereich/sauna": [
+"Ihre Sauna in Wien: für Damen, Herren oder Gemischt",
+"Becken",
+"Sauna",
+"SaunaStein",
+"Tageskarte Therme mit Kästchen inkl. Sauna",
+"Tageskarte Therme mit Kabine inkl. Sauna",
+"Saunen",
+"Saunaregeln",
+"„Studien haben gezeigt, dass regelmäßige Saunaanwendungen verschiedenste positive Gesundheitseffekte aufweisen.",
+"Günstige Wirkungen sind insbesondere im Herz-Kreislaufsystem bemerkbar, aber auch das Immunsystem kann von regelmäßigen Saunabesuchen profitieren.",
+"Die vorteilhaften Effekte von Saunaanwendungen auf das Immunsystem sind primär auf die Hyperthermie zurückzuführen.“",
+"Sinneszauber im Saunastein",
+"Erleben Sie jeden Dienstag in der Damensauna",
+"und lassen Sie sich in den Dampfbädern",
+"Herrensauna",
+"reichen wir am Dienstag in den Dampfbädern zu den geführten Zeiten anstelle des Peelingsalzes ebenfalls spezielle Peeling-Cremen mit",
+"Die Saunen im SaunaStein",
+"Damensauna",
+"Gemischte Sauna",
+"Gemischte Sauna >> Finnische Sauna(90 °C)",
+"Ein Saunabesuch bei 90 °C stärkt die körpereigenen Abwehrkräfte, schützt gegen Erkältungen, Wetterfühligkeit und sorgt auch für verbesserten Schlaf.",
+"Ein Saunabesuch bei 90 °C stärkt die körpereigenen Abwehrkräfte, schüt >> Bio-Sauna (65 °C)",
+"Wenn die finnische Sauna zu heiß ist, man das echte „Saunafeeling“ aber nicht missen möchte, dann ist die schonende Variante, die Bio-Sauna mit 65 °C, die perfekte Lösung.",
+"Wenn die finnische Sauna zu heiß ist, man das echte „Saunafeeling“ abe >> Dampfbad (45 °C)",
+"Bei 45 bis 50 °C entspannt das Dampfbad, beruhigt die Nerven und Muskeln. Zusätzlich belebt der heiße Dampf die Haut und befreit die Atemwege.",
+"Bei 45 bis 50 °C entspannt das Dampfbad, beruhigt die Nerven und Muske >> Tepidarium (38 °C)",
+"Das berühmte Bad der Antike regt bei trockener Luft und einer Raumtemperatur zwischen 38 °C und 40 °C die Durchblutung des Körpers an.",
+"Das berühmte Bad der Antike regt bei trockener Luft und einer Raumtemp >> Finnische Sauna(90 °C)",
+"Ein Saunabesuch bei 90 °C stärkt die körpereigenen Abwehrkräfte, schüt >> Dampfbad (45 °C)",
+"Bei 45 bis 50 °C entspannt das Dampfbad, beruhigt die Nerven und Muske >> Laconium (50°C)",
+"Die angenehme Trockenhitze (ca. 50 °C) nach römischem Vorbild regt zum langsamen Schwitzen an und fördert damit die Entgiftung und Entschlackung des Körpers.",
+"Die angenehme Trockenhitze (ca. 50 °C) nach römischem Vorbild regt zum >> Finnische Sauna(90 °C)",
+"Bei 45 bis 50 °C entspannt das Dampfbad, beruhigt die Nerven und Muske >> Laconium (50 °C)",
+"im SaunaStein",
+"Aufgusszeiten",
+"Die Becken",
+"Warmwasserbecken",
+"Warmwasserbecken >> 34 °C",
+"Außenbereich der Gemischten Sauna",
+"Warmsprudelbecken",
+"Warmsprudelbecken >> 36 °C",
+"Wer es nach der Sauna ein bisschen belebter haben möchte, auf den wartet bereits das Warmsprudelbecken. Im",
+"Außenbereich aller drei Saunabereiche",
+"gelegen, lädt es als eine Art Whirlpool zum Entspannen ein.",
+"Tauchbecken"
+],
+"SAUNA https://thermewien.at/bereich/sauna/": [
+"Ihre Sauna in Wien: für Damen, Herren oder Gemischt",
+"Becken",
+"Sauna",
+"SaunaStein",
+"Tageskarte Therme mit Kästchen inkl. Sauna",
+"Tageskarte Therme mit Kabine inkl. Sauna",
+"Saunen",
+"Saunaregeln",
+"„Studien haben gezeigt, dass regelmäßige Saunaanwendungen verschiedenste positive Gesundheitseffekte aufweisen.",
+"Günstige Wirkungen sind insbesondere im Herz-Kreislaufsystem bemerkbar, aber auch das Immunsystem kann von regelmäßigen Saunabesuchen profitieren.",
+"Die vorteilhaften Effekte von Saunaanwendungen auf das Immunsystem sind primär auf die Hyperthermie zurückzuführen.“",
+"Sinneszauber im Saunastein",
+"Erleben Sie jeden Dienstag in der Damensauna",
+"und lassen Sie sich in den Dampfbädern",
+"Herrensauna",
+"reichen wir am Dienstag in den Dampfbädern zu den geführten Zeiten anstelle des Peelingsalzes ebenfalls spezielle Peeling-Cremen mit",
+"Die Saunen im SaunaStein",
+"Damensauna",
+"Gemischte Sauna",
+"Gemischte Sauna >> Finnische Sauna(90 °C)",
+"Ein Saunabesuch bei 90 °C stärkt die körpereigenen Abwehrkräfte, schützt gegen Erkältungen, Wetterfühligkeit und sorgt auch für verbesserten Schlaf.",
+"Ein Saunabesuch bei 90 °C stärkt die körpereigenen Abwehrkräfte, schüt >> Bio-Sauna (65 °C)",
+"Wenn die finnische Sauna zu heiß ist, man das echte „Saunafeeling“ aber nicht missen möchte, dann ist die schonende Variante, die Bio-Sauna mit 65 °C, die perfekte Lösung.",
+"Wenn die finnische Sauna zu heiß ist, man das echte „Saunafeeling“ abe >> Dampfbad (45 °C)",
+"Bei 45 bis 50 °C entspannt das Dampfbad, beruhigt die Nerven und Muskeln. Zusätzlich belebt der heiße Dampf die Haut und befreit die Atemwege.",
+"Bei 45 bis 50 °C entspannt das Dampfbad, beruhigt die Nerven und Muske >> Tepidarium (38 °C)",
+"Das berühmte Bad der Antike regt bei trockener Luft und einer Raumtemperatur zwischen 38 °C und 40 °C die Durchblutung des Körpers an.",
+"Das berühmte Bad der Antike regt bei trockener Luft und einer Raumtemp >> Finnische Sauna(90 °C)",
+"Ein Saunabesuch bei 90 °C stärkt die körpereigenen Abwehrkräfte, schüt >> Dampfbad (45 °C)",
+"Bei 45 bis 50 °C entspannt das Dampfbad, beruhigt die Nerven und Muske >> Laconium (50°C)",
+"Die angenehme Trockenhitze (ca. 50 °C) nach römischem Vorbild regt zum langsamen Schwitzen an und fördert damit die Entgiftung und Entschlackung des Körpers.",
+"Die angenehme Trockenhitze (ca. 50 °C) nach römischem Vorbild regt zum >> Finnische Sauna(90 °C)",
+"Bei 45 bis 50 °C entspannt das Dampfbad, beruhigt die Nerven und Muske >> Laconium (50 °C)",
+"im SaunaStein",
+"Aufgusszeiten",
+"Die Becken",
+"Warmwasserbecken",
+"Warmwasserbecken >> 34 °C",
+"Außenbereich der Gemischten Sauna",
+"Warmsprudelbecken",
+"Warmsprudelbecken >> 36 °C",
+"Wer es nach der Sauna ein bisschen belebter haben möchte, auf den wartet bereits das Warmsprudelbecken. Im",
+"Außenbereich aller drei Saunabereiche",
+"gelegen, lädt es als eine Art Whirlpool zum Entspannen ein.",
+"Tauchbecken"
+],
+"SAUNA https://thermewien.at/shop/gutscheine/tageskarte-therme-mit-kabine-inkl-sauna/": [
+"Gutschein: Tageskarte Therme mit Kabine inkl. Sauna",
+"Becken",
+"Sauna",
+"Tageskarte Therme mit Kabine inkl. Sauna",
+"inklusive Sauna",
+"Von der finnischen Sauna über das Dampfbad bis zum Tepidarium bietet die Therme Wien alles was das Saunaherz begehrt.",
+"Keine Barablöse. Preise laut Aushang. Nicht kumulierbar mit anderen Aktionen."
+],
+"SAUNA2 https://thermewien.at/en/area/sauna/": [
+"Your sauna in Vienna: for women, men or mixed | THERME WIEN",
+"Swimming pools",
+"Sauna",
+"Sauna Stone",
+"Sauna surcharge € 15,00",
+"Day ticket spa with locker incl. sauna",
+"Day ticket spa with cubicle incl. sauna",
+"Saunas",
+"Sauna rules",
+"“Studies show that regular sauna sessions have a wide range of positive health effects.",
+"They’re particularly good for the cardiovascular system, but regular sauna visits are also beneficial to the immune system.",
+"The favourable effects of sauna sessions on the immune system are primarily attributable to hyperthermia.”",
+"Sensual Magic in the Sauna Stone",
+"every Tuesday in the women’s sauna.",
+"in the steam rooms instead of the usual peeling salt available on other days.",
+"The spa peeling creams are provided during the guided steam bath sessions, while the magical candlelit ambiance can be enjoyed from 2pm until the sauna closes.",
+"men’s sauna",
+"instead of peeling salt during the guided steam room sessions on Tuesdays.",
+"The saunas",
+"in the Sauna Stone",
+"Ladies’ sauna",
+"Men's sauna",
+"Mixed sauna",
+"Mixed sauna >> Finnish sauna (90°C)",
+"A session in the 90°C Finnish sauna boosts the body’s defences, provides protection against colds and helps reduce sensitivity to weather conditions, while also promoting better sleep.",
+"A session in the 90°C Finnish sauna boosts the body’s defences, provid >> Bio sauna (65°C)",
+"If the Finnish sauna is a little too hot for you, but you still don’t want to miss out on an authentic sauna feeling, then at a gentler 65°C the bio sauna is the perfect solution.",
+"If the Finnish sauna is a little too hot for you, but you still don’t  >> Steam bath (45°C)",
+"At 45-50°C, the steam bath is great for calming jangled nerves and releasing muscular tension. The hot steam also revitalises the skin and clears the airways.",
+"At 45-50°C, the steam bath is great for calming jangled nerves and rel >> Tepidarium (38°C)",
+"Popular since ancient times. Our tepidarium stimulates the body’s circulation with dry air and a room temperature of between 38°C and 40°C.",
+"Popular since ancient times. Our tepidarium stimulates the body’s circ >> Finnish sauna (90°C)",
+"A session in the 90°C Finnish sauna boosts the body’s defences, provid >> Steam room (45°C)",
+"At 45-50°C, the steam room is great for calming jangled nerves and releasing muscular tension. The hot steam also revitalises the skin and clears the airways.",
+"At 45-50°C, the steam room is great for calming jangled nerves and rel >> Laconium (50°C)"
+],
+"SAUNA2 https://thermewien.at/shop/gutscheine/tageskarte-therme-mit-kaestchen-inkl-sauna/": [
+"Gutschein: Tageskarte Therme mit Kabine mit Kästchen inkl. Sauna",
+"Becken",
+"Sauna",
+"Tageskarte Therme mit Kästchen inkl. Sauna",
+"inklusive Sauna",
+"Von der finnischen Sauna über das Dampfbad bis zum Tepidarium bietet die Therme Wien alles was das Saunaherz begehrt.",
+"Keine Barablöse. Preise laut Aushang. Nicht kumulierbar mit anderen Aktionen."
+],
+"SAUNA2 https://thermewien.at/en/shop/vouchers/day-ticket-spa-with-cubicle-incl-sauna/": [
+"Voucher: Day ticket spa with cubicle incl. sauna | THERME WIEN",
+"Swimming pools",
+"Sauna",
+"Day ticket spa with cubicle incl. sauna",
+"include admission to the sauna",
+"Free yourself from the stresses and strains of everyday life with a sauna bath.",
+"From the Finnish sauna and the steam bath to the tepidarium, Therme Wien offers everything that a true sauna lover’s heart desires."
+],
+"PREIS https://thermewien.at/oeffnungszeiten/": [
+"Sauna"
+],
+"PREIS https://thermewien.at/shop/tickets/": [
+" | Preis >> 3 Std. Therme mit Kästchen | ab € 31,00",
+" | Preis / 3 Std. Therme mit Kästchen | ab € 31,00 >> 3 Std. Therme mit Kabine | ab € 35,00",
+"3 Std. Therme mit Rollstuhlkabine | ab € 28,00",
+"Tageskarte Therme mit Kästchen | ab € 40,00",
+"Tageskarte Therme mit Kabine | ab € 44,00",
+"Tageskarte Therme mit Rollstuhlkabine | ab € 35,20",
+"Tageskarte Therme mit Kästchen inkl. Sauna | ab € 55,00",
+"Tageskarte Therme mit Kabine inkl. Sauna | ab € 59,03",
+"Tageskarte Therme mit Kästchen inkl. Sauna | ab € 55,00 / Tageskarte Therme mit Kabine inkl. Sauna | ab € 59,0 >> Familien-Ticket | ab € 70,50",
+"After-Work-Ticket mit Kästchen | € 35,50",
+"Familien-Ticket | ab € 70,50 /  | Preis / After-Work-Ticket mit Kästchen | € 35,50 >> After-Work-Ticket mit Kabine | € 39,50",
+"After-Work-Kombi-Ticket mit Kästchen | € 39,50",
+"After-Work-Kombi-Ticket mit Kabine | € 43,50",
+"Sauna"
+],
+"PREIS https://thermewien.at/unsere-thermen-preise/": [
+"Sauna",
+"Stundenkarte / (bis zu 3 Stunden) / mit Kästchen >> € 31,00",
+"mit Kästchen / € 31,00 / mit Kabine >> € 35,00",
+"€ 35,00 / Mitbenutzer:innen / Erwachsener >> € 30,00",
+"Erwachsener / € 30,00 / Jugendlicher >> € 21,50",
+"Jugendlicher / € 21,50 / Kind >> € 20,00",
+"Tageskarte / (ab 6 Stunden) / mit Kästchen >> € 40,00",
+"mit Kästchen / € 40,00 / mit Kabine >> € 44,00",
+"€ 44,00 / Mitbenutzer:innen / Erwachsener >> € 39,00",
+"Erwachsener / € 39,00 / Jugendlicher >> € 25,10",
+"Jugendlicher / € 25,10 / Kind >> € 23,60",
+"Aufpreis Sauna",
+"Auch gültig in den Sommerferien, jedoch ausgenommen weitere Wiener Schulferien und Feiertage. / Angebote / Auf >> € 15,00",
+"Aufpreis Sauna / € 15,00 / Relax! Tagesurlaub >> € 109,00",
+"€ 109,00 / Relax! Afternoon (ab 16 Uhr) / nach Verfügbarkeit vor Ort buchbar >> € 69,00",
+"€ 5,- Gutschein für die Thermenkulinarik",
+"mit gefüllter Leih-Badetasche / oder / € 5,- Gutschein für die Thermenkulinarik >> € 35,50",
+"mit gefüllter Leih-Badetasche / und / € 5,- Gutschein für die Thermenkulinarik >> € 39,50",
+"€ 39,50 / Zusatzangebote / Infrarot-Kabine >> € 9,50",
+"Infrarot-Kabine / € 9,50 / AlphaSphere >> € 9,50",
+"AlphaSphere / € 9,50 / Solarium (ab 18 Jahren) >> ab € 7,00",
+"Solarium (ab 18 Jahren) / ab € 7,00 / Leih-Badetuch >> € 7,50",
+"Leih-Badetuch / € 7,50 / Leih-Bademantel >> € 11,00",
+"Leih-Bademantel / € 11,00 / All-In-Leih-Badetasche >> ab € 15,50",
+"Parken / Tiefgarage für Gäste / bis 3,5 Std. >> € 6,50",
+"bis 3,5 Std. / € 6,50 / jede weitere Stunde >> € 1,00",
+"jede weitere Stunde / € 1,00 / Tageskarte ab 6 Std. >> € 9,00",
+"Bei Verlust des Chip-Armbandes verrechnen wir zusätzlich € 20,00.",
+"Tageskarte Therme / mit Kästchen / Ihr garantierter Tageseintritt in die Therme Wien mit Kästchen. >> ab € 40,00",
+"Tageskarte Therme mit Kästchen inkl. Sauna",
+"Ticket / Tageskarte Therme mit Kästchen inkl. Sauna / Ihr garantierter Eintritt in die Therme Wien. >> ab € 55,00",
+"Reservierung / Relax! Tagesurlaub / Wertvolle Wohlfühl-Zeit in der Thermen-Business-Class. >> € 109,00",
+"Ticket / Wohlfühl-Ticket / Ihr Kombi-Ticket aus Therme und Massage. >> € 91,00",
+"Ticket / Sommer-Wohlfühl-Ticket / Ihr Kombi-Ticket aus Therme und Massage. >> € 81,00",
+"Ticket / Sommer-Genuss-Ticket / Ihr Sommer-Service mit exklusivem Liegebereich. >> € 57,00",
+"Ticket / Sommer-Ticket Tageskarte Therme mit Kästchen / Ihr garantierter Tageseintritt in die Therme Wien im S >> ab € 34,37",
+"Sommer-Ticket Tageskarte Therme mit Kästchen inkl. Sauna",
+"Ihr garantierter Tageseintritt in die Therme Wien im Sommer mit Kästchen inkl. Sauna.",
+"Ticket / Sommer-Ticket Tageskarte Therme mit Kästchen inkl. Sauna / Ihr garantierter Tageseintritt in die Ther >> ab € 48,93"
+],
+"PREIS https://thermewien.at/unsere-massage-preise/": [
+"Klassische Massagen | Preis >> Klassische Massage 25 Min. | € 46,50",
+"Klassische Massagen | Preis / Klassische Massage 25 Min. | € 46,50 >> Klassische Massage 50 Min. | € 87,00",
+"Klassische Massage mit Aromaöl 25 Min. | € 49,50",
+"Klassische Massage mit Aromaöl 50 Min. | € 90,00",
+"Nacken-Schulter-Massage 25 Min. | € 46,50",
+"Antistressmassage – die „Sanfte“ 50 Min. | € 92,50",
+"Nacken-Schulter-Massage 25 Min. | € 46,50 / Spezialmassagen | Preis / Antistressmassage – die „Sanfte“ 50 Min. >> Detoxingmassage 25 Min. | € 51,00",
+"Spezialmassagen | Preis / Antistressmassage – die „Sanfte“ 50 Min. | € 92,50 / Detoxingmassage 25 Min. | € 51, >> Detoxingmassage 50 Min. | € 92,50",
+"Antistressmassage – die „Sanfte“ 50 Min. | € 92,50 / Detoxingmassage 25 Min. | € 51,00 / Detoxingmassage 50 Mi >> Energiepunktmassage 25 Min. | € 51,00",
+"Detoxingmassage 25 Min. | € 51,00 / Detoxingmassage 50 Min. | € 92,50 / Energiepunktmassage 25 Min. | € 51,00 >> Energiepunktmassage 50 Min. | € 92,50",
+"Detoxingmassage 50 Min. | € 92,50 / Energiepunktmassage 25 Min. | € 51,00 / Energiepunktmassage 50 Min. | € 92 >> Faszienmassage 25 Min. | € 51,00",
+"Energiepunktmassage 25 Min. | € 51,00 / Energiepunktmassage 50 Min. | € 92,50 / Faszienmassage 25 Min. | € 51, >> Fußreflexzonenmassage 25 Min. | € 51,00",
+"Energiepunktmassage 50 Min. | € 92,50 / Faszienmassage 25 Min. | € 51,00 / Fußreflexzonenmassage 25 Min. | € 5 >> Hot Stone Massage 25 Min. | € 51,00",
+"Faszienmassage 25 Min. | € 51,00 / Fußreflexzonenmassage 25 Min. | € 51,00 / Hot Stone Massage 25 Min. | € 51, >> Hot Stone Massage 50 Min. | € 92,50",
+"Fußreflexzonenmassage 25 Min. | € 51,00 / Hot Stone Massage 25 Min. | € 51,00 / Hot Stone Massage 50 Min. | €  >> Individualmassage 50 Min. | € 92,50",
+"Hot Stone Massage 25 Min. | € 51,00 / Hot Stone Massage 50 Min. | € 92,50 / Individualmassage 50 Min. | € 92,5 >> Lymphdrainage 25 Min. | € 51,00",
+"Hot Stone Massage 50 Min. | € 92,50 / Individualmassage 50 Min. | € 92,50 / Lymphdrainage 25 Min. | € 51,00 >> Lymphdrainage 50 Min. | € 92,50",
+"Individualmassage 50 Min. | € 92,50 / Lymphdrainage 25 Min. | € 51,00 / Lymphdrainage 50 Min. | € 92,50 >> Moor Balance 25 Min. | € 51,00",
+"Lymphdrainage 25 Min. | € 51,00 / Lymphdrainage 50 Min. | € 92,50 / Moor Balance 25 Min. | € 51,00 >> Moor Balance 50 Min. | € 92,50",
+"Lymphdrainage 50 Min. | € 92,50 / Moor Balance 25 Min. | € 51,00 / Moor Balance 50 Min. | € 92,50 >> Peeling 25 Min. | € 51,00",
+"Schwangerschaftsmassage 25 Min. | € 49,50",
+"Schwangerschaftsmassage 50 Min. | € 90,00",
+"Peeling 25 Min. | € 51,00 / Schwangerschaftsmassage 25 Min. | € 49,50 / Schwangerschaftsmassage 50 Min. | € 90 >> Sportmassage 25 Min. | € 51,00",
+"Schwangerschaftsmassage 25 Min. | € 49,50 / Schwangerschaftsmassage 50 Min. | € 90,00 / Sportmassage 25 Min. | >> Sportmassage 50 Min. | € 92,50",
+"Schwangerschaftsmassage 50 Min. | € 90,00 / Sportmassage 25 Min. | € 51,00 / Sportmassage 50 Min. | € 92,50 >> Stempelmassage 25 Min. | € 51,00",
+"Sportmassage 25 Min. | € 51,00 / Sportmassage 50 Min. | € 92,50 / Stempelmassage 25 Min. | € 51,00 >> Stempelmassage 50 Min. | € 92,50",
+"Rücken-Spezial 55 Min. Individualmassage Heublumenpackung | € 95,00",
+"Ayurveda Klangreise 75 Min. Klangschalenmassage Ayurveda Massage | € 137,00",
+"Harmonie-Trio 75 Min. Bürstenmassage 15 Min. Aromamassage 45 Min. Gesicht/Kopf Massage 15 Min. | € 137,00",
+"Zeit zu zweit 50 Min. 2 x Stempelmassage 2 x Klassische Massage mit Spezialöl 2 Gläser Sekt | € 189,00",
+"Kombi-Spezial 50 Min. 2 x 25 Min. Massage nach Wahl | € 95,00",
+"Sauna"
+]
+},
+"home": "https://thermewien.at/",
+"titel": "Ihre Auszeit vom Alltag in der Therme Wien | THERME WIEN",
+"bilder": [
+{
+"u": "https://thermewien.at/wp-content/uploads/2024/01/therme-wien_social-sharing-image_10-01-2024.png",
+"a": "og",
+"w": "home",
+"g": [
+1200,
+628,
+17
+]
+},
+{
+"u": "https://thermewien.at/wp-content/uploads/2026/09/V2_Original_2020_01_25_Therme_Wien-285_CF_0926_RGB_1920x600_konter_OG_scaled-1920x600.jpg",
+"a": "V2 Original 2020 01 25 Therme Wien 285 CF 0926 RGB 1920×600 Konter OG Scaled",
+"w": "home",
+"g": [
+1920,
+600,
+96
+]
+},
+{
+"u": "https://thermewien.at/wp-content/uploads/2023/11/relax-wasserschwall.png",
+"a": "Mann steht unter dem Relax Lounge Wasserschwall im Aussenbecken.",
+"w": "home",
+"g": [
+634,
+336,
+120
+]
+},
+{
+"u": "https://thermewien.at/wp-content/uploads/2024/01/634x336px_90.png",
+"a": "Paar stosst mit getraenk in der Relax Lounge an und geniesst den Relax Tagesurlaub in der ",
+"w": "home",
+"g": [
+634,
+336,
+126
+]
+},
+{
+"u": "https://thermewien.at/wp-content/uploads/2023/11/masseur-hot-stones-massage-25-minuten-634x336px.png",
+"a": "Masseur hat zwei Hot Stones in der Hand und wird diese gleich auf die im Hintergrund liege",
+"w": "home",
+"g": [
+634,
+336,
+73
+]
+},
+{
+"u": "https://thermewien.at/wp-content/uploads/2023/11/herbst-aussenbereich-becken-after-work.png",
+"a": "Eine Frau am Beckenrand der Therme Wien im Aussenbereich im Herbst",
+"w": "home",
+"g": [
+634,
+336,
+105
+]
+},
+{
+"u": "https://thermewien.at/wp-content/uploads/2023/11/634x336px-13.png",
+"a": "Geteiltes Bild zeigt Wohlfuelticket der Therme Wien. Einmal steht eine Frau mit Bademantel",
+"w": "home",
+"g": [
+634,
+336,
+133
+]
+},
+{
+"u": "https://thermewien.at/wp-content/uploads/2023/11/therme-wien-sauna-junge-frau-gemischte-sauna.png",
+"a": "Junge Frau liegt in der gemischten Sauna der Therme Wien",
+"w": "home",
+"g": [
+634,
+336,
+95
+]
+},
+{
+"u": "https://thermewien.at/wp-content/uploads/2023/09/therme-wien-bereich-sauna.png",
+"a": "og",
+"w": "sauna",
+"g": [
+1000,
+667,
+395
+]
+},
+{
+"u": "https://thermewien.at/wp-content/uploads/2023/09/therme-wien-bereich-sauna-630x490.png",
+"a": "Junge Frau mit Handtuch um den Koerper steht mit dem Ruecken in die Kamera in einer Sauna ",
+"w": "sauna",
+"g": [
+630,
+490,
+181
+]
+},
+{
+"u": "https://thermewien.at/wp-content/uploads/2023/11/therme-wien-sauna-herren-aufguss-kuebel.png",
+"a": "Kuebel für Aufguss in der Sauna. Zwei Herren sitzen im Hintergrund in der Sauna der Therme",
+"w": "sauna",
+"g": [
+634,
+336,
+113
+]
+},
+{
+"u": "https://thermewien.at/wp-content/uploads/2023/09/therme-wien-eis-schuessel-sauna-im-saunastein.jpg",
+"a": "Frau mit Handtuch bekleidet greift in eine Schüssel voller Eis im modern gestalteten Sauna",
+"w": "sauna",
+"g": [
+1348,
+899,
+343
+]
+},
+{
+"u": "https://thermewien.at/wp-content/uploads/2023/09/25-10-08-08-38-51-9244_beschnitten_CF-1920x1367.jpg",
+"a": "Therme Wien – Sinneszauber im SaunaStein",
+"w": "sauna",
+"g": [
+1920,
+1367,
+265
+]
+},
+{
+"u": "https://thermewien.at/wp-content/uploads/2023/09/therme-wien-sauna-herren-aufguss-kuebel-therme-wien-017.jpg",
+"a": "Kuebel für Aufguss in der Sauna. Zwei Herren sitzen im Hintergrund in der Sauna der Therme",
+"w": "sauna",
+"g": [
+1800,
+1200,
+124
+]
+},
+{
+"u": "https://thermewien.at/wp-content/uploads/2023/09/damen-sauna-klein-kopie.png",
+"a": "Karte der Damen Sauna und Frauensauna der Therme Wien",
+"w": "sauna",
+"g": [
+1308,
+945,
+113
+]
+},
+{
+"u": "https://thermewien.at/wp-content/uploads/2023/09/herrensauna-klein.png",
+"a": "Karte der Herrensauna in klein",
+"w": "sauna",
+"g": [
+1308,
+945,
+109
+]
+},
+{
+"u": "https://thermewien.at/wp-content/uploads/2023/09/gemischte-sauna-klein-kopie1.png",
+"a": "Karte der gemischten Sauna der Therme Wien",
+"w": "sauna",
+"g": [
+1087,
+975,
+170
+]
+}
+]
+}

@@ -1,0 +1,105 @@
+{
+"id": "mosonmagyarovar",
+"fehler": [
+"https://www.flexum.hu/: ConnectTimeout"
+],
+"seiten": {
+"HOME https://www.thermal-movar.hu/": [],
+"PREIS https://www.thermal-movar.hu/page/2/": [],
+"PREIS https://www.thermal-movar.hu/a-mezcal-sajatos-karakterrel-rendelkezik/": []
+},
+"home": "https://www.thermal-movar.hu/",
+"titel": "Thermal Movar - Minden ami termál",
+"bilder": [
+{
+"u": "https://www.thermal-movar.hu/wp-content/uploads/2026/10/mezcal-min.jpg",
+"a": "A mezcal sajátos karakterrel rendelkezik",
+"w": "home",
+"g": [
+750,
+750,
+19
+]
+},
+{
+"u": "https://www.thermal-movar.hu/wp-content/uploads/2026/08/arcapolasitermekek-min.jpg",
+"a": "Az arckrémek a mindennapok elengedhetetlen elemei",
+"w": "home",
+"g": [
+900,
+900,
+44
+]
+},
+{
+"u": "https://www.thermal-movar.hu/wp-content/uploads/2026/05/inverter-valasztas.png",
+"a": "Az olcsó néha drágább: az inverter-vásárlás 5 legnagyobb csapdája",
+"w": "home",
+"g": [
+600,
+281,
+275
+]
+},
+{
+"u": "https://www.thermal-movar.hu/wp-content/uploads/2026/04/jackmac34-gardener-5384191_640_new.jpg",
+"a": "A kertészkedés jótékony hatásai",
+"w": "home",
+"g": [
+640,
+426,
+198
+]
+},
+{
+"u": "https://www.thermal-movar.hu/wp-content/uploads/2026/02/Mikor-jelentenek-megoldast-az-elektromos-csaptelepek.png",
+"a": "Mikor jelentenek megoldást az elektromos csaptelepek?",
+"w": "home",
+"g": [
+600,
+400,
+178
+]
+},
+{
+"u": "https://www.thermal-movar.hu/wp-content/uploads/2026/03/sunriseforever-boys-3396713_640_new.jpg",
+"a": "A gyerekmesék fontossága",
+"w": "home",
+"g": [
+640,
+426,
+118
+]
+},
+{
+"u": "https://www.thermal-movar.hu/wp-content/uploads/2025/12/Otthonvedelem-felsofokon-Ezert-eri-meg-a-tuzallo-gipszkarton_PR.jpg",
+"a": "Otthonvédelem felsőfokon! Ezért éri meg a tűzálló gipszkarton",
+"w": "home",
+"g": [
+600,
+400,
+20
+]
+},
+{
+"u": "https://www.thermal-movar.hu/wp-content/uploads/2025/11/Rozsdamentes-nyugalom-egesz-evben-alu-kapu-karbantartas-nelkul.png",
+"a": "Rozsdamentes nyugalom egész évben, alu kapu karbantartás nélkül",
+"w": "home",
+"g": [
+600,
+720,
+652
+]
+},
+{
+"u": "https://www.thermal-movar.hu/wp-content/uploads/2025/11/Aszaly-idejen-is-stabil-termes-A-valasz-mezogazdasagi-ontozorendszer-tervezes-profi-csapattal_PR.jpg",
+"a": "Aszály idején is stabil termés? A válasz: mezőgazdasági öntözőrendszer tervezés profi csap",
+"w": "home",
+"g": [
+600,
+379,
+80
+]
+}
+]
+}

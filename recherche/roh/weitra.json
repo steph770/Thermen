@@ -1,0 +1,40 @@
+{
+"id": "weitra",
+"fehler": [],
+"seiten": {
+"HOME https://niederoesterreich-card.at/ausflugsziel/a-hallenbad-und-sauna-weitra": [
+"Hallenbad und Sauna Weitra",
+"Einmaliger Tageseintritt in Hallenbad, Sauna und Dampfbad",
+"Ersparnis-Check"
+],
+"SAUNA https://niederoesterreich-card.at/ausflugsziel/a-hallenbad-und-sauna-weitra": [
+"Hallenbad und Sauna Weitra",
+"Einmaliger Tageseintritt in Hallenbad, Sauna und Dampfbad",
+"Ersparnis-Check"
+]
+},
+"home": "https://niederoesterreich-card.at/ausflugsziel/a-hallenbad-und-sauna-weitra",
+"titel": "Hallenbad und Sauna Weitra",
+"bilder": [
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/social-1080/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1oYWxsZW5iYWQtdW5kLXNhdW5hLXdlaXRyYS9IYWxsZW5iYWQtV2VpdHJhLU5PZS1DQVJELUF1c2ZsdWdzemllbC5qcGc?v=1772791058&s=IdK552wrrwk0ou02fuUT_X",
+"a": "og",
+"w": "home",
+"g": [
+1080,
+608,
+119
+]
+},
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1oYWxsZW5iYWQtdW5kLXNhdW5hLXdlaXRyYS9IYWxsZW5iYWQtV2VpdHJhLU5PZS1DQVJELUF1c2ZsdWdzemllbC5qcGc?v=1772791058&s=H7i5WQOgJEb0dNZRMTaqOk",
+"a": "Hallenbad und Sauna Weitra",
+"w": "home",
+"g": [
+1600,
+900,
+174
+]
+}
+]
+}

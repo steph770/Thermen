@@ -1,0 +1,395 @@
+{
+"id": "lukacs",
+"fehler": [
+"https://www.lukacsfurdo.hu/en/en/pools-and-saunas: HTTP 404",
+"https://www.lukacsfurdo.hu/en/en/sauna-world: HTTP 404",
+"https://www.lukacsfurdo.hu/en/en/prices-2026: HTTP 404",
+"https://www.lukacsfurdo.hu/en/en/opening-hours: HTTP 404"
+],
+"seiten": {
+"HOME https://www.lukacsfurdo.hu/": [
+"A 22 CELSIUS FOKOS ÚSZÓMEDENCE 2026. DECEMBER 27. – 2027. JANUÁR 6. KÖZÖTT 36 FOKON ÜZEMEL.",
+"A MEDENCE EZEN IDŐ ALATT NEM ÚSZÓMEDENCEKÉNT ÜZEMEL.",
+"Szaunák",
+"Lukács Espresso Bar",
+"Gyógyvizes medencefürdő"
+],
+"SAUNA https://www.lukacsfurdo.hu/en/pools-and-saunas": [
+"Pools and saunas | Lukács Thermal Bath",
+"PLEASE NOTE THAT THE 22 DEGREE SWIMMING POOL IS OPERATED AT 36 DEGREE FROM 27 DECEMBER, 2026 AND 6 JANUARY, 2027.",
+"THE POOL IS NOT OPERATED AS SWIMMING POOL DURING THIS PERIOD.",
+"Pools and saunas",
+"Sauna World",
+"Lukács Espresso Bar",
+"Parameters of the pools",
+"Thermal pool",
+"In our covered thermal section, three medicinal pools of different temperatures await our guests seeking healing and relaxation.",
+"Medical pools:",
+"Medical pools: >> 32, 36, 40 °C",
+"Medical pools depth:",
+"Medical fitness pool:",
+"Medical fitness pool: >> 30-33 °C",
+"Medical fitness pool depth:",
+"Underwater traction pool:",
+"Underwater traction pool: >> 33-35 °C",
+"Underwater traction pool depth:",
+"Leisure pool:",
+"Leisure pool: >> 33-35 °C",
+"Plunge pool",
+"The 20°C plunge pool is recommended for those who wish to stimulate their circulation. When used alternately with warm baths, it not only enhances blood flow but also strengthens the immune system, boosts metabolism, and supports ",
+"Water temperature: >> 20 °C",
+"Kneipp-pool",
+"Swimming pools",
+"Water temperatures: >> 22 °C and 26 °C",
+"Saunas",
+"Dry steam room:",
+"Dry steam room: >> 60-90 °C",
+"Steam room:",
+"Steam room: >> 40-50 °C",
+"Finnish sauna:",
+"Finnish sauna: >> 80-90 °C",
+"Medical pool bath"
+],
+"SAUNA https://www.lukacsfurdo.hu/en/sauna-world": [
+"Sauna World | Lukács Thermal Bath",
+"PLEASE NOTE THAT THE 22 DEGREE SWIMMING POOL IS OPERATED AT 36 DEGREE FROM 27 DECEMBER, 2026 AND 6 JANUARY, 2027.",
+"THE POOL IS NOT OPERATED AS SWIMMING POOL DURING THIS PERIOD.",
+"Sauna World",
+"Sauna sessions detoxify the body, revitalise the senses, and boost the immune system",
+"Pools and saunas",
+"Lukács Espresso Bar",
+"From the Finnish sauna to the steam cabin or the infrared sauna to the tepidarium, our guests can choose from many types of saunas.",
+"Saunas",
+"Saunas you can use with the basic ticket:",
+"Finnish sauna: 80-90",
+"Steam chamber: 40-50",
+"Dry steam cahmber: 60-90",
+"Herbal sauna: 60-62",
+"Saunas at the sauna world that can be used with complimentary ticket:",
+"Saunas at the sauna world that can be used with complimentary ticket: >> Salt crystal sauna: 30-40 °C",
+"Salt crystal sauna: 30-40 °C >> Aroma steam room: 40-50 °C",
+"Aroma steam room: 40-50 °C >> Infrared sauna: 40-50 °C",
+"Infrared sauna: 40-50 °C >> Finnish sauna: 80-90 °C",
+"Finnish sauna: 80-90 °C >> Naturist sauna: 80-90 °C",
+"Sauna programs",
+"Make your sauna day more complete with our sauna programs",
+"Important: The sauna world is a bathing suit free zone.",
+"Sauna etiquette",
+"Medical pool bath"
+],
+"SAUNA https://www.lukacsfurdo.hu/en/offers/budapestspas-pestemal": [
+"PLEASE NOTE THAT THE 22 DEGREE SWIMMING POOL IS OPERATED AT 36 DEGREE FROM 27 DECEMBER, 2026 AND 6 JANUARY, 2027.",
+"THE POOL IS NOT OPERATED AS SWIMMING POOL DURING THIS PERIOD.",
+"Perfect addition for saunas.",
+"Pools and saunas",
+"Sauna World",
+"Medical pool bath"
+],
+"SAUNA2 https://www.lukacsfurdo.hu/medencek-es-szaunak": [
+"Szaunák",
+"Lukács Espresso Bar",
+"Fedett termál részlegünk 3, különböző hőfokú gyógymedence várja gyógyulásra és lazításra váró vendégeinket.",
+"Gyógymedence hőfokok:",
+"Gyógymedence hőfokok: >> 32, 36, 40 °C",
+"Gyógymedence vízmélység:",
+"Gyógytornamedence (kizárólag beutalóval) hőfok:",
+"Gyógytornamedence (kizárólag beutalóval) hőfok: >> 30-33 °C",
+"Gyógytornamedence vízmélység:",
+"Súlyfürdő (kizárólag beutalóval) hőfok: >> 33-35 °C",
+"Hőfok: >> 33-35 °C",
+"Merülőmedence",
+"Hőfok: >> 20 °C",
+"Kneipp-medence",
+"Hőfok: >> 22 °C és 26 °C",
+"A szaunázás kiváló méregtelenítő hatással bír, serkenti a vérkeringést, javítja az anyagcserét, vitalizálja a szöveteket, erősíti az immunrendszert.",
+"Száraz gőzkamra hőfok:",
+"Száraz gőzkamra hőfok: >> 60-90 °C",
+"Gőzkabin hőfok:",
+"Gőzkabin hőfok: >> 40-50 °C",
+"Finn szauna hőfok:",
+"Finn szauna hőfok: >> 80-90 °C",
+"Gyógynövényes szauna hőfok:",
+"Gyógynövényes szauna hőfok: >> 60-62 °C",
+"Gyógyvizes medencefürdő"
+],
+"SAUNA2 https://www.lukacsfurdo.hu/szaunak": [
+"Szaunák | Lukács Gyógyfürdő és Uszoda",
+"Szaunák",
+"A szaunázás méregtelenít, élénkít és erősíti az immunrendszert.",
+"Lukács Espresso Bar",
+"A szaunázás kiváló méregtelenítő hatással bír, serkenti a vérkeringést, javítja az anyagcserét, vitalizálja a szöveteket, erősíti az immunrendszert.",
+"A finn szaunától a gőzkabinon és az infraszaunán át a tepidáriumig nagyon sok terhelési szint közül választhatnak Vendégeink.",
+"A gőz és finn szaunánál az infraszauna kevésbé megterhelő, de a leghatékonyabb méregtelenítő, míg a tepidáriumnak a relaxáló hatása kiváló.",
+"Alapjeggyel igénybe vehető szaunák:",
+"Finn szauna: 80-90",
+"Gőzkabin: 40-50",
+"Száraz gőzkamra: 60-90",
+"Herbál szauna: 60-62",
+"A szaunavilágban található szaunák, melyek kiegészítő jeggyel vehetőek igénybe:",
+"A szaunavilágban található szaunák, melyek kiegészítő jeggyel vehetőek >> Sókristály szauna: 30-40 °C",
+"Sókristály szauna: 30-40 °C >> Aroma gőzkabin: 40-50 °C",
+"Aroma gőzkabin: 40-50 °C >> Infraszauna: 40-50 °C",
+"Finn szauna: 80-90 °C (felöntések ideje kizárólag felöntésjeggyel látogatható)",
+"Finn szauna: 80-90 °C (felöntések ideje kizárólag felöntésjeggyel láto >> Naturista szauna: 80-90 °C",
+"Szaunaprogramok",
+"Tegye teljessé szaunázását szaunaprogramjainkkal!",
+"A szaunavilág fürdőruhamentes.",
+"Szauna etikett",
+"Szaunavilág házirendje",
+"A szaunákat és a gőzkabint mindenki csak saját felelősségre használhatja!",
+"Gyógyvizes medencefürdő"
+],
+"PREIS https://www.lukacsfurdo.hu/en/prices-2026": [
+" | Weekdays (from Monday to Thursday) | Weekends and holidays (from Friday to Sunday) >> Ticket for adults | 7 000 Ft | 8 000 Ft",
+"Complex ticket (available only online) | - | 8 900 Ft",
+"Senior and student entrance ticket | 3 800 Ft | 4 900 Ft",
+"Afternoon ticket valid for two hours before closing | 3 800 Ft | -",
+"Complex ticket (available only online) | - | 8 900 Ft / Senior and student entrance ticket | 3 800 Ft | 4 900  >> Sauna worldticket | 1 300 Ft | 1 300 Ft",
+"Seasonal ticket for 15 occassions | 80 000 Ft",
+"Afternoon ticket valid for two hours before closing | 3 800 Ft | - / Sauna worldticket | 1 300 Ft | 1 300 Ft / >> Gift voucher | 5 000 Ft",
+"Sauna worldticket | 1 300 Ft | 1 300 Ft / Seasonal ticket for 15 occassions | 80 000 Ft / Gift voucher | 5 000 >> Gift voucher | 10 000 Ft",
+"Gift voucher | 5 000 Ft / Gift voucher | 10 000 Ft /  | 20 minutes | 45 minutes >> Aroma massage | 9 000 Ft | 13 000 Ft",
+"Refreshing massage | 9 000 Ft | 13 000 Ft",
+" | 20 minutes | 45 minutes / Aroma massage | 9 000 Ft | 13 000 Ft / Refreshing massage | 9 000 Ft | 13 000 Ft >> Safe | 1 100 Ft",
+"Aroma massage | 9 000 Ft | 13 000 Ft / Refreshing massage | 9 000 Ft | 13 000 Ft / Safe | 1 100 Ft >> Cabin ticket | 1 000 Ft",
+"Refreshing massage | 9 000 Ft | 13 000 Ft / Safe | 1 100 Ft / Cabin ticket | 1 000 Ft >> Lost proxy watch/key fee | 3 000 Ft",
+"Private bathing for 2 persons for 3 hours | 18 000 Ft",
+"Cabin ticket | 1 000 Ft / Lost proxy watch/key fee | 3 000 Ft / Private bathing for 2 persons for 3 hours | 18 >> Towel | 6 900 Ft",
+"Lost proxy watch/key fee | 3 000 Ft / Private bathing for 2 persons for 3 hours | 18 000 Ft / Towel | 6 900 Ft >> Bathrobe | 12 600 Ft",
+"Private bathing for 2 persons for 3 hours | 18 000 Ft / Towel | 6 900 Ft / Bathrobe | 12 600 Ft >> Bathing suit for woman | 6 300 Ft",
+"Towel | 6 900 Ft / Bathrobe | 12 600 Ft / Bathing suit for woman | 6 300 Ft >> Bathing suit for man | 6 300 Ft",
+"Bathrobe | 12 600 Ft / Bathing suit for woman | 6 300 Ft / Bathing suit for man | 6 300 Ft >> Swim cap | 2 100 Ft",
+"Bathing suit for woman | 6 300 Ft / Bathing suit for man | 6 300 Ft / Swim cap | 2 100 Ft >> Slippers | 4 200 Ft",
+"Budapest Spas Széchenyi Lemongrass Oil Soap (100 gr) | 2 100 Ft",
+"Budapest Spas Gellért Avocado Oil Soap (100 gr) | 2 100 Ft",
+"Budapest Spas Rudas Macadamia Oil Soap (100 gr) | 2 100 Ft",
+"Budapest Spas Kolop Mud (1 kg) | 2 100 Ft",
+"Budapest Spas Gellért Avocado Oil Soap (100 gr) | 2 100 Ft / Budapest Spas Rudas Macadamia Oil Soap (100 gr) | >> Budapest Spas Pesthemal | 3 200 Ft",
+"Individual physiotherapy | 30 000 Ft | 55 000 Ft",
+"Physiotherapy (physical therapy) | 20 000 Ft | 35 000 Ft",
+"Individual physiotherapy + Physical therapy | 40 000 Ft | 75 000 Ft",
+"Individual physiotherapy | 30 000 Ft | 55 000 Ft / Physiotherapy (physical therapy) | 20 000 Ft | 35 000 Ft /  >> Mud treatment | 30 000 Ft | 50 000 Ft",
+"Medical therapeutic massage | 30 000 Ft | 50 000 Ft",
+"Weight bath therapy | 30 000 Ft | 50 000 Ft",
+"Mud treatment | 30 000 Ft | 50 000 Ft / Medical therapeutic massage | 30 000 Ft | 50 000 Ft / Weight bath ther >> Carbonated bath | 30 000 Ft | 50 000 Ft",
+"Group underwater physiotherapy | 20 000 Ft | 35 000 Ft",
+"Underwater jet massage | 30 000 Ft | 50 000 Ft",
+"Carbonated bath | 30 000 Ft | 50 000 Ft / Group underwater physiotherapy | 20 000 Ft | 35 000 Ft / Underwater  >> Shockwave therapy | 30 000 Ft | -",
+"Specialist medical examination | 27 000 Ft",
+"Underwater jet massage | 30 000 Ft | 50 000 Ft / Shockwave therapy | 30 000 Ft | - / Specialist medical examin >> Daily complex treatment | 20 000 Ft",
+"Pool areas must be left 20 minutes before the spa closes.",
+"Pools and saunas",
+"Sauna World"
+],
+"PREIS https://www.lukacsfurdo.hu/en/opening-hours": [
+"Cash desks close one hour before closing time. Pools and pool areas must be left 20 minutes before closing time.",
+"The sauna world is open from 2 p.m. to closing time Monday through Friday, and during the full opening hours on Saturdays, Sundays, and holidays.",
+"Pools and saunas",
+"Sauna World"
+]
+},
+"home": "https://www.lukacsfurdo.hu/",
+"titel": "Lukács Gyógyfürdő és Uszoda - hivatalos honlap",
+"bilder": [
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/5/fooldal/lukacs_og.jpg",
+"a": "og",
+"w": "home",
+"g": [
+1200,
+630,
+285
+]
+},
+{
+"u": "https://www.lukacsfurdo.hu/img/bg-wave-big.png",
+"a": "",
+"w": "home",
+"g": [
+889,
+745,
+18
+]
+},
+{
+"u": "https://www.lukacsfurdo.hu/img/bg-wave-single.png",
+"a": "",
+"w": "home",
+"g": [
+827,
+403,
+8
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/5/furdorol/kartya_mult.webp",
+"a": "",
+"w": "home",
+"g": [
+782,
+546,
+93
+]
+},
+{
+"u": "https://www.lukacsfurdo.hu/img/letter1.png",
+"a": "",
+"w": "home",
+"g": [
+4096,
+4090,
+357
+]
+},
+{
+"u": "https://www.lukacsfurdo.hu/img/letter2.png",
+"a": "",
+"w": "home",
+"g": [
+4096,
+3647,
+390
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/5/szolgaltatasok/medencek/medencek_hero.webp",
+"a": "bg",
+"w": "sauna",
+"g": [
+1728,
+439,
+107
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/5/szolgaltatasok/medencek/medencek_lista_termal.webp",
+"a": "bg",
+"w": "sauna",
+"g": [
+1270,
+846,
+129
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/5/szolgaltatasok/medencek/medencek_lista_wellness.webp",
+"a": "bg",
+"w": "sauna",
+"g": [
+1270,
+846,
+166
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/5/szolgaltatasok/medencek/medencek_lista_wellness2.webp",
+"a": "bg",
+"w": "sauna",
+"g": [
+1270,
+846,
+137
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/5/szolgaltatasok/medencek/medencek_lista_wellness3.webp",
+"a": "bg",
+"w": "sauna",
+"g": [
+1270,
+846,
+264
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/5/szolgaltatasok/medencek/medencek_lista_uszo.webp",
+"a": "bg",
+"w": "sauna",
+"g": [
+1270,
+846,
+189
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/5/szolgaltatasok/medencek/szauna_lista1.webp",
+"a": "bg",
+"w": "sauna",
+"g": [
+1270,
+846,
+99
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/5/szolgaltatasok/szaunak/szauna_hero.webp",
+"a": "bg",
+"w": "sauna",
+"g": [
+1728,
+439,
+62
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/5/szolgaltatasok/szaunak/szauna_lista1.webp",
+"a": "bg",
+"w": "sauna",
+"g": [
+1270,
+846,
+99
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/5/szolgaltatasok/szaunak/szauna_lista2.webp",
+"a": "bg",
+"w": "sauna",
+"g": [
+1270,
+846,
+70
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/5/szolgaltatasok/szaunak/1270x840px_adobestock_375131196.webp",
+"a": "bg",
+"w": "sauna",
+"g": [
+1270,
+840,
+272
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/all/ajanlatok/pestemal/pestemal_hero.webp",
+"a": "og",
+"w": "sauna",
+"g": [
+1728,
+439,
+120
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/all/ajanlatok/pestemal/pestemal_1.webp",
+"a": "bg",
+"w": "sauna",
+"g": [
+1270,
+846,
+231
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/all/ajanlatok/pestemal/pestemal_2.webp",
+"a": "bg",
+"w": "sauna",
+"g": [
+1270,
+846,
+161
+]
+}
+]
+}

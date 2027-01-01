@@ -1,0 +1,77 @@
+{
+"id": "litschau",
+"fehler": [],
+"seiten": {
+"HOME https://niederoesterreich-card.at/ausflugsziel/a-relax-hallenbad-litschau": [
+"Für alle, die Wärme lieben, wartet die Finnische Sauna mit intensiver Hitze und wohltuender Wirkung.",
+"Wer es sanfter mag, findet in der Bio-Sauna bei angenehmen rund 60 °C die perfekte Balance zwischen Entspannung und Kreislaufschonung.",
+"Noch mehr Wohlbefinden versprechen das Dampfbad, die Infrarotwärmekabine oder ein kurzer Besuch im Solarium – ideal, um den Körper zu regenerieren.",
+"Auch für die kleinen Gäste ist in diesem Ausflugsziel bestens gesorgt: Im Kinderbecken können sie nach Herzenslust planschen und spielen.",
+"Ersparnis-Check"
+]
+},
+"home": "https://niederoesterreich-card.at/ausflugsziel/a-relax-hallenbad-litschau",
+"titel": "RELAX Hallenbad Litschau – Freier Eintritt mit der NÖ-CARD",
+"bilder": [
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/social-1080/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1yZWxheC1oYWxsZW5iYWQtbGl0c2NoYXUvaGFsbGVuYmFkLWxpdHNjaGF1LmpwZw?v=1740995292&s=tjySzH8wbIJTEW3t8sVqog",
+"a": "og",
+"w": "home",
+"g": [
+1080,
+608,
+137
+]
+},
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1yZWxheC1oYWxsZW5iYWQtbGl0c2NoYXUvaGFsbGVuYmFkLWxpdHNjaGF1LmpwZw?v=1740995292&s=VGaGtsJQ92GPuCYT2TK7Kq",
+"a": "RELAX - Hallenbad Litschau",
+"w": "home",
+"g": [
+1600,
+900,
+171
+]
+},
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1yZWxheC1oYWxsZW5iYWQtbGl0c2NoYXUvU2F1bmEtQmFuamFtaW4tV2FsZC5qcGc?v=1777467591&s=AWBCQnDlacNzqqY-kb1CHl",
+"a": "RELAX - Hallenbad Litschau",
+"w": "home",
+"g": [
+1600,
+900,
+194
+]
+},
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1yZWxheC1oYWxsZW5iYWQtbGl0c2NoYXUvQmFkLVdoaXJscG9vbC1TdGFkdGdlbWVpbmRlLUxpdHNjaGF1LkpQRw?v=1777467594&s=IEakVUtNUNKITWuA5gYK3r",
+"a": "RELAX - Hallenbad Litschau",
+"w": "home",
+"g": [
+1600,
+900,
+193
+]
+},
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1yZWxheC1oYWxsZW5iYWQtbGl0c2NoYXUvUnVoZXJhdW0tQmVuamFtaW4tV2FsZC5qcGc?v=1777467584&s=dG0pDCLSebFxKxhGCVUznJ",
+"a": "RELAX - Hallenbad Litschau",
+"w": "home",
+"g": [
+1600,
+900,
+144
+]
+},
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1yZWxheC1oYWxsZW5iYWQtbGl0c2NoYXUvU3BvcnRiZWNrZW4tQmVuamFtaW4tV2FsZC5qcGc?v=1777467580&s=bmTyhIHosJQFXaTvWnDDpl",
+"a": "RELAX - Hallenbad Litschau",
+"w": "home",
+"g": [
+1600,
+900,
+213
+]
+}
+]
+}

@@ -1,0 +1,33 @@
+{
+"id": "komarom",
+"fehler": [
+"https://www.brigetiofurdo.hu/: ConnectionError"
+],
+"seiten": {
+"HOME https://www.komarom.hu/": []
+},
+"home": "https://www.komarom.hu/",
+"titel": "Komárom Város weboldala –",
+"bilder": [
+{
+"u": "https://www.komarom.hu/wp-content/uploads/2026/12/ne23-scaled.jpg",
+"a": "",
+"w": "home",
+"g": [
+1200,
+891,
+302
+]
+},
+{
+"u": "https://www.komarom.hu/wp-content/uploads/2026/12/604627004_122108350947147231_6759003461570364078_n-1.jpg",
+"a": "",
+"w": "home",
+"g": [
+1200,
+800,
+357
+]
+}
+]
+}

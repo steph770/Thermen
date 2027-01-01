@@ -1,0 +1,473 @@
+{
+"id": "abbach",
+"fehler": [],
+"seiten": {
+"HOME https://www.kaiser-therme.de/home": [
+"Bade- und Saunabetrieb läuft voraussichtlich bis zur Schließung regulär weiter",
+"Saunalandschaft",
+"SAUNAWELT",
+"Sauna Öffnungszeiten & Preise"
+],
+"SAUNA https://www.kaiser-therme.de/sauna/ueberblick": [
+"WILLKOMMEN IM „GARTEN EDEN” FÜR SAUNAFANS",
+"Am Montag ist \"Damentag\" in unserer Saunawelt!",
+"Ab 01.Februar wird die Kaiser Therme geschlossen! >> PANORAMA-AUSSEN-SAUNA BIS ZU 85 °C",
+"PANORAMA-AUSSEN-SAUNA BIS ZU 85 °C >> VITAL-SAUNA BIS ZU 100 °C",
+"VITAL-SAUNA BIS ZU 100 °C >> BIO-APFELSAUNA 55 – 60 °C",
+"BIO-APFELSAUNA 55 – 60 °C >> KRÄUTERAROMA-SAUNA BIS ZU 60 °C",
+"KRÄUTERAROMA-SAUNA BIS ZU 60 °C >> BERGKRISTALL-SAUNA BIS ZU 80 °C",
+"BERGKRISTALL-SAUNA BIS ZU 80 °C >> ERLEBNIS-DAMPFGROTTE BIS ZU 45 °C",
+"SAUNATHEKE",
+"SAUNAGARTEN",
+"SAUNAGARTEN >> PANORAMA-AUSSEN-POOL 36 °C",
+"AUFGUSSPLAN",
+"Sauna Öffnungszeiten & Preise"
+],
+"SAUNA https://www.kaiser-therme.de/sauna/oeffnungszeiten-preise": [
+"je 10% Rabatt auf alle Saunaeintritte",
+"je 10% auf alle Saunaeintritte",
+"Handtuch / Saunahandtuch* (Reinigungsgebühr) | 2,50 €",
+"Sauna Öffnungszeiten & Preise – Kaiser-Therme Bad Abbach: Kaiser-Therme",
+"Die Nutzung unserer Saunawelt ist erst ab 16 Jahren gestattet",
+"Sauna Öffnungszeiten & Preise"
+],
+"SAUNA https://www.kaiser-therme.de/wellness": [
+"SPÜRBAR",
+"Sauna Öffnungszeiten & Preise"
+],
+"SAUNA2 https://www.kaiser-therme.de/sauna/saunatheke": [
+"Saunatheke: Kaiser-Therme",
+"SAUNATHEKE",
+"Sauna Öffnungszeiten & Preise"
+],
+"SAUNA2 https://www.kaiser-therme.de/sauna/aufgussplan": [
+"11:20 Uhr | Überraschungsaufguss",
+"12:00 Uhr | Überraschungsaufguss, Sa. + So.",
+"16.00 Uhr | Überraschungsaufguss",
+"20:00 Uhr Überraschungsaufguss ( Montag - Freitag) | ",
+"Aufgussplan Januar: Kaiser-Therme",
+"VITALSAUNA",
+"VITALSAUNA >> BIS ZU 100 °C",
+"AUSSEN-SAUNA",
+"AUSSEN-SAUNA >> BIS ZU 90 °C",
+"FINNISCHE-SAUNA",
+"FINNISCHE-SAUNA >> BIS ZU 80 °C",
+"Sauna Öffnungszeiten & Preise"
+],
+"SAUNA2 https://www.kaiser-therme.de/sauna/salzpeeling": [
+"Sauna Öffnungszeiten & Preise"
+],
+"PREIS https://www.kaiser-therme.de/salzgrotte/oeffnungszeiten-preise": [
+"Mutter & Kind (bis voll. 7. Lebensjahr) | 12 €",
+"Weiteres Kind (bis voll. 7. Lebensjahr) | 5 €",
+"Kinder (bis voll. 14. Lebensjahr) | 10 €",
+"Erwachsene und Jugendliche (ab dem 15. Lebensjahr) | 12 €",
+"Sauna Öffnungszeiten & Preise"
+],
+"PREIS https://www.kaiser-therme.de/therapie/oeffnungszeiten": [
+"Sauna Öffnungszeiten & Preise"
+],
+"PREIS https://www.kaiser-therme.de/therme/oeffnungszeiten-preise": [
+"Montag - Freitag | 9.00 – 21.00 Uhr / Samstag, Sonntag & Feiertag | 9.00 – 20.00 Uhr / Einzeleintritt ab 01. J >> 1,5 Stunden | 12,00 €",
+"Samstag, Sonntag & Feiertag | 9.00 – 20.00 Uhr / Einzeleintritt ab 01. Januar 2025 |  / 1,5 Stunden | 12,00 € >> 3 Stunden | 15,00 €",
+"Einzeleintritt ab 01. Januar 2025 |  / 1,5 Stunden | 12,00 € / 3 Stunden | 15,00 € >> 5 Stunden | 18,00 €",
+"1,5 Stunden | 12,00 € / 3 Stunden | 15,00 € / 5 Stunden | 18,00 € >> Tageskarte ab 7 Stunden | 23,00 €",
+"Die Nutzung unserer Saunawelt ist erst ab 16 Jahren gestattet.",
+"Sauna Öffnungszeiten & Preise"
+]
+},
+"home": "https://www.kaiser-therme.de/home",
+"titel": "Wellness & Erholung in Bad Abbach – Kaiser-Therme erleben: Kaiser-Therme",
+"bilder": [
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/home/07-Kaiser-Therme-Website-Bild-Therme-RZ.jpg",
+"a": "",
+"w": "home",
+"g": [
+563,
+563,
+154
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/home/08-Kaiser-Therme-Website-Bild-Saunawelt-RZ.jpg",
+"a": "",
+"w": "home",
+"g": [
+563,
+563,
+188
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/home/09-Kaiser-Therme-Website-Bild-Therapie-RZ.jpg",
+"a": "",
+"w": "home",
+"g": [
+563,
+563,
+99
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/home/10-Kaiser-Therme-Website-Bild-Wellness-RZ.jpg",
+"a": "",
+"w": "home",
+"g": [
+563,
+563,
+82
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/home/11-Kaiser-Therme-Website-Bild-Wohnmobil-RZ.jpg",
+"a": "",
+"w": "home",
+"g": [
+563,
+563,
+135
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/home/12-Kaiser-Therme-Website-Bild-Salzgrotte-RZ.jpg",
+"a": "",
+"w": "home",
+"g": [
+563,
+563,
+213
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/home/startseite_news.jpg",
+"a": "",
+"w": "home",
+"g": [
+1173,
+1173,
+55
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/startseite/onlineshop.jpg",
+"a": "",
+"w": "home",
+"g": [
+563,
+563,
+73
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/home/16-Kaiser-Therme-Website-Slider-Titelseite-02-RZ.jpg",
+"a": "",
+"w": "home",
+"g": [
+1400,
+417,
+188
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/_processed_/a/f/csm_Anfahrtsskizze_Detail_d7ede73df0.jpg",
+"a": "Anfahrtsskizze zur Kaiser-Therme in Bad Abbach",
+"w": "home",
+"g": [
+1000,
+668,
+69
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/sauna/ueberblick/01-Kaiser-Therme-Website-Sauna-Slider-RZ.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1400,
+417,
+191
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/sauna/ueberblick/02-Kaiser-Therme-Website-Sauna-Bild-Panorama-Aussen-Sauna-RZ.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+979,
+563,
+268
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/sauna/ueberblick/03-Kaiser-Therme-Website-Sauna-Bild-Vital-Sauna-RZ.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+979,
+563,
+234
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/sauna/ueberblick/04-Kaiser-Therme-Website-Sauna-Bild-Bio-Apfelsauna-RZ.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+979,
+563,
+198
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/sauna/ueberblick/05-Kaiser-Therme-Website-Sauna-Bild-Kraeuteraroma-Sauna-RZ.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+979,
+563,
+188
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/sauna/ueberblick/06-Kaiser-Therme-Website-Sauna-Bergkristall-Sauna-RZ.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+979,
+563,
+201
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/sauna/ueberblick/07-Kaiser-Therme-Website-Sauna-Bild-Erlebnis-Dampfgrotte-RZ.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+979,
+563,
+142
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/sauna/ueberblick/08-Kaiser-Therme-Website-Sauna-Bild-Sole-Licht-Ruheraum-RZ.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+979,
+563,
+246
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/sauna/ueberblick/09-Kaiser-Therme-Website-Sauna-Bild-Saunatheke-RZ.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+979,
+563,
+234
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/sauna/ueberblick/10-Kaiser-Therme-Website-Sauna-Bild-Saunagarten-RZ.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+979,
+563,
+278
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/sauna/ueberblick/11-Kaiser-Therme-Website-Sauna-Bild-Panorama-Aussen-Pool-RZ.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+979,
+563,
+157
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/sauna/ueberblick/12-Kaiser-Therme-Website-Sauna-Bild-Lese-Ruhe-Raum-RZ.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+979,
+563,
+206
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/sauna/aufgussplan.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+2077,
+1173,
+184
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/sauna/ueberblick/sauna-salzpeeling.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+979,
+563,
+21
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/therapie/oeffungungszeiten.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+2077,
+1173,
+81
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/sauna/ueberblick/13-Kaiser-Therme-Website-Sauna-Slider-02-RZ.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1400,
+417,
+98
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/sauna/oeffnungszeiten/01-Kaiser-Therme-Website-Sauna-Oeffnungszeiten-Preise-Slider-RZ.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1400,
+417,
+306
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/sauna/oeffnungszeiten/02-Kaiser-Therme-Website-Sauna-Oeffnungszeiten-Preise-Slider-02-RZ.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1400,
+417,
+79
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/wellness/01-Kaiser-Therme-Website-Wellness-Slider-RZ.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1400,
+417,
+147
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/wellness/02-Kaiser-Therme-Website-Wellness-Bild-Wohlfuehlmassagen-RZ.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+563,
+563,
+82
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/wellness/04-Kaiser-Therme-Website-Wellness-Spuerbar-RZ.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+563,
+563,
+90
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/home/14-Kaiser-Therme-Website-Bild-Oeffnnungszeiten-Preise-RZ.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+563,
+563,
+24
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/partner/Wasser-Shiatsu/02-Kaiser-Therme-Website-Partner-Wasser-Shiatsu-Bild-RZ.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1396,
+896,
+222
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/wellness/Aqua_Fitness.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+5906,
+3930,
+9762
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/wellness/07-Kaiser-Therme-Website-Wellness-Slider-02-RZ.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1400,
+417,
+92
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/therme/gastronomie/01-Kaiser-Therme-Website-Therme-Gastronomie-Slider-RZ.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1400,
+417,
+136
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/_processed_/f/2/csm_IMG_6937_6b13694d5a.jpg",
+"a": "Thekenbereich mit Sitzmöglichkeiten in der Sauna der Kaiser-Therme",
+"w": "sauna",
+"g": [
+1000,
+707,
+250
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/sauna/aufgussplan/01-Kaiser-Therme-Website-Sauna-Aufgussplan-Slider-RZ.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1400,
+417,
+78
+]
+},
+{
+"u": "https://www.kaiser-therme.de/fileadmin/avevita/img/sauna/ueberblick/sauna-salzpeeling-header.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1800,
+536,
+67
+]
+}
+]
+}

@@ -1,0 +1,110 @@
+{
+"id": "piestany",
+"fehler": [],
+"seiten": {
+"HOME https://ensanahotels.com/de": [
+"Gehen Sie schwimmen oder in die Sauna"
+],
+"SAUNA https://ensanahotels.com/de/wellness": [],
+"SAUNA https://ensanahotels.com/en/wellness/treatment-overview": [],
+"SAUNA https://ensanahotels.com/en/wellness": [
+"Surrounded by pristine nature, Furstenhof offers a peaceful sanctuary complete with a refreshing outdoor pool and world-class golf courses just moments away."
+],
+"SAUNA https://ensanahotels.com/de/wellness/ubersicht-behandlungen": [],
+"PREIS https://ensanahotels.com/de/uber-ensana/best-price-guarantee": [
+"Ensana prüft den Vergleichspreis bis 17:00 Uhr (Ortszeit des Hotels) am ersten Werktag nach Eingang des Antrags auf Inanspruchnahme der Bestpreisgarantie und informiert den Antragsteller über das Ergebnis der Prüfung."
+],
+"PREIS https://ensanahotels.com/en/about-ensana/best-price-guarantee": [],
+"PREIS https://ensanahotels.com/de/destinationen/deutschland": [
+"Lassen Sie sich von unserem 4.400 m² großen Wellnessbereich verwöhnen, der über ein Außen- und Innenbecken sowie eine umfangreiche Saunalandschaft verfügt.",
+"Insgesamt erwarten Sie 129 Löcher und Grüns auf zehn abwechslungsreichen Golfplätzen, die sich harmonisch in die wunderschöne Landschaft rund um Bad Griesbach einfügen."
+],
+"PREIS https://ensanahotels.com/en/destinations/germany": [
+"Let yourself be pampered by our 4,400 m² wellness area, which features an outdoor and indoor pool as well as an extensive sauna area."
+]
+},
+"home": "https://ensanahotels.com/de",
+"titel": "Ensana Health Spa Hotels und Resorts, Europas führende Gesundheitshotels",
+"bilder": [
+{
+"u": "https://r2.ensana-media.twodo.cz/2ce1469e-dd6b-4f53-8693-06e4a6dd17dc/7b692c37-8277-4f29-9e91-c946296c48e1/07-04-2023_0a46102a-470c-4f04-b11d-6ebda8a60a87/file.jpg",
+"a": "og",
+"w": "home",
+"g": [
+944,
+630,
+44
+]
+},
+{
+"u": "https://r2.ensana-media.twodo.cz/2ce1469e-dd6b-4f53-8693-06e4a6dd17dc/7b692c37-8277-4f29-9e91-c946296c48e1/7-3-2023_7f1b5b27-c44a-4c5a-abd9-a17ca448f4f1/file-1-1080.5d0e9781ce37eb775935f12fc1bd21e5768fc0899be3f82a059326e762118342.webp",
+"a": "Blick von der Kolonnade aus auf den Gehweg mit Bäumen",
+"w": "home",
+"g": [
+1080,
+392,
+77
+]
+},
+{
+"u": "https://r2.ensana-media.twodo.cz/2ce1469e-dd6b-4f53-8693-06e4a6dd17dc/7b692c37-8277-4f29-9e91-c946296c48e1/10-23-2023_552f95f2-3dfc-4f03-9cec-af34aff4a6e3/file-1-1920.7bc538b07b9265ae93fbb17ee6cab1036ee6bf49725fa87b29f49144e51b97c2.webp",
+"a": "Bulgarien",
+"w": "home",
+"g": [
+1920,
+1080,
+297
+]
+},
+{
+"u": "https://r2.ensana-media.twodo.cz/2ce1469e-dd6b-4f53-8693-06e4a6dd17dc/7b692c37-8277-4f29-9e91-c946296c48e1/7-3-2023_68a44e0b-b38e-4a70-ac92-4e9dc59e7f6c/file-1-1920.a0ccad9d59e5f527e7e5ae8f66c0b9a304b60a68ace36427cbf7d9ee25820c2f.webp",
+"a": "",
+"w": "sauna",
+"g": [
+1920,
+600,
+21
+]
+},
+{
+"u": "https://r2.ensana-media.twodo.cz/2ce1469e-dd6b-4f53-8693-06e4a6dd17dc/7b692c37-8277-4f29-9e91-c946296c48e1/7-3-2023_5fc103a2-14a6-4701-9242-9d3d06a0ed67/file-1-1920.4cf52853eb4ced62686c3fd2c82bbe5195793324f77adc3c39a9b8295e597da7.webp",
+"a": "",
+"w": "sauna",
+"g": [
+1920,
+600,
+122
+]
+},
+{
+"u": "https://r2.ensana-media.twodo.cz/2ce1469e-dd6b-4f53-8693-06e4a6dd17dc/7b692c37-8277-4f29-9e91-c946296c48e1/7-3-2023_8f35e96f-0c0e-404b-84e3-6f7b80f3bdd5/file-1-1920.047dc645d85b6ecb8dd846d508642da19bf411f0b8ebb014f4b1fa631a34ca41.webp",
+"a": "",
+"w": "sauna",
+"g": [
+1920,
+1149,
+101
+]
+},
+{
+"u": "https://r2.ensana-media.twodo.cz/2ce1469e-dd6b-4f53-8693-06e4a6dd17dc/7b692c37-8277-4f29-9e91-c946296c48e1/30-04-2026_a17c7e7e-08f3-44f4-8319-e26d716e64fa/file-1-1920.4647ee549b958aa9fdcf1d9760aecd138e5649040665912aaab6c99c04526ff9.webp",
+"a": "",
+"w": "sauna",
+"g": [
+1920,
+1278,
+351
+]
+},
+{
+"u": "https://r2.ensana-media.twodo.cz/2ce1469e-dd6b-4f53-8693-06e4a6dd17dc/7b692c37-8277-4f29-9e91-c946296c48e1/13-08-2024_2d121a26-4308-49c8-a68f-449b7778e4ed/file-1-1200.6127ec2cda2d9fd9135fcd94c8a34b802bfbfe612edb3a209a83d2be89216648.webp",
+"a": "",
+"w": "sauna",
+"g": [
+1200,
+799,
+63
+]
+}
+]
+}

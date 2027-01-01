@@ -1,0 +1,49 @@
+{
+"id": "hungarospa",
+"fehler": [],
+"seiten": {
+"HOME https://hungarospa.hu/": [],
+"PREIS https://hungarospa.hu/en/ticket-prices/": [],
+"PREIS https://hungarospa.hu/de/preise/": [],
+"PREIS https://hungarospa.hu/de/preise/aqua-palace-preise/": [
+"Eintrittskarte | 2027 01.01-31.12 Montag-Freitag HUF | 2027 01.01-31.12 Wochenende und Feiertag HUF",
+"Saunawelt (nur mit dem Erwerb eines Erlebnisbad-Eintrittskarte) | 2.500,- | 2.500,-",
+"Verleih von Badeausrüstung (Saunalaken, Badeanzug, Schwimm-Armband/Schwimmgumi) | 1.100,- | 1.000,-",
+"Wellness Dienstleistungen | Minute | 2027 HUF",
+"Exluziv Dienstleistungen | Stunde | 2027 HUF",
+"Baby-Mutter Programme | Minut | 2027 HUF",
+"Sport und fitness Dienstleistungen im Sörfgebäude | Minut | 2027 HUF"
+],
+"PREIS https://hungarospa.hu/de/preise/freibadpreise/": [
+"Tageskarten | 2026 01.05-14.06 01.09-30.09 Preise HUF | 2026 15.06-31.08 Montag-Freitag Preise HUF | 2026 15.06-31.08 Wochenende und Feiertag Preise HUF",
+"Wochenkarten | 2026 01.05-14.06 01.09-30.09 Preise HUF | 2026 15.06-31.08 Preise HUF",
+"Wochenkarte für Rentner mit zweimaligem Eintritt pro Tag: 7 tage hintereinander | 39.600,- | 43.200,- / Wochen >> Dienstleistungen | 2026 Preise HUF",
+"zusätzliche Gebühr | 2026 15.06-31.08 Montag-Freitag Preise HUF | 2026 15.06-31.08 Wochenende und Feiertag Preise HUF",
+"Zusätzliche Gebühr 8. Juni bis 3. September | 2026 15.06-31.08 Montag-Freitag Preise HUF | 2026 15.06-31.08 Wochenende und Feiertag Preise HUF"
+]
+},
+"home": "https://hungarospa.hu/",
+"titel": "hungarospa.hu – Hungarospa",
+"bilder": [
+{
+"u": "https://hungarospa.hu/wp-content/uploads/2025/02/kedvezmenyezetti_infoblokk_1600_1000-1.jpg.pagespeed.ce.3D0jxtysbn.jpg",
+"a": "",
+"w": "home",
+"g": [
+1652,
+471,
+82
+]
+},
+{
+"u": "https://hungarospa.hu/wp-content/uploads/2026/11/Szilveszter-2026.png.pagespeed.ce._vYdsAPg0M.png",
+"a": "",
+"w": "home",
+"g": [
+1374,
+1145,
+2467
+]
+}
+]
+}

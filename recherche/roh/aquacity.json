@@ -1,0 +1,128 @@
+{
+"id": "aquacity",
+"fehler": [],
+"seiten": {
+"HOME https://www.st-poelten.at/freizeit/aktivitaeten/baeder-seen/114-aquacity-st-poelten": [
+"Saunacity",
+"Eintritt in die Saunacity auch mit Kindern möglich",
+"Sauna Tarife 2026/27",
+"SaunaCity - das Angebot im Überblick",
+"2 Finnische Saunen",
+"Biosauna",
+"Soledampfbad",
+"Kalt- und Warmwasserbecken",
+"Mit einer rasanten Rutschfahrt über zwei Stockwerke gelangt man ins Auslaufbecken.",
+"Gleich nebenan findet man den Whirlpool, das Strömungskarussel sowie die bequemen Massageliegen.",
+"Das 25 m lange Sportbecken bietet ideale Trainingsmöglichen für Sport- und Hobbyschwimmer.",
+"Zusätzlich gibt es ein 16,6 m langes Lehrschwimmbecken, wo Schwimmkurse für alle Altersklassen statfinden."
+],
+"PREIS https://www.st-poelten.at/gv-buergerservice/rathaus/oeffnungszeiten": [
+"24-Stunden-Rufbereitschaft (auch sonntags und feiertags)"
+],
+"PREIS https://www.st-poelten.at/sonstiges/16855-feiertags-%C3%B6ffnungszeiten": []
+},
+"home": "https://www.st-poelten.at/freizeit/aktivitaeten/baeder-seen/114-aquacity-st-poelten",
+"titel": "Aquacity St. Pölten – St. Pölten",
+"bilder": [
+{
+"u": "https://www.st-poelten.at/img/Events/Hauptstadtball_2027.jpg?w=620&h=886&fit=crop&q=70&fm=webp&s=e19c8829d362f78ec9173ebb1f64044d",
+"a": "Hauptstadtball 09.01.2027",
+"w": "home",
+"g": [
+620,
+886,
+54
+]
+},
+{
+"u": "https://www.st-poelten.at/img/Events/Plakat_Seniorenball_2027_A1_neon.jpg?w=620&h=886&fit=crop&q=70&fm=webp&s=b13e1306f4f5ad4aacce52fd71de39ac",
+"a": "VAZ Seniorenball 13.01.2027",
+"w": "home",
+"g": [
+620,
+886,
+40
+]
+},
+{
+"u": "https://www.st-poelten.at/img/Events/DrSophieImhof27_Plakat_STP_neu.jpg?w=620&h=886&fit=crop&q=70&fm=webp&s=2903cf12e532b7cbc0ac37c2d4806846",
+"a": "VAZ Healthfluenza 18.02.2027",
+"w": "home",
+"g": [
+620,
+886,
+55
+]
+},
+{
+"u": "https://www.st-poelten.at/img/Events/MK-0-Gesamt-Plakat-A1_Detail_v1.jpg?w=620&h=886&fit=crop&q=70&fm=webp&s=6db73347bae12b882142849cbd924ef9",
+"a": "Meisterkonzerte 2026/27",
+"w": "home",
+"g": [
+620,
+886,
+52
+]
+},
+{
+"u": "https://www.st-poelten.at/img/News_Bilder_2026/sk12_29_Stadtsilvester_Bild_1_cPawel_Wieloch.jpg?w=850&h=638&fit=crop&q=70&fm=webp&s=2e2a4f3a8bfa635b330fa96092b10ee9",
+"a": "Feuershow. (Foto: Pawel Wieloch)",
+"w": "home",
+"g": [
+850,
+638,
+52
+]
+},
+{
+"u": "https://www.st-poelten.at/img/marketing-gmbh/stpGutschein/stp_Gutschein_TanjaWagner_2020_24.jpg?w=850&h=638&fit=crop&q=70&fm=webp&s=f41134fabd4a3c33d727ea21287fe073",
+"a": "",
+"w": "home",
+"g": [
+850,
+638,
+62
+]
+},
+{
+"u": "https://www.st-poelten.at/img/News_Bilder_2026/Gruppenfoto_-_Weihnachtsmarkt_-_Spende_18.12.2026-3_c_Weixelbraun.jpg?w=850&h=638&fit=crop&q=70&fm=webp&s=3462fab7acf7c89d2184f1a2eb314ea0",
+"a": "Der Scheck über 2.400 Euro wurde im Beisein einiger Sponsor:innen und des Bürgermeisters a",
+"w": "home",
+"g": [
+850,
+638,
+60
+]
+},
+{
+"u": "https://www.st-poelten.at/img/Innenstadt/Werbe-Sujets/TanjaWagner-3497.jpg?w=850&h=638&fit=crop&q=70&fm=webp&s=8b57baf4aab2e84a106f37733a505ee2",
+"a": "(c) Tanja Wagner",
+"w": "home",
+"g": [
+850,
+638,
+55
+]
+},
+{
+"u": "https://www.st-poelten.at/img/Innenstadt/Werbe-Sujets/Rlebnis_Polly_Mode_quer_20.jpg?w=850&h=638&fit=crop&q=70&fm=webp&s=5b9461eb2b2c125b8d6cc610bf7199cc",
+"a": "(c) Rlebnisreich",
+"w": "home",
+"g": [
+850,
+638,
+54
+]
+},
+{
+"u": "https://www.st-poelten.at/img/kultur/kulturnews/Riesenrad_aml_100_Geburtstag_Fr_Kronawetter_3.jpg?w=850&h=638&fit=crop&q=70&fm=webp&s=35e94fd7ab7746e607dbe8431acc4148",
+"a": "Hermine Kronawetter genoss gemeinsam mit Bürgermeister Matthias Stadler die Fahrt mit dem ",
+"w": "home",
+"g": [
+850,
+638,
+34
+]
+}
+]
+}

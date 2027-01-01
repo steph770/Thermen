@@ -1,0 +1,23 @@
+{
+"id": "kathrein",
+"fehler": [],
+"seiten": {
+"HOME https://www.kaernten.at/": [
+"Der Wetterdienst ist momentan nicht erreichbar. Bitte versuche es später wieder."
+]
+},
+"home": "https://www.kaernten.at/",
+"titel": "Urlaub und Ferien in Kärnten Österreich - Hotels, Angebote uvm.",
+"bilder": [
+{
+"u": "https://www.kaernten.at/user_upload_ADMIN2019/_processed_/4/f/csm_kw-social-sharing-image_57ff4d58c9.jpg",
+"a": "og",
+"w": "home",
+"g": [
+850,
+445,
+78
+]
+}
+]
+}

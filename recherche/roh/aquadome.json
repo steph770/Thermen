@@ -1,0 +1,329 @@
+{
+"id": "aquadome",
+"fehler": [
+"https://shop.aqua-dome.at/tickets/category/: robots"
+],
+"seiten": {
+"HOME https://www.aqua-dome.at/de/": [
+"Thermen- und Saunawelt",
+"Benutzung der Therme, Fitness & Sauna auf über 22.000m²",
+"Sportbecken mit 25m Bahn",
+"Flussbecken mit Strömungskanal",
+"Exklusiver Saunagarten",
+"Poolbar mit kühlen Erfrischungen*",
+"Täglich mit alkoholfreien Getränken aufgefüllte Minibar",
+"Zum Abendessen im Hotelrestaurant und an der Hotelbar bitten wir ausschließlich um sportlich-elegante Kleidung.",
+"Herren bitte immer mit langer Hose. Flip Flops, Mützen und ärmellose Shirts sehen unsere Gäste und auch wir im Restaurant und an der Bar nicht gerne.",
+"12 BECKEN",
+"9 SAUNEN",
+"Schaffen Sie sich eine Auszeit der besonderen Art und finden Sie zu sich – mit kulinarischen Highlights, Wellness, Sauna-Erlebnissen und inmitten der Natur."
+],
+"SAUNA https://www.aqua-dome.at/de/therme/": [
+"Tageskarte Therme inkl. Sauna 09.00 - 18.30 Uhr | EUR 82 | ",
+"Abendkarte inkl. Sauna täglich ab 18.00 Uhr bis Badeschluss | EUR 66 | ",
+"Abendkarte deluxe (Sauna, SPA 3000, Bademantel und Badetuch und EUR 15 Gourmetgutschein) täglich ab 18.00 Uhr bis Badeschluss | EUR 83 | ",
+"Aufpreis Saunawelt ab 15 Jahren & nur in Kombination mit einem Thermeneintritt | EUR 22",
+"Schwerelos in der Soleschale schweben und dabei auf die imposanten Dreitausender des Ötztals blicken: Tauchen Sie ein in unsere 12 Innen- und Außenbecken mit 34 – 36°C warmen Wasser – das Herzstück der AQUA DOME Therme Längenfeld ",
+"12 BECKEN",
+"9 SAUNEN",
+"SAUNAWELT",
+"Nur am Gültigkeitstag einlösbar, nicht stornierbar und nur bei Vorlage eines gültigen Studierenden- bzw. Pensionistenausweises.",
+"Nicht anwendbar auf Saunaaufpreis, Fitnesscenter, Verleih oder DAY SPA.",
+"Zutritt und Nutzung von Sauna, SPA 3000 und Fitnesscenter ab 15 Jahren gestattet.",
+"Entspannen Sie auf höchstem Niveau mit Sauna, Dampfbad und luxuriöser BOVI Steinbadewanne und lassen sich bei wohltuenden Massagen verwöhnen.",
+"Sauna: Täglich von 10.00 – 22.00 Uhr",
+"Mondscheinbaden (freitags): Therme 09.00 – 24.00 Uhr (Badeschluss 23.30 Uhr) / Sauna 10.00 – 23.00 Uhr.",
+"Sauna",
+"So kann das Thermalwasser in unseren Thermenbecken bei 34° bis 36° C nicht nur mental entspannend, sondern auch positiv auf Gelenke, Muskulatur und Kreislauf wirken.",
+"Unsere großzügige Badelandschaft lädt zum Schwimmen und Entspannen ein: Tauchen Sie ein in unsere spektakuläre Thermenwelt mit 12 abwechslungsreichen Becken!",
+"Perfekt für Ihren Thermen- und Saunaurlaub in Tirol!",
+"Hungrig sollte man nicht in die Sauna gehen – vollgegessen auch nicht.",
+"Unser Saunabistro setzt deshalb auf leichtere Gerichte.",
+"Welche Becken gibt es in der Therme?",
+"Insgesamt 12 Innen- und Außenbecken, auf einer Wasserfläche von insgesamt 2.200 Quadratmetern warten darauf, entdeckt zu werden.",
+"Der Thermendom in Form eines gläsernen Kristalls bietet zwei Innenbecken mit 34 bis 36 Grad warmem Wasser.",
+"Die drei futuristischen, scheinbar schwebenden Schalenbecken der Freilufttherme zeichnen das „Signature Spa of the Alps“ aus.",
+"Außerdem: ein 25-m-Sportpool und ein Flussbecken mit Strömungskanal.",
+"Damit die Eltern selbst die Saunen und die Therme genießen können, werden die Kinder auf Wunsch von einem professionellen Animationsteam betreut.",
+"Was erwartet Sie in der Saunawelt der Therme?",
+"Außerdem einen Freiluftbereich und eine Saunabar.",
+"Im Sommer können Sie im großen Außenbereich und den angenehm temperierten Becken entspannen.",
+"Das große kühle Sportbecken lädt zum Schwimmen ein.",
+"Im Winter wärmen Sie sich in den Pools, Saunen und Dampfbädern oder eingehüllt in den kuscheligen Bademantel."
+]
+},
+"home": "https://www.aqua-dome.at/de/",
+"titel": "Wellnesshotel & Therme in Tirol | AQUA DOME Österreich",
+"bilder": [
+{
+"u": "https://api.aqua-dome.at/wp-content/uploads/2026/01/aquadome-sharepic-ogg.jpg",
+"a": "og",
+"w": "home",
+"g": [
+1200,
+627,
+319
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2026%2F10%2Fworlds-best-mineral-hot-springs-spa-2026-winner-shield.png&w=1920",
+"a": "Emblem des Gewinners der World Spa Awards 2026 für das weltweit beste Mineral- und Thermal",
+"w": "home",
+"g": [
+1920,
+2685,
+535
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2025%2F09%2Fworlds-best-mineral-hot-springs-spa-2025-winner-shield-gold-256.png&w=1920",
+"a": "Gold World Spa Awards Winner 2025 Emblem mit dem Profil einer Person, die einen Wirbel häl",
+"w": "home",
+"g": [
+1920,
+2685,
+535
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2024%2F10%2Fworlds-best-mineral-hot-springs-spa-2024-winner-shield-gold-256.png&w=1920",
+"a": "Goldenes Emblem mit dem Text „World Spa Awards Winner 2024“ und „Worlds Best Mineral & Hot",
+"w": "home",
+"g": [
+1920,
+2580,
+529
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F09%2Fworld-spa-awards.png&w=1920",
+"a": "Logo award world spa awards winner 2018",
+"w": "home",
+"g": [
+1920,
+2580,
+544
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F09%2Ftripadvisor-white.png&w=1920",
+"a": "Logo Tripadvisor Zertifikat fuer Exzellenz",
+"w": "home",
+"g": [
+1920,
+1946,
+272
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F09%2Ftripadvisor-travellers-choice-white.png&w=1920",
+"a": "Logo Tripadvisor_travellers_choice_white",
+"w": "home",
+"g": [
+1920,
+2259,
+356
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F09%2Ffhg-widgets-2022.jpg&w=1920",
+"a": "Logo Award Fallstaff Hotel Guide Best Of Austria 2022",
+"w": "home",
+"g": [
+1920,
+1920,
+34
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F09%2Fbewusst-tirol.png&w=1920",
+"a": "Logo Award Bewusst-Tirol",
+"w": "home",
+"g": [
+1920,
+1882,
+148
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2026%2F01%2FWinter-2026-Thumbnail.png&w=1920&q=45",
+"a": "",
+"w": "home",
+"g": [
+1920,
+1080,
+2813
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2024%2F12%2Faqua-dome-therme-aspect-ratio-16-9-scaled.jpg&w=1920&q=100",
+"a": "Ein moderner Thermenkomplex mit dampfenden runden Becken und einem markanten kegelförmigen",
+"w": "sauna",
+"g": [
+1920,
+1080,
+417
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2020%2F02%2Frelax-tagesurlaub-aqua-dome.jpg&w=1920&q=75",
+"a": "Tagesurlaub im AQUA DOME",
+"w": "sauna",
+"g": [
+1920,
+967,
+263
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2020%2F02%2Faquadome-thermenhalle-full.jpg&w=1920&q=75",
+"a": "Innenbecken im AQUA DOME Therme Tirol",
+"w": "sauna",
+"g": [
+1920,
+1278,
+191
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2020%2F03%2F150710_090201-2.jpg&w=1920&q=75",
+"a": "Blick aus dem Wellnessbereich des Aqua-Dome",
+"w": "sauna",
+"g": [
+1920,
+1278,
+157
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F03%2Fadl-bild-de-1080x1080-1.jpg&w=1920&q=75",
+"a": "Berglandschaft mit dampfenden Außenthermenbecken und einer konischen Struktur. Grüner, kre",
+"w": "sauna",
+"g": [
+1920,
+1920,
+424
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F10%2Fheader-meine-leichtigkeit-aqua-dome-tirol-therme-laengenfeld-aspect-ratio-4-3-1.jpg&w=1920&q=75",
+"a": "Inmitten einer verschneiten Berglandschaft genießt man die wohltuende Wärme eines Thermen-",
+"w": "sauna",
+"g": [
+1920,
+1441,
+40
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F10%2Fheader-spa-gipfel-aqua-dome-tirol-therme-laengenfeld-aspect-ratio-4-3.jpg&w=1920&q=75",
+"a": "Eine Person entspannt sich in einer schwach beleuchteten Thermenbadewanne, umgeben von leu",
+"w": "sauna",
+"g": [
+1920,
+1440,
+98
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F10%2Fthermenshop1-aspect-ratio-4-3.jpg&w=1920&q=75",
+"a": "Der Laden besticht durch farbenfrohe Bademoden-Auslagen und schicke Kleiderständer, an den",
+"w": "sauna",
+"g": [
+1920,
+1440,
+435
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F10%2Faquadome-thermenhalle-full-aspect-ratio-1-1-1-scaled.jpg&w=1920&q=75",
+"a": "Der Innenpoolbereich, der einer luxuriösen Therme ähnelt, verfügt über eine große Glaskupp",
+"w": "sauna",
+"g": [
+1920,
+1278,
+185
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F10%2F121210_133859132-1700x800-1-aspect-ratio-1-1.jpg&w=1920&q=75",
+"a": "Eine Hand arrangiert kunstvoll rote Beeren auf einer Platte, begleitet von Feigen, leuchte",
+"w": "sauna",
+"g": [
+1920,
+1920,
+240
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F10%2F150710_134419-1700x800-1-aspect-ratio-1-1.jpg&w=1920&q=75",
+"a": "Teilansicht einer Person, die sich an einem plätschernden Brunnen entspannt, in der Nähe e",
+"w": "sauna",
+"g": [
+1920,
+1920,
+290
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F10%2F150710_083158-1700x800-1-aspect-ratio-1-1.jpg&w=1920&q=75",
+"a": "Ein Mann und eine Frau in Handtüchern entspannen in einer Holzsauna in der Therme. Der Man",
+"w": "sauna",
+"g": [
+1920,
+1920,
+60
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F10%2F150710_085148-1700x800-1-aspect-ratio-1-1-1.jpg&w=1920&q=75",
+"a": "Eine Frau im weißen Bademantel sitzt auf einer Holzfläche in der Therme und blickt mit ruh",
+"w": "sauna",
+"g": [
+1920,
+1920,
+39
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F10%2F150710_104433-1700x800-1-aspect-ratio-1-1.jpg&w=1920&q=75",
+"a": "Nahaufnahme einer Person, die in der Therme eine Hot-Stone-Massage erhält, wobei ihre Händ",
+"w": "sauna",
+"g": [
+1920,
+1920,
+46
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F10%2F150708_142455-1700x800-1-aspect-ratio-1-1-1.jpg&w=1920&q=75",
+"a": "Kerzen, Limetten und Blumen zieren die geschwungene Theke eines Cafés und schaffen eine he",
+"w": "sauna",
+"g": [
+1920,
+1920,
+109
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2023%2F10%2F111218_173449ps20-1700x800-1-aspect-ratio-1-1.jpg&w=1920&q=75",
+"a": "Ein modernes architektonisches Meisterwerk: Die UFO-förmige Therme schwebt anmutig über ei",
+"w": "sauna",
+"g": [
+1920,
+1920,
+107
+]
+},
+{
+"u": "https://www.aqua-dome.at/api/image-sign?src=https%3A%2F%2Fapi.aqua-dome.at%2Fwp-content%2Fuploads%2F2024%2F11%2FRelaunch_Therme__DE.jpg&w=1920&q=75",
+"a": "Eine Frau im weißen Bademantel sitzt am Fenster mit Blick auf die schneebedeckten Berge un",
+"w": "sauna",
+"g": [
+1920,
+1080,
+266
+]
+}
+]
+}

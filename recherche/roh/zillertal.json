@@ -1,0 +1,162 @@
+{
+"id": "zillertal",
+"fehler": [],
+"seiten": {
+"HOME https://therme-zillertal.at/": [
+"bar",
+"Drinnen im 34 °C warmen Wasser baden und draußen übers Eis schweben.",
+"Sauna & Spa Bereich:"
+],
+"PREIS https://therme-zillertal.at/oeffnungszeiten-preise/": [
+"Sauna & Spa Bereich:",
+"24.12. Sauna: 12:00 – 16:00 Uhr",
+"31.12. Sauna 12:00 – 17:00 Uhr",
+"Jugend / Erw. / 2 Std.-Karte >> € 11,40",
+"Erw. / 2 Std.-Karte / € 11,40 >> € 12,90",
+"2 Std.-Karte / € 11,40 / € 12,90 >> € 15,10",
+"€ 12,90 / € 15,10 / 2 Std.-Vormittagskarte bei Eintritt bis 12:00 Uhr >> € 11,10",
+"€ 15,10 / 2 Std.-Vormittagskarte bei Eintritt bis 12:00 Uhr / € 11,10 >> € 12,60",
+"2 Std.-Vormittagskarte bei Eintritt bis 12:00 Uhr / € 11,10 / € 12,60 >> € 14,00",
+"€ 12,60 / € 14,00 / 3 Std.-Karte >> € 16,80",
+"€ 14,00 / 3 Std.-Karte / € 16,80 >> € 17,90",
+"3 Std.-Karte / € 16,80 / € 17,90 >> € 19,60",
+"€ 17,90 / € 19,60 / Aufpreis 1/2 Std. >> € 3,00",
+"€ 19,60 / Aufpreis 1/2 Std. / € 3,00 >> € 3,00",
+"Aufpreis 1/2 Std. / € 3,00 / € 3,00 >> € 3,00",
+"€ 3,00 / € 3,00 / Tageskarte >> € 24,90",
+"€ 3,00 / Tageskarte / € 24,90 >> € 30,00",
+"Tageskarte / € 24,90 / € 30,00 >> € 35,20",
+"€ 30,00 / € 35,20 / Abendkarte (17:30 – 22:00 Uhr) >> € 20,30",
+"€ 35,20 / Abendkarte (17:30 – 22:00 Uhr) / € 20,30 >> € 22,70",
+"Abendkarte (17:30 – 22:00 Uhr) / € 20,30 / € 22,70 >> € 24,90",
+"€ 22,70 / € 24,90 / 2 Std.-Karte 10er Block (10+1) >> € 114,00",
+"€ 24,90 / 2 Std.-Karte 10er Block (10+1) / € 114,00 >> € 129,00",
+"2 Std.-Karte 10er Block (10+1) / € 114,00 / € 129,00 >> € 151,00",
+"€ 129,00 / € 151,00 / 3 Std.-Karte 10er Block (10+1) >> € 168,00",
+"€ 151,00 / 3 Std.-Karte 10er Block (10+1) / € 168,00 >> € 179,00",
+"3 Std.-Karte 10er Block (10+1) / € 168,00 / € 179,00 >> € 196,00",
+"€ 179,00 / € 196,00 / Saisonkarte (01.11. – 30.04. / 01.05. – 31.10) >> € 287,00",
+"€ 196,00 / Saisonkarte (01.11. – 30.04. / 01.05. – 31.10) / € 287,00 >> € 366,00",
+"Saisonkarte (01.11. – 30.04. / 01.05. – 31.10) / € 287,00 / € 366,00 >> € 428,00",
+"An Wochenenden und Feiertagen 10 % Aufpreis auf alle Tarife der Therme und Sauna!",
+"Sauna",
+"Sauna täglich von 13:00 – 22:00 Uhr",
+"Sauna – 24.12. 12.00 – 16.00 uhr | 31.12. 12.00 – 17.00 uhr",
+"Jugend / Erw. / 2 Std.-Karte >> € 19,30",
+"Erw. / 2 Std.-Karte / € 19,30 >> € 22,80",
+"€ 19,30 / € 22,80 / 3 Std.-Karte >> € 23,60",
+"€ 22,80 / 3 Std.-Karte / € 23,60 >> € 27,90",
+"€ 23,60 / € 27,90 / 4 Std.-Karte >> € 26,60",
+"€ 27,90 / 4 Std.-Karte / € 26,60 >> € 31,20",
+"€ 26,60 / € 31,20 / Aufpreis 1/2 Std. >> € 3,00",
+"€ 31,20 / Aufpreis 1/2 Std. / € 3,00 >> € 3,00",
+"€ 3,00 / € 3,00 / Tageskarte >> € 40,10",
+"€ 3,00 / Tageskarte / € 40,10 >> € 46,90",
+"€ 40,10 / € 46,90 / Abendkarte (17:30 – 22:00 Uhr) >> € 28,50"
+]
+},
+"home": "https://therme-zillertal.at/",
+"titel": "Therme Zillertal – Dein modernes Refugium für Spa & Wellness",
+"bilder": [
+{
+"u": "https://therme-zillertal.at/wp-content/uploads/bild-therme-zillertal.webp",
+"a": "og",
+"w": "home",
+"g": [
+1185,
+606,
+249
+]
+},
+{
+"u": "https://therme-zillertal.at/wp-content/uploads/kind-im-zillantis.webp",
+"a": "Kind im Zillantis",
+"w": "home",
+"g": [
+600,
+728,
+170
+]
+},
+{
+"u": "https://therme-zillertal.at/wp-content/uploads/mood-wasser.webp",
+"a": "Wasserwelt",
+"w": "home",
+"g": [
+708,
+806,
+193
+]
+},
+{
+"u": "https://therme-zillertal.at/wp-content/uploads/beine-sauna.webp",
+"a": "Sauna",
+"w": "home",
+"g": [
+1000,
+1500,
+313
+]
+},
+{
+"u": "https://therme-zillertal.at/wp-content/uploads/black-hole-therme-zillertal.webp",
+"a": "Black Hole Rutsche Therme Zillertal",
+"w": "home",
+"g": [
+1200,
+1000,
+328
+]
+},
+{
+"u": "https://therme-zillertal.at/wp-content/uploads/spa-bereich.webp",
+"a": "Frau im Spa Bereich",
+"w": "home",
+"g": [
+720,
+700,
+96
+]
+},
+{
+"u": "https://therme-zillertal.at/wp-content/uploads/wasser-therme-zillertal.webp",
+"a": "Wasser Therme Zillertal",
+"w": "home",
+"g": [
+720,
+540,
+119
+]
+},
+{
+"u": "https://therme-zillertal.at/wp-content/uploads/saunalandschaft-therme-zillertal.webp",
+"a": "Sauna Therme Zillertal",
+"w": "home",
+"g": [
+720,
+540,
+138
+]
+},
+{
+"u": "https://therme-zillertal.at/wp-content/uploads/ruhebereich-therme-zillertal.webp",
+"a": "Ruhebereich Therme Zillertal",
+"w": "home",
+"g": [
+720,
+540,
+124
+]
+},
+{
+"u": "https://therme-zillertal.at/wp-content/uploads/therme-eingangsbereich.webp",
+"a": "Eingangsbereich Therme Zillertal",
+"w": "home",
+"g": [
+734,
+963,
+243
+]
+}
+]
+}

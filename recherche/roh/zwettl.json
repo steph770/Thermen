@@ -1,0 +1,51 @@
+{
+"id": "zwettl",
+"fehler": [],
+"seiten": {
+"HOME https://www.zwettlbad.at/Zwettlbad": [
+"Sauna"
+],
+"SAUNA https://www.zwettlbad.at/Zwettlbad/Preise/Sauna": [
+"Sauna mit Hallenbad | Tageskarte | 4-Stunden-Karte",
+"Kurzzeitkarte Sauna mit Hallenbad | 2 Std. | 11er Block | 23er Block | 3 Std. | 11er Block | 23er Block",
+"Stadtgemeinde Zwettl - Niederösterreich - Startseite - Zwettlbad - Preise - Sauna",
+"Sauna",
+"Eintrittspreise Sauna",
+"Saunakarten sind mit freiem Eintritt im Hallenbad verbunden.",
+"Kinder bis 10 Jahren dürfen nur in Begleitung eines Erwachsenen die Saunawelt betreten."
+],
+"SAUNA https://www.zwettlbad.at/Zwettlbad/Angebote/Massage_Wellness": [
+"Sauna"
+],
+"PREIS https://www.zwettlbad.at/Eintrittspreise_Hallenbad": [
+"Sauna",
+"Nachzahlung pro 30 Minunten: Erwachsene € 2,50 - alle anderen € 1,20",
+"Nachzahlung maximal bis zum Tagestarif des gewählten Produktes! / Nachzahlung pro 30 Minunten: Erwachsene € 2, >> Einsatz für Eintrittsmedium: € 3,00"
+],
+"PREIS https://www.zwettlbad.at/Zwettlbad/Preise/Gruppentarife": [
+"Sauna"
+],
+"PREIS https://www.zwettlbad.at/Zwettlbad/Preise/Hallenbad": [
+"Sauna",
+"Nachzahlung pro 30 Minunten: Erwachsene € 2,50 - alle anderen € 1,20",
+"Nachzahlung maximal bis zum Tagestarif des gewählten Produktes! / Nachzahlung pro 30 Minunten: Erwachsene € 2, >> Einsatz für Eintrittsmedium: € 3,00"
+],
+"PREIS https://www.zwettlbad.at/Zwettlbad/Preise/Leihgebuehren": [
+"Sauna"
+]
+},
+"home": "https://www.zwettlbad.at/Zwettlbad",
+"titel": "Stadtgemeinde Zwettl - Niederösterreich - Startseite - Zwettlbad",
+"bilder": [
+{
+"u": "https://www.zwettlbad.at/system/web/getImage.ashx?fileid=3212060&mode=o&cts=1716909093",
+"a": "Ikone",
+"w": "home",
+"g": [
+4500,
+2839,
+297
+]
+}
+]
+}

@@ -1,0 +1,30 @@
+{
+"id": "lednice",
+"fehler": [],
+"seiten": {
+"HOME https://www.lednicelazne.cz/": [],
+"PREIS https://www.lednicelazne.cz/cenik-a-sluzby": [
+"Sauna a Fitness"
+],
+"PREIS https://www.lednicelazne.cz/cenik-a-sluzby/darkove-poukazy": [
+"Poslat poukaz v dárkovém obalu poštou (popl. 50 Kč)",
+"Dárkové poukazy již od 100 Kč! Poukaz na lázeňské hýčkání potěší jak při příležitosti životního jubilea, ke svatbě nebo jen tak z lásky či pro radost. VÁNOČNÍ POUKAZY ODESÍLÁME POŠTOU POUZE DO 15.12.2026",
+"Dárkové poukazy zasíláme pouze do 16.12.2025, poté již nemůžeme zaručit, že by je pošta doručila. Emailem zasíláme do 23.12. do 12:00 hod. Za zasílání poštou bude účtován poplatek 50 Kč. Zaslání formou emailu je zdarma.",
+"Nevybrali jste si žádnou proceduru, nevíte co udělá Vašim nejbližším radost? NEVADÍ. Můžete věnovat dárkový poukaz na Vámi určenou hodnotu. Nejnižší hodnota poukazu je 100 Kč."
+]
+},
+"home": "https://www.lednicelazne.cz/",
+"titel": "Lázně Lednice",
+"bilder": [
+{
+"u": "https://www.lednicelazne.cz/images/big/text/0/1.jpg?ver=43",
+"a": "og",
+"w": "home",
+"g": [
+1920,
+660,
+133
+]
+}
+]
+}

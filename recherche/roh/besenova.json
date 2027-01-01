@@ -1,0 +1,151 @@
+{
+"id": "besenova",
+"fehler": [],
+"seiten": {
+"HOME https://ginoholding.sk/": [
+"5★ Hotel Wyndham Grand Tbilisi Boulevard s 275 apartmánmi a strešnými bazénmi na bulvári pri Tbiliskom jazere.",
+"5★ hotel v historickom centre Tbilisi so 67 apartmánmi, wellness & spa, bazénom a jazz barom.",
+"GINO Thermal Bakuriani – butikový hotel s termálnym bazénom v srdci gruzínskeho lyžovania."
+],
+"SAUNA https://ginoholding.sk/en/hotel-gino-wellness-rabath/": [
+"It offers rooms and suites, a restaurant, a bar, a terrace, and wellness facilities with saunas and hot tubs.",
+"The 5★ Wyndham Grand Tbilisi Boulevard Hotel, featuring 275 suites and rooftop pools, is located on the boulevard along Lake Tbilisi.",
+"5★ hotel in the historic centre of Tbilisi with 67 suites, wellness & spa, swimming pool and jazz bar.",
+"GINO Thermal Bakuriani - a boutique hotel with a thermal pool in the heart of Georgian skiing."
+]
+},
+"home": "https://ginoholding.sk/",
+"titel": "GinoHolding.sk | Developerská spoločnosť s medzinárodným pôsobením",
+"bilder": [
+{
+"u": "https://ginoholding.sk/wp-content/uploads/2025/10/020-scaled.jpg",
+"a": "og",
+"w": "home",
+"g": [
+2560,
+1681,
+974
+]
+},
+{
+"u": "https://ginoholding.sk/wp-content/uploads/2025/05/1-4-scaled.jpg",
+"a": "",
+"w": "home",
+"g": [
+2560,
+1572,
+752
+]
+},
+{
+"u": "https://ginoholding.sk/wp-content/uploads/2025/05/015-scaled.jpg",
+"a": "",
+"w": "home",
+"g": [
+2560,
+1681,
+650
+]
+},
+{
+"u": "https://ginoholding.sk/wp-content/uploads/2025/05/batumi-mapa.jpg",
+"a": "",
+"w": "home",
+"g": [
+1920,
+1080,
+425
+]
+},
+{
+"u": "https://ginoholding.sk/wp-content/uploads/2025/05/new.png",
+"a": "",
+"w": "home",
+"g": [
+1926,
+1348,
+5880
+]
+},
+{
+"u": "https://ginoholding.sk/wp-content/uploads/2025/05/01_top-view-3-copy.jpg",
+"a": "",
+"w": "home",
+"g": [
+2200,
+1238,
+333
+]
+},
+{
+"u": "https://ginoholding.sk/wp-content/uploads/2025/05/Screenshot-2026-04-20-at-15.10.43-scaled.png",
+"a": "",
+"w": "home",
+"g": [
+2560,
+907,
+3280
+]
+},
+{
+"u": "https://ginoholding.sk/wp-content/uploads/2025/05/cam_07_Postss-1024x576.jpg",
+"a": "",
+"w": "home",
+"g": [
+1024,
+576,
+160
+]
+},
+{
+"u": "https://ginoholding.sk/wp-content/uploads/2025/05/02-1-1024x654.jpg",
+"a": "",
+"w": "home",
+"g": [
+1024,
+654,
+156
+]
+},
+{
+"u": "https://ginoholding.sk/wp-content/uploads/2025/05/Untitled-455551-1-1.jpg",
+"a": "",
+"w": "home",
+"g": [
+1920,
+937,
+184
+]
+},
+{
+"u": "https://ginoholding.sk/wp-content/uploads/2025/05/RABATH-1.png",
+"a": "og",
+"w": "sauna",
+"g": [
+800,
+800,
+358
+]
+},
+{
+"u": "https://ginoholding.sk/wp-content/uploads/2026/11/raba.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1378,
+590,
+262
+]
+},
+{
+"u": "https://ginoholding.sk/wp-content/uploads/2025/05/Celny-pohlad-1-1024x701.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1024,
+701,
+203
+]
+}
+]
+}

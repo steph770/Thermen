@@ -1,0 +1,73 @@
+{
+"id": "johannesbad",
+"fehler": [
+"https://www.johannesbad-therme.de/: robots"
+],
+"seiten": {
+"HOME https://www.johannesbad.com": []
+},
+"home": "https://www.johannesbad.com",
+"titel": "Johannesbad Gruppe: Gesundheit ist unser Leben",
+"bilder": [
+{
+"u": "https://www.johannesbad.com/fileadmin/00-karriere-unternehmen/website-karriere-unternehmen/10-startseite/johannesbad-klinik-arzt-patientin-gespraech.jpg",
+"a": "og",
+"w": "home",
+"g": [
+1280,
+1280,
+111
+]
+},
+{
+"u": "https://www.johannesbad.com/fileadmin/_processed_/d/b/csm_johannesbad-klinik-arzt-patientin-gespraech_15027d4980.webp",
+"a": "",
+"w": "home",
+"g": [
+768,
+768,
+43
+]
+},
+{
+"u": "https://www.johannesbad.com/fileadmin/_processed_/d/b/csm_johannesbad-klinik-arzt-patientin-gespraech_67d8717057.webp",
+"a": "",
+"w": "home",
+"g": [
+992,
+992,
+57
+]
+},
+{
+"u": "https://www.johannesbad.com/fileadmin/_processed_/d/b/csm_johannesbad-klinik-arzt-patientin-gespraech_5ad9749227.jpg",
+"a": "",
+"w": "home",
+"g": [
+768,
+768,
+75
+]
+},
+{
+"u": "https://www.johannesbad.com/fileadmin/_processed_/d/b/csm_johannesbad-klinik-arzt-patientin-gespraech_e62dbb8c62.jpg",
+"a": "",
+"w": "home",
+"g": [
+992,
+992,
+110
+]
+},
+{
+"u": "https://www.johannesbad.com/fileadmin/_processed_/d/b/csm_johannesbad-klinik-arzt-patientin-gespraech_662c4c6660.webp",
+"a": "Arzt im Gespräch mit Patientin",
+"w": "home",
+"g": [
+616,
+616,
+32
+]
+}
+]
+}

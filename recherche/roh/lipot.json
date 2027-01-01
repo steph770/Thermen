@@ -1,0 +1,8 @@
+{
+"id": "lipot",
+"fehler": [
+"https://www.lipotfurdo.hu/: HTTP 403",
+"https://www.lipotitermalfurdo.hu/: ConnectionError"
+],
+"seiten": {}
+}

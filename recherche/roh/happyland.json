@@ -1,0 +1,239 @@
+{
+"id": "happyland",
+"fehler": [],
+"seiten": {
+"HOME https://www.happyland.cc/": [
+"Sportbecken Plan",
+"Sauna",
+"Zur Sauna",
+"Gut erreichbar",
+"Schwimmbecken",
+"Sportbecken",
+"Belegungsplan Sportbecken",
+"Sportsbar Happyland"
+],
+"SAUNA https://www.happyland.cc/sauna-klosterneuburg/": [
+"Sauna Klosterneuburg - Happyland",
+"SAUNA KLOSTERNEUBURG",
+"Winterzeit ist Saunazeit",
+"Sauna",
+"Die Saunalandschaft im Happyland Klosterneuburg",
+"Vier Saunakammern",
+"Erfrischendes Außenbecken",
+"Die Holz­block­sauna befin­det sich im Freien direkt neben dem Tauch­be­cken. Die Auf­güsse fin­den alle 30 Minu­ten statt.",
+"SCHWITZEN UND ENTSPANNEN IN VIER SAUNAS IN KLOSTERNEUBURG",
+"An der Hap­py­land Haupt­kassa kön­nen Sie bar oder mit Ban­ko­mat bezah­len.",
+"Finnische Sauna",
+"Größe 9m² – Platz für bis zu 10 Per­so­nen >> Tem­pe­ra­tur ca. 90°C",
+"In der klas­si­schen fin­ni­schen Sauna heißt es schwit­zen bei halb-stünd­li­chen Auf­güs­sen.",
+"Bio-Sauna",
+"Größe 9m² – Platz für bis zu 10 Per­so­nen >> Tem­pe­ra­tur 45°C‑60°C",
+"Dann wer­den Sie sich beson­ders in der Bio-Sauna wohl­füh­len.",
+"Holzblocksauna im Freien",
+"Platz für bis zu 30 Per­so­nen >> Tem­pe­ra­tur 85°C – 95°C",
+"Dampfbad",
+"Platz für bis zu 12 Per­so­nen >> Tem­pe­ra­tur ca. 45°C",
+"Mit weni­ger Hitze und mehr Luft­feuch­tig­keit kön­nen Sie im Dampf­bad abschal­ten.",
+"Exklusive Saunakammer für Damen",
+"Jeden Diens­tag und Frei­tag ist die Fin­ni­sche Sauna-Kam­mer im Innen­be­reich exklu­siv für Damen reser­viert.",
+"Bar­geld­los bezah­len und Geld spa­ren",
+"Sauna und Erlebnisbad",
+"Sportbecken",
+"ESSEN, TRINKEN UND UMKLEIDE IN DER SAUNA KLOSTERNEUBURG",
+"Das Essen in der Sauna Klos­ter­neu­burg ist nicht im Ein­tritt inklu­diert und bar zu bezah­len.",
+"SAUNAWART & UMKLEIDEBEREICH",
+"Zu den Sauna-Öff­nungs­zei­ten ist immer ein Sau­na­wart vor Ort, der Ihnen gerne bei Fra­gen behilf­lich ist.",
+"Sauna Ord­nung",
+"Ihre Vorteile beim Schwimmen & Saunieren im Happyland",
+"Gut erreichbar",
+"Sauna Öff­nungs­zei­ten im Som­mer",
+"Schwimmbecken",
+"Belegungsplan Sportbecken",
+"Sportsbar Happyland"
+]
+},
+"home": "https://www.happyland.cc/",
+"titel": "Happyland Klosterneuburg - Happyland",
+"bilder": [
+{
+"u": "https://www.happyland.cc/wp-content/uploads/2024/12/Weihnachten-Header-1080x1080-1.png",
+"a": "",
+"w": "home",
+"g": [
+1080,
+1080,
+41
+]
+},
+{
+"u": "https://www.happyland.cc/wp-content/uploads/2025/10/Parkplatz-Happyland.jpg",
+"a": "Parkplatz-Happyland",
+"w": "home",
+"g": [
+710,
+354,
+304
+]
+},
+{
+"u": "https://happyland.cc/wp-content/uploads/2021/11/aussenanlage-700x354-1.png",
+"a": "aussenanlage-700x354",
+"w": "home",
+"g": [
+700,
+354,
+156
+]
+},
+{
+"u": "https://happyland.cc/wp-content/uploads/2022/04/Sportbecken_Schwimmerin-710x354-1.jpg",
+"a": "Sportbecken_Schwimmerin-710x354",
+"w": "home",
+"g": [
+710,
+354,
+65
+]
+},
+{
+"u": "https://www.happyland.cc/wp-content/uploads/2021/09/happyland-klosterneuburg-bad.jpg",
+"a": "",
+"w": "home",
+"g": [
+700,
+354,
+82
+]
+},
+{
+"u": "https://www.happyland.cc/wp-content/uploads/2021/12/Fitness-Stepper-700x354-1.jpg",
+"a": "",
+"w": "home",
+"g": [
+700,
+354,
+52
+]
+},
+{
+"u": "https://www.happyland.cc/wp-content/uploads/2022/03/Eislaufplatz-710x354-1.png",
+"a": "Eislaufplatz-710x354",
+"w": "home",
+"g": [
+700,
+349,
+152
+]
+},
+{
+"u": "https://www.happyland.cc/wp-content/uploads/2021/11/Leer-Hub.png",
+"a": "",
+"w": "sauna",
+"g": [
+1920,
+1230,
+12
+]
+},
+{
+"u": "https://www.happyland.cc/wp-content/uploads/2026/12/Webbanner_Weihnachten_1080x250.png",
+"a": "Webbanner_Weihnachten_1080x250",
+"w": "sauna",
+"g": [
+1080,
+250,
+503
+]
+},
+{
+"u": "https://www.happyland.cc/wp-content/uploads/2023/04/Happyland-Karte-frei_500.png",
+"a": "Happyland-Karte-frei_500",
+"w": "sauna",
+"g": [
+500,
+415,
+85
+]
+},
+{
+"u": "https://happyland.cc/wp-content/uploads/2021/11/Wellen-710x354-1.jpg",
+"a": "Wellen-710x354",
+"w": "sauna",
+"g": [
+710,
+354,
+75
+]
+},
+{
+"u": "https://happyland.cc/wp-content/uploads/2021/11/Sportbecken-4-700x354-1.jpg",
+"a": "Sportbecken-4-700x354",
+"w": "sauna",
+"g": [
+700,
+354,
+107
+]
+},
+{
+"u": "https://happyland.cc/wp-content/uploads/2021/11/Aussen-Tennis-710x354-1.jpg",
+"a": "Aussen-Tennis-710x354",
+"w": "sauna",
+"g": [
+710,
+354,
+64
+]
+},
+{
+"u": "https://happyland.cc/wp-content/uploads/2021/11/Fitnessraum-710x354-1.jpg",
+"a": "Fitnessraum-710x354",
+"w": "sauna",
+"g": [
+710,
+354,
+66
+]
+},
+{
+"u": "https://happyland.cc/wp-content/uploads/2021/11/Sauna_Holzblock_gruppe.jpg",
+"a": "Sauna_Holzblock_gruppe",
+"w": "sauna",
+"g": [
+710,
+354,
+78
+]
+},
+{
+"u": "https://happyland.cc/wp-content/uploads/2021/11/Sauna_Frauen-1-710x354-1.jpg",
+"a": "Sauna_Frauen-1-710x354",
+"w": "sauna",
+"g": [
+710,
+354,
+77
+]
+},
+{
+"u": "https://happyland.cc/wp-content/uploads/2021/11/Sauna-Steine-710x354-1.jpg",
+"a": "Sauna-Steine-710x354",
+"w": "sauna",
+"g": [
+710,
+354,
+69
+]
+},
+{
+"u": "https://www.happyland.cc/wp-content/uploads/2025/Anfahrt-Lageplan-251014.jpg",
+"a": "Anfahrt-Lageplan-710x752",
+"w": "sauna",
+"g": [
+710,
+689,
+200
+]
+}
+]
+}

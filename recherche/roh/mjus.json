@@ -1,0 +1,8 @@
+{
+"id": "mjus",
+"fehler": [
+"https://www.mjus.hu/: ConnectionError",
+"https://mjus.hu/: ConnectionError"
+],
+"seiten": {}
+}

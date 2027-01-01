@@ -1,0 +1,267 @@
+{
+"id": "dobrna",
+"fehler": [],
+"seiten": {
+"HOME https://www.terme-dobrna.si/": [
+"Bazeni s termalno vodo",
+"Privoščite si ritual razvajanja z brezplačnim vstopom v savno."
+],
+"SAUNA https://www.terme-dobrna.si/en/wellness": [
+"Swimming pools",
+"A magical view of the forest, the sounds of nature, a soak in a whirlpool … Isn't that exactly what you need?"
+],
+"SAUNA https://www.terme-dobrna.si/de/wellness": [
+"Ein magischer Blick auf den Wald, die Geräusche der Natur, Verwöhnung im Whirlpool ... Ist das nicht genau das, was Sie brauchen?"
+],
+"SAUNA https://www.terme-dobrna.si/wellness": [
+"Bazeni s termalno vodo",
+"Privoščite si popoln ritual razvajanja. Predajte se sprostitvi v termalnih vrelcih, blagodejnim učinkom savnanja in masažnim tretmajem.",
+"Čaroben pogled na gozd, zvoki narave, namakanje v whirlpoolih... Mar ne potrebujete prav tega?",
+"Privoščite si ritual razvajanja z brezplačnim vstopom v savno."
+],
+"SAUNA https://www.terme-dobrna.si/en/wellness/special-offers": [
+"Swimming pools"
+],
+"SAUNA https://www.terme-dobrna.si/en/wellness/massage-beauty-centre": [
+"Swimming pools"
+],
+"PREIS https://www.terme-dobrna.si/en/pricelist-2026": [],
+"PREIS https://www.terme-dobrna.si/de/preisliste-2026": [],
+"PREIS https://www.terme-dobrna.si/en/parking-price-list-parking-lot-front-hotel-vita": [],
+"PREIS https://www.terme-dobrna.si/de/preislite-parken-parkplatz-vor-dem-hotel-vita": []
+},
+"home": "https://www.terme-dobrna.si/",
+"titel": "Terme Dobrna | Hoteli | Wellness | Termalna voda",
+"bilder": [
+{
+"u": "https://www.terme-dobrna.si/sites/default/files/inline-images/Novo-DKO-foto-2026.png",
+"a": "Terme Dobrna",
+"w": "home",
+"g": [
+1536,
+1024,
+3534
+]
+},
+{
+"u": "https://www.terme-dobrna.si/sites/default/files/styles/slider/public/sliderspodaj/Untitled-14.jpg?itok=5piH6Bko",
+"a": "",
+"w": "home",
+"g": [
+2500,
+1000,
+202
+]
+},
+{
+"u": "https://www.terme-dobrna.si/sites/default/files/styles/slider/public/sliderspodaj/Untitled-12.jpg?itok=Us1VaVUu",
+"a": "",
+"w": "home",
+"g": [
+2500,
+1000,
+163
+]
+},
+{
+"u": "https://www.terme-dobrna.si/sites/default/files/styles/slider/public/sliderspodaj/DSC07412%20%281%29.jpg?itok=FSIVnfMD",
+"a": "Center za dogodke kongrese poroke",
+"w": "home",
+"g": [
+2500,
+1000,
+377
+]
+},
+{
+"u": "https://www.terme-dobrna.si/sites/default/files/styles/hotel/public/utrip/DSC08792_1.jpg?itok=akl8oIVy",
+"a": "",
+"w": "home",
+"g": [
+500,
+500,
+44
+]
+},
+{
+"u": "https://www.terme-dobrna.si/sites/default/files/styles/hotel/public/utrip/DSC00223.jpg?itok=l4q_NBca",
+"a": "",
+"w": "home",
+"g": [
+500,
+500,
+69
+]
+},
+{
+"u": "https://www.terme-dobrna.si/sites/default/files/styles/hotel/public/utrip/20260525-DSC00692_kopija.jpg?itok=91IMj0Qn",
+"a": "Zdraviliški park Dobrna",
+"w": "home",
+"g": [
+500,
+500,
+63
+]
+},
+{
+"u": "https://www.terme-dobrna.si/sites/default/files/styles/hotel/public/paketi/dobrna_arbora_2026-20.jpg?itok=xqsGUvna",
+"a": "",
+"w": "home",
+"g": [
+500,
+500,
+42
+]
+},
+{
+"u": "https://www.terme-dobrna.si/sites/default/files/styles/hotel/public/paketi/00396%20DJI_20260623053238_0118_D.jpg?itok=p7lV6ANV",
+"a": "",
+"w": "home",
+"g": [
+500,
+500,
+44
+]
+},
+{
+"u": "https://www.terme-dobrna.si/sites/default/files/styles/hotel/public/wellnes/LaVita%20banner.png?itok=dDt1_tha",
+"a": "Akcija masaže",
+"w": "sauna",
+"g": [
+500,
+500,
+259
+]
+},
+{
+"u": "https://www.terme-dobrna.si/sites/default/files/styles/hotel/public/wellnes/La-Vita-masaza_0.jpg?itok=QiFCn8Kz",
+"a": "Masažni center la vita",
+"w": "sauna",
+"g": [
+500,
+500,
+18
+]
+},
+{
+"u": "https://www.terme-dobrna.si/sites/default/files/styles/hotel/public/wellnes/Dobrna-Essential-kozmetika_1.jpg?itok=3oMFDl4J",
+"a": "Kozmetika Dobrna Essential",
+"w": "sauna",
+"g": [
+500,
+500,
+35
+]
+},
+{
+"u": "https://www.terme-dobrna.si/sites/default/files/styles/hotel/public/wellnes/dobrna_arbora_2026-10.jpg?itok=iDXdtUap",
+"a": "",
+"w": "sauna",
+"g": [
+500,
+500,
+40
+]
+},
+{
+"u": "https://www.terme-dobrna.si/sites/default/files/styles/hotel/public/wellnes/Terme-Dobrna-Bazeni-1-Zunanji.jpg?itok=7nwA90kr",
+"a": "",
+"w": "sauna",
+"g": [
+500,
+500,
+30
+]
+},
+{
+"u": "https://www.terme-dobrna.si/sites/default/files/styles/hotel/public/paketi/dobrna_ssd_2026-7.jpg?itok=cIzZdwah",
+"a": "",
+"w": "sauna",
+"g": [
+500,
+500,
+41
+]
+},
+{
+"u": "https://www.terme-dobrna.si/sites/default/files/Karanta1.png",
+"a": "",
+"w": "sauna",
+"g": [
+1204,
+542,
+41
+]
+},
+{
+"u": "https://www.terme-dobrna.si/sites/default/files/Pika Kartica.png",
+"a": "",
+"w": "sauna",
+"g": [
+1009,
+505,
+24
+]
+},
+{
+"u": "https://www.terme-dobrna.si/sites/default/files/monri_badge.png",
+"a": "",
+"w": "sauna",
+"g": [
+1577,
+745,
+43
+]
+},
+{
+"u": "https://www.terme-dobrna.si/sites/default/files/AACI Accreditation mark - bw.PNG",
+"a": "",
+"w": "sauna",
+"g": [
+1181,
+1181,
+470
+]
+},
+{
+"u": "https://www.terme-dobrna.si/sites/default/files/styles/hotel/public/paketi/medium-shot-smiley-couple-outside.jpg?itok=UudaQEGb",
+"a": "Seniorji",
+"w": "sauna",
+"g": [
+500,
+500,
+31
+]
+},
+{
+"u": "https://www.terme-dobrna.si/sites/default/files/styles/slider/public/wellnes/LaVita%20banner.png?itok=zLAsMtGR",
+"a": "Akcija masaže",
+"w": "sauna",
+"g": [
+2500,
+1000,
+2389
+]
+},
+{
+"u": "https://www.terme-dobrna.si/sites/default/files/styles/slider/public/wellnes/masaza-terme-spa.jpg?itok=R8d9xPA1",
+"a": "Akcija masaže",
+"w": "sauna",
+"g": [
+2500,
+1000,
+184
+]
+},
+{
+"u": "https://www.terme-dobrna.si/sites/default/files/styles/hotel/public/vsebinski_blok/img_0.png?itok=YMamW6cV",
+"a": "",
+"w": "sauna",
+"g": [
+500,
+500,
+396
+]
+}
+]
+}

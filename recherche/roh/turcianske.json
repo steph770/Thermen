@@ -1,0 +1,328 @@
+{
+"id": "turcianske",
+"fehler": [
+"https://www.therme.sk/en/stays/site/medical-wellness.html: HTTP 404"
+],
+"seiten": {
+"HOME https://www.therme.sk/": [
+"vstupy do Spa&Aquapark-u (nezahŕňa Saunový svet)",
+"plavecký bazén neobmedzene",
+"8 bazénov",
+"Vstup do SPA&AQUAPARK (nezahŕňa Saunový svet)",
+"Neobmedzený 25m plavecký bazén",
+"Sauna"
+],
+"SAUNA https://www.therme.sk/en/stays/procedures/saunas/": [
+"Saunas | Modern spa Turčianske Teplice - Official site",
+"Saunas",
+"Sauna (Finnish sauna + infrared sauna)"
+],
+"SAUNA https://www.therme.sk/pobyty/procedury/saunovy-svet/": [
+"Saunový svet | Moderné kúpele Turčianske Teplice - Oficiálna stránka",
+"Saunový svet",
+"Sauna"
+],
+"SAUNA https://www.therme.sk/pobyty/pobyty-velka-fatra/medical-wellness.html": [
+"Neobmedzený 25m plavecký bazén",
+"Plavecký bazén Olympic - bonus",
+"Minibar",
+"minibar na vyžiadanie, čajový a kávový servis na izbe; župan",
+"kúpeľňa, WC, balkón (väčšina izieb), minibar, TV, SAT, rádio, telefón, internet: WiFi",
+"kúpeľňa, WC, minibar, TV, SAT, telefón, internet: WiFi",
+"širokouhlý TV, satelit, rádio, telefón, internetové pripojenie formou WiFi; minibar, čajový a kávový servis na izbe",
+"Sauna"
+],
+"SAUNA2 https://www.therme.sk/en/stays/procedures/saunas/sauna-finnish-sauna-infrared-sauna.html": [
+"Sauna (Finnish sauna + infrared sauna) | Modern spa Turčianske Teplice - Official site",
+"Saunas",
+"Sauna (Finnish sauna + infrared sauna)",
+"Finnish dry sauna:",
+"Recommended duration of using a sauna: 8-12 min.",
+"Infrared sauna:",
+"Recommended duration of using a sauna: 10-15 min.",
+"Sauna",
+"(Finnish sauna + infrared sauna)",
+"An opportunity to try the effects of two saunas - Finnish sauna and infrared sauna.",
+"Hot air (90-100°C) Finnish dry sauna warms organism through and removes toxins from the body, then you cool down in cold water and can relax in the relaxation room.",
+"If water is poured over hot stones situated in the Finnish sauna, steam is produced, humidity in the sauna increases and the heat sensation increases too.",
+"Temperature in the infrared sauna is lower (45°C), therefore it is suitable for people who do not tolerate high temperatures.",
+"Infrared sauna is a very pleasant type of sauna and it presents no extra burden for the organism."
+],
+"SAUNA2 https://www.therme.sk/pobyty/procedury/saunovy-svet/saunovy-svet.html": [
+"Saunový svet | Moderné kúpele Turčianske Teplice - Oficiálna stránka",
+"Saunový svet",
+"Saunový",
+"Návštevník má k dispozícií možnosť objednania nápojov priamo do saunového sveta.",
+"Royal Spa&Sauna",
+"Lesná Sauna:",
+"Uvoľnite sa v prírodnom prostredí s vôňou drevnatých lesov. Lesná sauna vás vtiahne do atmosféry horského útočiska a uvoľní vaše telo a myseľ.",
+"Klasická Fínska Sauna:",
+"V tradičnej fínskej saune zažijete horúci a suchý vzduch, ktorý dokonale prečistí vaše póry a uvoľní svaly. Je to skutočný kúsok Fínska priamo v našom hoteli.",
+"Infra Sauna:",
+"Moderná infra sauna využíva infračervené žiarenie na hĺbkové zahriatie svalov a uvoľnenie, čo pomáha zmierniť napätie a stres.",
+"Soľná Sauna:",
+"Ochutnajte blahodarné účinky soľnej sauny, ktorá čistí dýchacie cesty a pomáha zlepšiť dýchanie.",
+"Eukalyptová Sauna:",
+"V eukalyptovej saune vám jemná vôňa eukalyptu pomáha dýchať ľahšie a zmierniť stres, pričom ponúka osviežujúci zážitok.",
+"Vaše telo a myseľ budú v našom saunovom svete na prvom mieste.",
+"Sauna"
+],
+"PREIS https://www.therme.sk/en/stays/rest-and-relaxation/pricelists.html": [
+"Saunas"
+]
+},
+"home": "https://www.therme.sk/",
+"titel": "Moderné kúpele Turčianske Teplice - Oficiálna stránka",
+"bilder": [
+{
+"u": "https://static.therme.sk/cms/assets/img/OG_image.png",
+"a": "og",
+"w": "home",
+"g": [
+1200,
+628,
+1180
+]
+},
+{
+"u": "https://static.therme.sk/image-handler/8754/39356780b3eb3515a/width-568/cropx-568/cropy-464/squa-1.jpg",
+"a": "Spa&Aquapark",
+"w": "home",
+"g": [
+568,
+465,
+115
+]
+},
+{
+"u": "https://www.therme.sk/cms/assets/layout/main/procedury.jpg",
+"a": "",
+"w": "home",
+"g": [
+568,
+400,
+74
+]
+},
+{
+"u": "https://www.therme.sk/cms/assets/layout/main/voda.jpg",
+"a": "",
+"w": "home",
+"g": [
+568,
+400,
+55
+]
+},
+{
+"u": "https://static.therme.sk/image-handler/7383/24046526448dc6eee/width-1920/dsc00614-2.jpg",
+"a": "og",
+"w": "sauna",
+"g": [
+1920,
+1081,
+341
+]
+},
+{
+"u": "https://static.therme.sk/image-handler/7613/1435668402a126949/width-768/cropx-368/cropy-240/saun-1.jpg",
+"a": "Sauna (Finnish sauna + infrared sauna)",
+"w": "sauna",
+"g": [
+768,
+502,
+74
+]
+},
+{
+"u": "https://static.therme.sk/image-handler/9998/58696780b49636a79/width-1920/241017-mc-tt-kupele-3740-middle.jpg",
+"a": "og",
+"w": "sauna",
+"g": [
+1920,
+1080,
+429
+]
+},
+{
+"u": "https://static.therme.sk/image-handler/9998/58696780b49636a79/width-768/cropx-668/cropy-456/241017-mc-tt-kupele-3740-middle.jpg",
+"a": "Medical Wellness",
+"w": "sauna",
+"g": [
+768,
+525,
+102
+]
+},
+{
+"u": "https://static.therme.sk/image-handler/9767/775762947518625c9/width-992/cropx-107/cropy-48/izba-vf-2-pristavba.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+768,
+344,
+53
+]
+},
+{
+"u": "https://static.therme.sk/image-handler/1148/1831685/box-18102/width-992/img-83-of-472-jpg",
+"a": "",
+"w": "sauna",
+"g": [
+992,
+662,
+80
+]
+},
+{
+"u": "https://static.therme.sk/image-handler/1149/1400208/box-18102/width-992/img-94-of-472-jpg",
+"a": "",
+"w": "sauna",
+"g": [
+992,
+662,
+91
+]
+},
+{
+"u": "https://static.therme.sk/image-handler/1150/1192813/box-18102/width-992/img-97-of-472-jpg",
+"a": "",
+"w": "sauna",
+"g": [
+992,
+662,
+66
+]
+},
+{
+"u": "https://static.therme.sk/image-handler/9846/28626294770ae9928/width-992/cropx-107/cropy-48/cmssiteboxphoto-17892-1165.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+992,
+445,
+82
+]
+},
+{
+"u": "https://static.therme.sk/image-handler/1234/279006/box-17880/width-992/img-85-of-472-jpg",
+"a": "",
+"w": "sauna",
+"g": [
+992,
+559,
+85
+]
+},
+{
+"u": "https://static.therme.sk/image-handler/1158/1427767/box-17880/width-992/img-87-of-472-jpg",
+"a": "",
+"w": "sauna",
+"g": [
+992,
+662,
+76
+]
+},
+{
+"u": "https://static.therme.sk/image-handler/1159/1400208/box-17880/width-992/img-94-of-472-jpg",
+"a": "",
+"w": "sauna",
+"g": [
+992,
+662,
+91
+]
+},
+{
+"u": "https://static.therme.sk/image-handler/1160/1192813/box-17880/width-992/img-97-of-472-jpg",
+"a": "",
+"w": "sauna",
+"g": [
+992,
+662,
+66
+]
+},
+{
+"u": "https://static.therme.sk/image-handler/7643/7937628f6f92d8362/width-992/cropx-107/cropy-48/apartman-2.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+992,
+445,
+54
+]
+},
+{
+"u": "https://static.therme.sk/image-handler/428/95182/box-12090/width-992/vf3-apartman-01-1024x683-jpg",
+"a": "",
+"w": "sauna",
+"g": [
+992,
+662,
+93
+]
+},
+{
+"u": "https://static.therme.sk/image-handler/429/636442/box-12090/width-992/vf3-apartman-02-jpg",
+"a": "",
+"w": "sauna",
+"g": [
+992,
+662,
+103
+]
+},
+{
+"u": "https://static.therme.sk/image-handler/430/506091/box-12090/width-992/vf3-apartman-03-jpg",
+"a": "",
+"w": "sauna",
+"g": [
+992,
+741,
+104
+]
+},
+{
+"u": "https://static.therme.sk/image-handler/754/1320717/box-12090/width-992/2-jpg",
+"a": "",
+"w": "sauna",
+"g": [
+992,
+663,
+83
+]
+},
+{
+"u": "https://static.therme.sk/image-handler/755/1547511/box-12090/width-992/4-jpg",
+"a": "",
+"w": "sauna",
+"g": [
+992,
+656,
+78
+]
+},
+{
+"u": "https://static.therme.sk/image-handler/756/1207760/box-12090/width-992/5-jpg",
+"a": "",
+"w": "sauna",
+"g": [
+992,
+663,
+99
+]
+},
+{
+"u": "https://static.therme.sk/image-handler/10541/697369f08eb9bd792/width-992/cropx-107/cropy-48/fatra4h.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+992,
+445,
+77
+]
+}
+]
+}

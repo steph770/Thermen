@@ -1,0 +1,112 @@
+{
+"id": "luhacovice",
+"fehler": [],
+"seiten": {
+"HOME https://www.lazneluhacovice.cz/": [
+"Videa >> Prohlídka 360°"
+],
+"SAUNA https://www.lazneluhacovice.cz/nabidka-pobytu/lecebne-pobyty/tradicni-luhacovicka-kura-wellness": [
+"dle předpisu lékaře, polopenzi a neomezený vstup do světa wellness a saunového světa.",
+"volný vstup do saunového světa",
+"- laconium, parní, bylinková a solná lázeň, finská sauna, ochlazovací sprchy, ledová studna",
+"saunové ceremoniály",
+"volný vstup do venkovních whirlpoolů",
+"free bar (káva, čaj)",
+". Tělo po terapii nemusí jen odpočívat – často prospěje i lehký pohyb, teplo sauny nebo voda v bazénu. V Alexandrii proto máte neomezený přístup do:",
+"– bazén, whirlpool, Kneippův chodník, relaxační lavice",
+"saunového světa",
+"– finská, parní, bylinková a solná sauna, laconium, ledová studna",
+"venkovních whirlpoolů",
+"– po procedurách vás čeká bazén, sauna, fitness, jóga nebo prosecco time u venkovních whirlpoolů",
+"Videa >> Prohlídka 360°"
+],
+"SAUNA https://www.lazneluhacovice.cz/nabidka-pobytu/lecebne-pobyty/medical-wellness": [
+"volný vstup do saunového světa",
+"- laconium, parní, bylinková a solná lázeň, finská sauna, ochlazovací sprchy, ledová studna",
+"saunové ceremoniály",
+"volný vstup do venkovních whirlpoolů",
+"free bar (káva, čaj)",
+"Videa >> Prohlídka 360°"
+],
+"SAUNA https://www.lazneluhacovice.cz/nabidka-pobytu/wellness-v-alexandrii": [
+"| saunový svět | venkovní whirlpooly | zdravé občerstvení | ranní jóga a další",
+"Videa >> Prohlídka 360°"
+],
+"SAUNA https://www.lazneluhacovice.cz/nabidka-pobytu/wellness-v-alexandrii/wellness-tyden-exkluziv": [
+"volný vstup do saunového světa",
+"- laconium, parní, bylinková a solná lázeň, finská sauna, ochlazovací sprchy, ledová studna",
+"saunové ceremoniály",
+"volný vstup do venkovních whirlpoolů",
+"free bar (káva, čaj)",
+"Videa >> Prohlídka 360°"
+],
+"SAUNA https://www.lazneluhacovice.cz/nabidka-pobytu/wellness-v-alexandrii/relax-wellness": [
+"s polopenzí, neomezeným vstupem do wellness a saunového světa a wellness procedurami dle délky pobytu.",
+"volný vstup do saunového světa",
+"- laconium, parní, bylinková a solná lázeň, finská sauna, ochlazovací sprchy, ledová studna",
+"saunové ceremoniály",
+"volný vstup do venkovních whirlpoolů",
+"free bar (káva, čaj)",
+"Cílem je odpočinek, péče o tělo a psychickou pohodu prostřednictvím procedur, saunování, pohybu a klidného prostředí.",
+"Hotel Alexandria nabízí největší wellness centrum v Luhačovicích – s bazénem, saunovým světem, venkovními whirlpooly a širokou nabídkou masáží a rituálů.",
+"Mezi procedurami si můžete dopřát prosecco time u venkovních whirlpoolů nebo zdravé občerstvení ve wellness.",
+"V ceně je i polední občerstvení, ranní jóga, cvičení s trenérem a saunové ceremoniály.",
+"Stejně tak neomezený vstup do wellness centra, saunového světa, fitness a venkovních whirlpoolů je plně v ceně.",
+"Videa >> Prohlídka 360°"
+]
+},
+"home": "https://www.lazneluhacovice.cz/",
+"titel": "Lázně Luhačovice, a.s. | nejkrásnější moravské lázně",
+"bilder": [
+{
+"u": "https://www.lazneluhacovice.cz/images/design/og-image.webp",
+"a": "og",
+"w": "home",
+"g": [
+1200,
+630,
+201
+]
+},
+{
+"u": "https://www.lazneluhacovice.cz/images/pobyty/lecebne/jv0_3803-edit.webp?do-task=img:ar11_md&t=1738330064&type=webp",
+"a": "inhalace - tradiční lázeňská procedura",
+"w": "home",
+"g": [
+767,
+767,
+31
+]
+},
+{
+"u": "https://www.lazneluhacovice.cz/images/pobyty/wellness-v-Alex/jvc_5687.webp?do-task=img:ar11_md&t=1738831221&type=webp",
+"a": "masáž měšci s himalájskou solí",
+"w": "sauna",
+"g": [
+767,
+767,
+31
+]
+},
+{
+"u": "https://www.lazneluhacovice.cz/images/pobyty/wellness-v-Alex/jvc_5456.webp?do-task=img:ar11_md&t=1738831210&type=webp",
+"a": "luxusní obličejový rituál",
+"w": "sauna",
+"g": [
+767,
+767,
+22
+]
+},
+{
+"u": "https://www.lazneluhacovice.cz/images/pobyty/wellness-v-Alex/u_x8a3827.webp?do-task=img:ar11_md&t=1738833752&type=webp",
+"a": "odpočinek na venkovní terase s whirlpooly",
+"w": "sauna",
+"g": [
+600,
+600,
+37
+]
+}
+]
+}

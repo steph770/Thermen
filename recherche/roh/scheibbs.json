@@ -1,0 +1,47 @@
+{
+"id": "scheibbs",
+"fehler": [],
+"seiten": {
+"HOME https://niederoesterreich-card.at/ausflugsziel/a-allwetterbad-scheibbs": [
+"Im Indoor-Bereich gibt es ein großes Schwimmbecken, einen warmen Whirlpool sowie einen hellen Wintergartenbereich.",
+"Im Winter ergänzt eine Saunalandschaft (gegen Aufpreis) mit verschiedenen Saunen und Dampfbad das Angebot.",
+"Im Sommer lädt der Outdoor-Bereich mit Sport-, Nichtschwimmer- und Kinderbecken zum Baden ein.",
+"Badbuffet, kostenloses WLAN, Sauna und Dampfbad im Winter gegen Aufpreis",
+"Ersparnis-Check"
+]
+},
+"home": "https://niederoesterreich-card.at/ausflugsziel/a-allwetterbad-scheibbs",
+"titel": "Allwetterbad Wanne Scheibbs  - Freier Eintritt mit der NÖ-CARD",
+"bilder": [
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/social-1080/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1hbGx3ZXR0ZXJiYWQtc2NoZWliYnMvbm9lYzI0X21vdl8yMDVfYWxsd2V0dGVyYmFkc2NoZWliYnMuanBn?v=1740994475&s=ZCrinyI7wxoxz9boOdL_DJ",
+"a": "og",
+"w": "home",
+"g": [
+1080,
+608,
+169
+]
+},
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS1hbGx3ZXR0ZXJiYWQtc2NoZWliYnMvbm9lYzI0X21vdl8yMDVfYWxsd2V0dGVyYmFkc2NoZWliYnMuanBn?v=1740994475&s=kIe5zDVoXPqDO_UBFZ-NQu",
+"a": "Allwetterbad Wanne Scheibbs",
+"w": "home",
+"g": [
+1600,
+900,
+317
+]
+},
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9uaWVkZXJvZXN0ZXJyZWljaC1jYXJkLmF0L2Ntcy9tZWRpYS91c2VyLXN1Ym1pc3Npb25zLzcxMC9JTUdfMTM0NS5qcGVn?v=1690440251&s=Hf4UWNK_MXhjgI27oGNaaG",
+"a": "Allwetterbad Wanne Scheibbs",
+"w": "home",
+"g": [
+1600,
+900,
+375
+]
+}
+]
+}

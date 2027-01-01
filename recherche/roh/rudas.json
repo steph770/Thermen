@@ -1,0 +1,398 @@
+{
+"id": "rudas",
+"fehler": [
+"https://www.rudasfurdo.hu/en/en/prices: HTTP 404",
+"https://www.rudasfurdo.hu/en/en/prices-2026: HTTP 404"
+],
+"seiten": {
+"HOME https://www.rudasfurdo.hu/": [
+"Wellness és panorámamedence"
+],
+"SAUNA https://www.rudasfurdo.hu/en/wellness-panorama": [
+"Wellness and Panorama pool",
+"Swimming pool",
+"Wellness pools",
+"Temperature: >> 11, 32, 36 és 42 °C",
+"Thermal pools: 15 and 17 people, medical pool: 4 people, cold water plunge pool: 5 people",
+"Panorama pool",
+"The panorama pool is one of the most popular pools in our bath, offering a wonderful view of the Danube and the city.",
+"Temperature: >> 36 °C",
+"Saunas",
+"Sauna use has an excellent detoxifying effect, stimulates blood circulation, improves metabolism, vitalizes tissues, and strengthens the immune system.",
+"Saunas at the sauna world:",
+"Finnish sauna (2 pc):",
+"Finnish sauna (2 pc): >> 90-100 °C és 60-70 °C",
+"Aroma sauna:",
+"Aroma sauna: >> 40-50 °C",
+"Steam cabin:",
+"Steam cabin: >> 45-50 °C",
+"Salt cabin: >> 20-25 °C",
+"Rudas Thermal Bath and Swimming Pool"
+],
+"SAUNA https://www.rudasfurdo.hu/wellness-panoramamedence": [
+"Wellness és panorámamedence",
+"Hőmérséklet: >> 11, 32, 36 és 42 °C",
+"Termál medencék: 15 és 17 fő, gyógymedence: 4 fő, merülőmedence: 5 fő",
+"Panorámamedence",
+"Hőmérséklet: >> 36 °C",
+"Szaunák",
+"A szaunázás kiváló méregtelenítő hatással bír, serkenti a vérkeringést, javítja az anyagcserét, vitalizálja a szöveteket, erősíti az immunrendszert.",
+"Finn szauna (2 db):",
+"Finn szauna (2 db): >> 90-100 °C és 60-70 °C",
+"Aroma szauna:",
+"Aroma szauna: >> 40-50 °C",
+"Gőzkabin:",
+"Gőzkabin: >> 45-50 °C",
+"Sókamra: >> 20-25 °C"
+],
+"PREIS https://www.rudasfurdo.hu/en/prices-2026": [
+"Daily ticket to all zones | 12 000 Ft | 15 000 Ft | 16 000 Ft",
+"Fast track tickets to all zones | 15 000 Ft | 18 000 Ft | 19 000 Ft",
+"Morning fast track tickets to all zones | - | 14000 Ft | 15 000 Ft",
+"Daily Turkish bath ticket (on Mondays,Thursdays and on Fridays only until 10.45 am) | 8 000 Ft | -",
+"Daily wellness-spa ticket (on Mondays, Thursdays and on Fridays only until 10.45 am) | 8 000 Ft | -",
+"Supplement ticket (Turkish bath/wellness-spa) | from Monday to Thursday 4 000 Ft, on Friday 7 000 Ft | -",
+"Night ticket (on Fridays and Saturdays) | - | 15 000 Ft On 1 and 2 January, 2027: 18 000 Ft",
+"Supplement ticket (Turkish bath/wellness-spa) | from Monday to Thursday 4 000 Ft, on Friday 7 000 Ft | - / Nig >> Aroma massage | 10 000 Ft | 15 000 Ft",
+"Refreshing massage | 10 000 Ft | 15 000 Ft",
+"Rudas Water ritual (40 minutes) | 13 000 Ft",
+"Luxury Refreshing massage | 21 000 Ft | 42 000 Ft",
+"Harmony Aroma massage | 21 000 Ft | 42 000 Ft",
+"Classical massages for 5 occassions (45 minutes) | 43 000 Ft",
+"Premium massages for 5 occassions (60 minutes) | 53 000 Ft",
+"Harmony Aroma massage | 21 000 Ft | 42 000 Ft / Classical massages for 5 occassions (45 minutes) | 43 000 Ft / >> Safe | 1 100 Ft",
+"Classical massages for 5 occassions (45 minutes) | 43 000 Ft / Premium massages for 5 occassions (60 minutes)  >> Cabin ticket | 1 000 Ft",
+"Premium massages for 5 occassions (60 minutes) | 53 000 Ft / Safe | 1 100 Ft / Cabin ticket | 1 000 Ft >> Lost proxy watch/key fee | 3 000 Ft",
+"Safe | 1 100 Ft / Cabin ticket | 1 000 Ft / Lost proxy watch/key fee | 3 000 Ft >> Towel | 6 900 Ft",
+"Cabin ticket | 1 000 Ft / Lost proxy watch/key fee | 3 000 Ft / Towel | 6 900 Ft >> Bathrobe | 12 600 Ft",
+"Lost proxy watch/key fee | 3 000 Ft / Towel | 6 900 Ft / Bathrobe | 12 600 Ft >> Slippers | 4 200 Ft",
+"Towel | 6 900 Ft / Bathrobe | 12 600 Ft / Slippers | 4 200 Ft >> Swim cap | 2 100 Ft",
+"Bathrobe | 12 600 Ft / Slippers | 4 200 Ft / Swim cap | 2 100 Ft >> Swimming suit for women | 6 300 Ft",
+"Slippers | 4 200 Ft / Swim cap | 2 100 Ft / Swimming suit for women | 6 300 Ft >> Swimming suit for men | 6 300 Ft",
+"Budapest Spas Széchenyi Lemongrass Oil Soap (100 gr) | 2 100 Ft",
+"Budapest Spas Gellért Avocado Oil Soap (100 gr) | 2 100 Ft",
+"Budapest Spas Rudas Macadamia Oil Soap (100 gr) | 2 100 Ft",
+"Budapest Spas Kolop Mud (1 kg) | 3 200 Ft",
+"Budapest Spas Gellért Avocado Oil Soap (100 gr) | 2 100 Ft / Budapest Spas Rudas Macadamia Oil Soap (100 gr) | >> Budapest Spas Pestemal | 2 100 Ft",
+"Pool areas must be left 20 minutes before closing time."
+],
+"PREIS https://www.rudasfurdo.hu/en/opening-hours": [
+"Sauna world | 8:00 - 22:00 | 8:00 - 20:00 | 8:00 - 20:00 | 8:00 - 20:00 | 8:00 - 20:00 | 8:00 - 20:00 | 8:00 - 20:00",
+"Cash desks closing: one hour before closing hour. Pool and sauna areas must be vacated 20 minutes before closing time."
+]
+},
+"home": "https://www.rudasfurdo.hu/",
+"titel": "Rudas Gyógyfürdő és Uszoda - Hivatalos honlap",
+"bilder": [
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/fooldal/rudas_og.jpg",
+"a": "og",
+"w": "home",
+"g": [
+1200,
+630,
+297
+]
+},
+{
+"u": "https://www.rudasfurdo.hu/img/bg-wave-big.png",
+"a": "",
+"w": "home",
+"g": [
+889,
+745,
+18
+]
+},
+{
+"u": "https://www.rudasfurdo.hu/img/bg-wave-single.png",
+"a": "",
+"w": "home",
+"g": [
+827,
+403,
+8
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/rolunk/rolunk_lista3.webp",
+"a": "",
+"w": "home",
+"g": [
+1270,
+846,
+216
+]
+},
+{
+"u": "https://www.rudasfurdo.hu/img/letter1.png",
+"a": "",
+"w": "home",
+"g": [
+4096,
+4090,
+357
+]
+},
+{
+"u": "https://www.rudasfurdo.hu/img/letter2.png",
+"a": "",
+"w": "home",
+"g": [
+4096,
+3647,
+390
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/galeria/wellness/19_b.jpg",
+"a": "bg",
+"w": "sauna",
+"g": [
+1024,
+682,
+389
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/medencek/1270x840px_psx_20190313_195019.webp",
+"a": "bg",
+"w": "sauna",
+"g": [
+1270,
+840,
+308
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/medencek/1270x840px_psx_20190313_192920.webp",
+"a": "bg",
+"w": "sauna",
+"g": [
+1270,
+840,
+309
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/rolunk/img_0697n.jpg",
+"a": "bg",
+"w": "sauna",
+"g": [
+851,
+567,
+162
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/galeria/wellness/10_b.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1024,
+682,
+248
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/galeria/wellness/25_b.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1024,
+682,
+261
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/galeria/wellness/42_b.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+851,
+567,
+112
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/galeria/wellness/36_b.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+851,
+567,
+203
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/galeria/wellness/7_b.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+983,
+567,
+161
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/galeria/wellness/6_b.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1024,
+682,
+261
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/galeria/wellness/35_b.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+851,
+567,
+153
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/galeria/wellness/38_b.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+851,
+567,
+146
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/galeria/wellness/39_b.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+851,
+567,
+184
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/galeria/wellness/40_b.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+851,
+567,
+184
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/galeria/wellness/20_b.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1024,
+682,
+308
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/galeria/wellness/21_b.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1024,
+463,
+219
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/galeria/wellness/22_b.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1024,
+682,
+316
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/galeria/wellness/3_b.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+567,
+851,
+126
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/galeria/wellness/28_b.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+682,
+1024,
+266
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/galeria/wellness/14_b.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+850,
+567,
+132
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/galeria/wellness/4_b.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+567,
+851,
+126
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/galeria/wellness/5_b.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1024,
+682,
+298
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/galeria/wellness/9_b.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1024,
+463,
+175
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/galeria/wellness/8_b.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1024,
+682,
+146
+]
+},
+{
+"u": "https://budapestgyogyfurdoi.synergyfox.app/public/4/galeria/wellness/11_b.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+1024,
+682,
+304
+]
+}
+]
+}

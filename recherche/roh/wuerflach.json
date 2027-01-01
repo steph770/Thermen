@@ -1,0 +1,76 @@
+{
+"id": "wuerflach",
+"fehler": [],
+"seiten": {
+"HOME https://niederoesterreich-card.at/ausflugsziel/a-wellnesswelt-wuerflach": [
+"Die großzügige Saunalandschaft lässt die Herzen von Sauna-Fans höherschlagen.",
+"In der Saunalounge wird für das leibliche Wohl gesorgt.",
+"ganzjährig, Dienstag (Herrensauna), Mittwoch (Damensauna), Freitag bis Sonntag und Feiertag 13 bis 22 Uhr, von 3. bis 31. August wegen Revision geschlossen,",
+"Ersparnis-Check"
+]
+},
+"home": "https://niederoesterreich-card.at/ausflugsziel/a-wellnesswelt-wuerflach",
+"titel": "Würflacher WellnessWelt – Freier Eintritt mit der NÖ-CARD",
+"bilder": [
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/social-1080/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS13ZWxsbmVzc3dlbHQtd3VlcmZsYWNoL05vZUMyNl9XUkFfMzE5X1d1ZXJmbGFjaGVyV1dqcGcuanBn?v=1774435244&s=7uYgVq4-4cRD2Em7AV7Ajn",
+"a": "og",
+"w": "home",
+"g": [
+1080,
+608,
+88
+]
+},
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9kMnN2c2t0MXNtNjlyZi5jbG91ZGZyb250Lm5ldC9hdXNmbHVnc3ppZWwvYS13ZWxsbmVzc3dlbHQtd3VlcmZsYWNoL05vZUMyNl9XUkFfMzE5X1d1ZXJmbGFjaGVyV1dqcGcuanBn?v=1774435244&s=JmMiCayYURELO3WjhWXIaD",
+"a": "Würflacher WellnessWelt",
+"w": "home",
+"g": [
+1600,
+900,
+90
+]
+},
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9uaWVkZXJvZXN0ZXJyZWljaC1jYXJkLmF0L2Ntcy9tZWRpYS91c2VyLXN1Ym1pc3Npb25zLzE0MTIvSU1HXzAzNDQuanBlZw?v=1760601329&s=NwdBnNaRevXYhxw75crrme",
+"a": "Blick auf 2 Liegen im Garten der Wellnessoase.",
+"w": "home",
+"g": [
+1600,
+900,
+288
+]
+},
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9uaWVkZXJvZXN0ZXJyZWljaC1jYXJkLmF0L2Ntcy9tZWRpYS91c2VyLXN1Ym1pc3Npb25zLzE0MTIvSU1HXzAzNDIuanBlZw?v=1760601328&s=VGrcA5F2a9fb5vlFtRVzJD",
+"a": "Blick auf den stilvollen Innenbereich der Wellnessoase mit schöner Deko.",
+"w": "home",
+"g": [
+1600,
+900,
+146
+]
+},
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9uaWVkZXJvZXN0ZXJyZWljaC1jYXJkLmF0L2Ntcy9tZWRpYS91c2VyLXN1Ym1pc3Npb25zLzE0MTIvMjAyNTEwMTFfMTgzNzM4LmpwZw?v=1760943643&s=nTOGDPYTjoLv7FCJgZgO5x",
+"a": "Blick auf ein Becken im Außenbereich der Wellnessoase.",
+"w": "home",
+"g": [
+1600,
+900,
+283
+]
+},
+{
+"u": "https://niederoesterreich-card.at/image-serve/i/photo-1600/0.50,0.50/aHR0cHM6Ly9uaWVkZXJvZXN0ZXJyZWljaC1jYXJkLmF0L2Ntcy9tZWRpYS91c2VyLXN1Ym1pc3Npb25zLzE0MTIvMjAyNjAzMTVfMTUyODI4LmpwZw?v=1773653889&s=779VnmHWfDyGCjPnXXIGny",
+"a": "Blick in das Dampfbad mit Salzsteinen in der Würflacher WellnessWelt.",
+"w": "home",
+"g": [
+1600,
+900,
+134
+]
+}
+]
+}

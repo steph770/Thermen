@@ -1,0 +1,21 @@
+{
+"id": "rimske",
+"fehler": [],
+"seiten": {
+"HOME https://www.rimske-terme.si/": []
+},
+"home": "https://www.rimske-terme.si/",
+"titel": "Rimske terme – Spa & Business Resort",
+"bilder": [
+{
+"u": "https://zvoecwozckwbpyafdofc.supabase.co/storage/v1/object/public/cms-media/hotels/hotel-hero.jpg",
+"a": "og",
+"w": "home",
+"g": [
+1600,
+900,
+3565
+]
+}
+]
+}

@@ -1,0 +1,191 @@
+{
+"id": "blumau",
+"fehler": [
+"https://shop.blumau.com/tickets/category/: robots"
+],
+"seiten": {
+"HOME https://www.blumau.com/": [],
+"SAUNA https://www.blumau.com/baden/sauna.html": [
+"Sauna - Rogner Bad Blumau",
+"Sauna",
+"Für eingesessene Saunafans, Hitzköpfe und alle, die es warm mögen.",
+"Saunalandschaft...",
+"Gartensauna mit holzbeheiztem IKI Ofen & Sprudelbad",
+"Finnische Sauna",
+"Tauchbecken",
+"Türkisches Dampfbad",
+"Felsensauna",
+"Soledampfbad"
+],
+"SAUNA https://www.blumau.com/spueren/hamam.html": [],
+"SAUNA2 https://www.blumau.com/de/baden/sauna.html": [
+"Sauna - Rogner Bad Blumau",
+"Sauna",
+"Für eingesessene Saunafans, Hitzköpfe und alle, die es warm mögen.",
+"Saunalandschaft...",
+"Gartensauna mit holzbeheiztem IKI Ofen & Sprudelbad",
+"Finnische Sauna",
+"Tauchbecken",
+"Türkisches Dampfbad",
+"Felsensauna",
+"Soledampfbad"
+],
+"SAUNA2 https://www.blumau.com/en/bathing/sauna.html": [
+"Sauna - Rogner Bad Blumau",
+"Sauna",
+"For established sauna fans and for all those who like it hot.",
+"Sauna area...",
+"Gardensauna with IKI stove",
+"Finnish outdoor sauna",
+"Turkish steam bath",
+"Herbal sauna",
+"Rock sauna",
+"Special sauna infusions and rituals performed by our sauna attendants & our sports team"
+],
+"SAUNA2 https://www.blumau.com/it/terme/sauna.html": [
+"Sauna - Rogner Bad Blumau",
+"Sauna",
+"Per gli amanti della sauna e tutti quelli a cui piace il caldo.",
+"Oasi delle saune...",
+"Sauna romana",
+"Biosauna alle erbe",
+"Sauna finlandese",
+"Sauna sulle rocce",
+"Biosauna con cromoterapia"
+],
+"PREIS https://www.blumau.com/schlafen/preisuebersicht.html": [
+"Ausgenommen Feier- und Fenstertage sowie Weihnachten und Neujahr. Zuschlag von € 8 pro Person/Nacht am Wochenende (Nächtigungen Freitag, Samstag & Sonntag) sowie an Feier- und Fenstertagen.",
+"Eintritt in die weitläufige Bade-, Thermal- und Saunalandschaft",
+"Sprudelbecken mit Naturgrotte im Saunagarten",
+"Gartensauna"
+],
+"PREIS https://www.blumau.com/baden/preisuebersicht.html": [
+"Sauna",
+"Thermeneintritt Erwachsene / Tageseintritt ab 9 Uhr. / Montag - Freitag* für Erwachsene >> € 60,00",
+"Montag - Freitag* für Erwachsene / € 60,00 / Tageskarte Wochenende** für Erwachsene >> € 71,00",
+"Tageskarte Wochenende** für Erwachsene / € 71,00 / Abendkarte ab 17 Uhr für Erwachsene >> € 48,90",
+"Thermeneintritt Kinder (6 - 12 Jahre) / Tageseintritt ab 9 Uhr. / Tageskarte Montag - Freitag* für Kinder >> € 41,00",
+"Tageskarte Montag - Freitag* für Kinder / € 41,00 / Tageskarte Wochenende** für Kinder >> € 48,00",
+"Tageskarte Wochenende** für Kinder / € 48,00 / Abendkarte ab 17 Uhr für Kinder >> € 38,90",
+"Der Zutritt zur Saunalandschaft ist ab 16 Jahren gestattet.",
+"Öffnungszeiten Bade-, Thermal- & Saunalandschaft",
+"Bade- und Thermallandschaft täglich von 9 - 23 Uhr",
+"Abwechslungsreiche Saunalandschaft täglich ab 10 Uhr bis 15 Minuten vor Thermenschließung",
+"Bitte beachten Sie, dass Ihnen unsere weitläufige Bade-, Thermal- & Saunalandschaft sowie unser mehrfach ausgezeichneter SPA Bereich am 24. sowie am 31. Dezember bis 17 Uhr zur Verfügung stehen."
+]
+},
+"home": "https://www.blumau.com/",
+"titel": "Rogner Bad Blumau - Hundertwasser Therme und Wellness-Hotel in der Steiermark, Österreich",
+"bilder": [
+{
+"u": "https://www.blumau.com/typo3temp/_processed_/csm_940x525_Winter_66da82a771.jpg",
+"a": "",
+"w": "home",
+"g": [
+940,
+525,
+119
+]
+},
+{
+"u": "https://www.blumau.com/typo3temp/_processed_/csm_940x525_Slider_September_20262_d2087a6711.jpg",
+"a": "",
+"w": "home",
+"g": [
+940,
+525,
+112
+]
+},
+{
+"u": "https://www.blumau.com/typo3temp/_processed_/csm_940x525_Slider_Dezember_20264_6b835632b2.jpg",
+"a": "",
+"w": "home",
+"g": [
+940,
+525,
+133
+]
+},
+{
+"u": "https://www.blumau.com/typo3temp/_processed_/csm_940x525_Slider_Oktober_20263_81dbc18724.jpg",
+"a": "",
+"w": "home",
+"g": [
+940,
+525,
+111
+]
+},
+{
+"u": "https://www.blumau.com/typo3temp/_processed_/csm_940x525_Slider_Dezember_20263_bdd1d65b35.jpg",
+"a": "",
+"w": "home",
+"g": [
+940,
+525,
+167
+]
+},
+{
+"u": "https://www.blumau.com/typo3temp/_processed_/csm_940x525_Slider_September_20267_f4adcdd1d4.jpg",
+"a": "",
+"w": "home",
+"g": [
+940,
+525,
+133
+]
+},
+{
+"u": "https://www.blumau.com/typo3temp/_processed_/csm_940x525_Slider_Dezember_20262_dcd3bb7b47.jpg",
+"a": "",
+"w": "home",
+"g": [
+940,
+525,
+171
+]
+},
+{
+"u": "https://www.blumau.com/uploads/tx_rognercontent/slider_022.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+940,
+525,
+491
+]
+},
+{
+"u": "https://www.blumau.com/uploads/tx_rognercontent/940x525px_hamam.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+940,
+525,
+340
+]
+},
+{
+"u": "https://www.blumau.com/uploads/tx_rognercontent/slider_022_01.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+940,
+525,
+491
+]
+},
+{
+"u": "https://www.blumau.com/uploads/tx_rognercontent/slider_022_02.jpg",
+"a": "",
+"w": "sauna",
+"g": [
+940,
+525,
+491
+]
+}
+]
+}

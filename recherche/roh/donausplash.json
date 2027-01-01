@@ -1,0 +1,73 @@
+{
+"id": "donausplash",
+"fehler": [],
+"seiten": {
+"HOME https://www.donausplash.at/": [
+"Schwimmen, planschen & saunieren. Wasserspaß für Groß und Klein!",
+"Ideal zum Relaxen nach ein paar Längen im großen Sportbecken oder einem entspannenden Saunagang im neuen Wellnessbereich SaunaSplash.",
+"Eintauchen & auftanken. Alltagsstress abbauen. Den Körper aktivieren. Oder einfach genüsslich im Becken „abhängen“ ...",
+"Sauna",
+"Entspannen & wohlfühlen. Aufheizen im heißen Dampf. Abkühlen im erfrischenden Kaltwasserbecken. Oder im Solarium relaxen ..."
+],
+"SAUNA https://www.donausplash.at/info/saunasplash": [
+"Donausplash: SaunaSplash",
+"Sauna",
+"Hitzewelle, Kälteschock und stille Stunden: Auf den Körper wirkt die Sauna wie ein Lebenselixier – auf die Psyche wie eine Regenerationskur.",
+"Frischluftliebhaber kommen dagegen in der Außensauna mit eigenem Freiluftbereich auf ihre Kosten.",
+"Purer Genuss ist das Saunieren, wenn man kleine Pausen zwischen den Saunagängen einlegt.",
+"Finnische Sauna 1: 11,76 m², bis zu 15 Sitzplätze, Temperaturbereich +80°C bis +100°C",
+"Finnische Sauna 2: 12,13 m², bis zu 16 Sitzplätze, Temperaturbereich +80°C bis +100°C, Wand und Decke aus Fichtenholz, Rücken-, Liege- und Sitzflächen aus Espenholz",
+"Biosauna: Größe: 9,27 m², bis zu 10 - 12 Sitzplätze, Temperaturbereich +50°C bis +55°C, Rücken-, Liege- und Sitzflächen aus Espenholz, Lichtspiele und Musik.",
+"Finnische Außensauna: Größe: 19,00 m², bis zu 25 Sitzplätze, Temperaturbereich +80°C bis +100°C, Wand- und Decke aus Zirben-Holz, Rücken-, Liege- und Sitzflächen aus Espenholz",
+"Sole-Dampfbad: Größe: 8,80 m², bis zu 8 Personen, Temperaturbereich +42°C bis +45°C",
+"Im Saunabereich: Größe: 1,97 m², 2 Sitzplätze, Wand und Decken aus Birkenholz, Rücken- und Sitzflächen aus Espenholz, 2 Rücken- und 2 Frontstrahler, Musik",
+"Kalt- und Warmwasserbecken",
+"Kaltwasserbecken:",
+"1 Schwalldusche >> Wassertemperatur: ca. 20°C",
+"Warmwasserbecken:",
+"Sitzbänke und 1 Schwalldusche >> Wassertemperatur: ca. 34°C"
+],
+"SAUNA https://www.donausplash.at/preise/saunasplash": [
+"NÖ-Card: Aufpreis Sauna 4 Stunden | 3,20",
+"Donausplash: SaunaSplash",
+"Eintrittspreise Sauna",
+"SaunaSplash inkl. Donausplash"
+],
+"PREIS https://www.donausplash.at/preise/donausplash-kidssplash": [],
+"PREIS https://www.donausplash.at/preise/solarium": []
+},
+"home": "https://www.donausplash.at/",
+"titel": "Donausplash: Donausplash",
+"bilder": [
+{
+"u": "https://www.donausplash.at/fileadmin/user_upload/header_donausplash_maedchen.jpg",
+"a": "",
+"w": "home",
+"g": [
+1181,
+538,
+330
+]
+},
+{
+"u": "https://www.donausplash.at/fileadmin/user_upload/Header_02.JPG",
+"a": "",
+"w": "sauna",
+"g": [
+950,
+401,
+222
+]
+},
+{
+"u": "https://www.donausplash.at/fileadmin/user_upload/Header_04.JPG",
+"a": "",
+"w": "sauna",
+"g": [
+950,
+400,
+187
+]
+}
+]
+}
