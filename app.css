@@ -10,7 +10,7 @@
 }}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--dampf);color:var(--tinte);font:400 16px/1.45 "Mona Sans",system-ui,sans-serif;-webkit-tap-highlight-color:transparent;overflow-wrap:break-word}
+body{margin:0;background:var(--dampf);color:var(--tinte);font:400 14px/1.45 "Mona Sans",system-ui,sans-serif;-webkit-tap-highlight-color:transparent;overflow-wrap:break-word}
 button,input,select{font:inherit;color:inherit}
 button{cursor:pointer;background:none;border:0;padding:0;text-align:inherit}
 a{color:var(--kachel)}
@@ -21,8 +21,8 @@ h1,h2,h3,p{margin:0}
 
 .kopf{position:sticky;top:0;z-index:5;background:var(--dampf);padding:calc(10px + env(safe-area-inset-top)) 16px 8px}
 .kopfzeile{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}
-h1{font-size:27px;font-weight:750;font-stretch:118%;letter-spacing:-.01em;line-height:1.1}
-.stand{display:flex;align-items:center;gap:7px;font-size:14px;color:var(--leise);min-height:40px;padding:0 4px}
+h1{font-size:24px;font-weight:750;font-stretch:118%;letter-spacing:-.01em;line-height:1.1}
+.stand{display:flex;align-items:center;gap:7px;font-size:12.5px;color:var(--leise);min-height:40px;padding:0 4px}
 .punkt{width:9px;height:9px;border-radius:50%;background:#A9BAB7}
 .punkt.an{background:#2E9E6B}.punkt.fehler{background:var(--glut3)}
 .suchzeile{display:flex;gap:8px}
@@ -30,15 +30,15 @@ h1{font-size:27px;font-weight:750;font-stretch:118%;letter-spacing:-.01em;line-h
 .suchzeile input::placeholder{color:var(--leise)}
 .knopf{min-height:44px;padding:0 16px;border-radius:var(--r);background:var(--flaeche);border:1px solid var(--linie);font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;color:var(--tinte)}
 .knopf.haupt{background:var(--kachel);border-color:var(--kachel);color:var(--flaeche)}
-.zahl{background:var(--kachel);color:var(--flaeche);border-radius:99px;min-width:22px;height:22px;font-size:13px;display:inline-grid;place-items:center;padding:0 6px}
+.zahl{background:var(--kachel);color:var(--flaeche);border-radius:99px;min-width:22px;height:22px;font-size:11.5px;display:inline-grid;place-items:center;padding:0 6px}
 .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:8px -16px 0;padding:0 16px 2px}
 .chips::-webkit-scrollbar{display:none}
-.chip{flex:none;height:38px;padding:0 14px;border-radius:99px;border:1px solid var(--linie);background:var(--flaeche);font-size:15px;font-weight:550;white-space:nowrap}
+.chip{flex:none;height:38px;padding:0 14px;border-radius:99px;border:1px solid var(--linie);background:var(--flaeche);font-size:13px;font-weight:550;white-space:nowrap}
 .chip[aria-pressed=true]{background:var(--tinte);color:var(--dampf);border-color:var(--tinte)}
 .chip.noe[aria-pressed=true]{background:var(--gelb);color:var(--gelb-tinte);border-color:var(--gelb)}
 
 main{padding:4px 16px 0;outline:none}
-.ergebnis{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:var(--leise);min-height:40px}
+.ergebnis{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:12.5px;color:var(--leise);min-height:40px}
 .ergebnis select{border:0;background:none;color:var(--tinte);font-weight:600;min-height:40px;max-width:56%;text-align:right}
 .raster{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
 .karte{background:var(--flaeche);border-radius:18px;overflow:hidden;box-shadow:var(--schatten);position:relative;display:flex;flex-direction:column}
@@ -47,16 +47,16 @@ main{padding:4px 16px 0;outline:none}
 .mosaik img{min-width:0;min-height:0;width:100%;height:100%;object-fit:cover;display:block;background:var(--kachel-hell)}
 .mosaik img:first-child{grid-row:1/3}
 .mosaik.n1{grid-template-columns:minmax(0,1fr)}.mosaik.n2{grid-template-columns:repeat(2,minmax(0,1fr))}.mosaik.n2 img{grid-row:1/3}
-.mosaik.n0{display:grid;place-items:center;grid-template:1fr/1fr;height:64px;color:var(--leise);font-size:14px}
+.mosaik.n0{display:grid;place-items:center;grid-template:1fr/1fr;height:64px;color:var(--leise);font-size:12.5px}
 .karte .text{padding:12px 14px 14px}
 .titel{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
-.titel h2{font-size:18px;line-height:1.2;font-weight:700;font-stretch:106%}
-.preis{font-weight:700;font-stretch:88%;white-space:nowrap;font-size:18px}
-.we{font-weight:500;font-size:13px;color:var(--leise);font-stretch:90%}
-.ort{color:var(--leise);font-size:14.5px;margin-top:2px}
-.fakten{font-size:14.5px;margin-top:8px}
+.titel h2{font-size:16px;line-height:1.2;font-weight:700;font-stretch:106%}
+.preis{font-weight:700;font-stretch:88%;white-space:nowrap;font-size:16px}
+.we{font-weight:500;font-size:11.5px;color:var(--leise);font-stretch:90%}
+.ort{color:var(--leise);font-size:13px;margin-top:2px}
+.fakten{font-size:13px;margin-top:8px}
 .marken{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.marke{font-size:13px;font-weight:600;padding:3px 9px;border-radius:7px;background:var(--kachel-hell);color:var(--tinte)}
+.marke{font-size:11.5px;font-weight:600;padding:3px 9px;border-radius:7px;background:var(--kachel-hell);color:var(--tinte)}
 .marke.noe{background:var(--gelb);color:var(--gelb-tinte)}
 .marke.noe.schwach{background:none;box-shadow:inset 0 0 0 1.5px var(--gelb);color:var(--tinte)}
 .marke.war{background:var(--kachel);color:var(--flaeche)}
@@ -79,12 +79,12 @@ main{padding:4px 16px 0;outline:none}
 
 /* NÖ-Card */
 .saison{background:var(--gelb);color:var(--gelb-tinte);border-radius:18px;padding:16px;margin:6px 0 4px}
-.saison p{font-size:15px}
-.saison .gross{font-size:25px;font-weight:750;font-stretch:112%;line-height:1.15;margin-bottom:4px}
+.saison p{font-size:13px}
+.saison .gross{font-size:22px;font-weight:750;font-stretch:112%;line-height:1.15;margin-bottom:4px}
 .balken{height:8px;border-radius:9px;background:rgba(59,47,0,.18);margin-top:12px;overflow:hidden}
 .balken i{display:block;height:100%;background:var(--gelb-tinte);border-radius:9px;transition:width .25s}
-.gruppe{margin:22px 0 8px;font-size:18px;font-weight:700;font-stretch:106%}
-.gruppe+p{color:var(--leise);font-size:14.5px;margin:-4px 0 8px}
+.gruppe{margin:22px 0 8px;font-size:16px;font-weight:700;font-stretch:106%}
+.gruppe+p{color:var(--leise);font-size:13px;margin:-4px 0 8px}
 .ziele{background:var(--flaeche);border-radius:18px;overflow:hidden}
 .ziel{display:flex;align-items:stretch;border-top:1px solid var(--linie)}
 .ziel:first-child{border-top:0}
@@ -97,26 +97,30 @@ main{padding:4px 16px 0;outline:none}
 .ziel .zeile{flex:1;min-width:0;padding:12px 14px 12px 0}
 .ziel .hin{flex:none;width:52px;display:grid;place-items:center;color:var(--kachel);border-left:1px solid var(--linie)}
 .ziel .hin svg{width:20px;height:20px}
-.ziel h3{font-size:16.5px;font-weight:650;line-height:1.25}
-.ziel p{font-size:14.5px;color:var(--leise)}
+.ziel h3{font-size:14.5px;font-weight:650;line-height:1.25}
+.ziel p{font-size:13px;color:var(--leise)}
 .ziel .da{color:var(--kachel);font-weight:600}
 .ziel .pause{color:var(--warn)}
-.fuss{font-size:13.5px;color:var(--leise);padding:22px 2px 8px;max-width:72ch}
+.fuss{font-size:12px;color:var(--leise);padding:22px 2px 8px;max-width:72ch}
 
 /* Karte */
 .kartenfeld{position:relative;height:calc(100dvh - 292px - env(safe-area-inset-bottom));min-height:340px;border-radius:18px;overflow:hidden;border:1px solid var(--linie);z-index:0;margin-top:6px}
 #karte{height:100%;background:var(--kachel-hell)}
 .nadel{width:22px;height:22px;border-radius:50% 50% 50% 4px;transform:rotate(-45deg);background:var(--c,#1F6F6B);border:2.5px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)}
 .nadel.war{opacity:.55}
-.legende{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13.5px;color:var(--leise);padding:8px 2px}
+.legende{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12px;color:var(--leise);padding:8px 2px}
 .legende i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;background:var(--c)}
 .leaflet-popup-content-wrapper{border-radius:14px;background:var(--flaeche);color:var(--tinte)}
 .leaflet-popup-tip{background:var(--flaeche)}
-.leaflet-popup-content{margin:12px 14px;font:400 14.5px/1.4 "Mona Sans",system-ui,sans-serif;min-width:190px}
-.leaflet-popup-content h3{font-size:16px;font-weight:700}
+.leaflet-popup-content{margin:12px 14px;font:400 13px/1.4 "Mona Sans",system-ui,sans-serif;min-width:190px}
+.leaflet-popup-content h3{font-size:14px;font-weight:700}
 .leaflet-popup-content .knopf{margin-top:8px;width:100%;min-height:42px}
+.kartenbild{display:block;width:calc(100% + 28px);margin:-12px -14px 10px;height:118px;border-radius:14px 14px 0 0;overflow:hidden;background:var(--kachel-hell)}
+.kartenbild img{width:100%;height:100%;object-fit:cover;display:block}
+.leaflet-container a.leaflet-popup-close-button{z-index:2}
+.leaflet-container .leaflet-popup:has(.kartenbild) a.leaflet-popup-close-button{top:7px;right:7px;width:32px;height:32px;line-height:30px;border-radius:50%;background:rgba(8,28,27,.72);color:#fff}
 .leaflet-container{font-family:"Mona Sans",system-ui,sans-serif}
-.leaflet-container a.leaflet-popup-close-button{width:36px;height:36px;line-height:34px;font-size:22px}
+.leaflet-container a.leaflet-popup-close-button{width:36px;height:36px;line-height:34px;font-size:19.5px}
 @media (prefers-color-scheme:dark){.leaflet-tile{filter:brightness(.78) contrast(1.05)}}
 
 /* Detailseite */
@@ -129,44 +133,49 @@ main{padding:4px 16px 0;outline:none}
 .galerie figure{flex:none;width:min(86%,560px);margin:0;scroll-snap-align:center;position:relative}
 .galerie figure:only-child{width:100%}
 .galerie img{width:100%;height:min(58vw,360px);object-fit:cover;border-radius:16px;display:block;background:var(--kachel-hell)}
-.galerie figcaption{position:absolute;left:10px;bottom:10px;background:rgba(8,28,27,.78);color:#fff;font-size:13px;font-weight:600;border-radius:8px;padding:3px 9px}
-.nachweis{font-size:12.5px;color:var(--leise);padding:8px 16px 0}
+.fuerkarte{position:absolute;right:4px;bottom:4px;min-height:44px;padding:0 6px;display:flex;align-items:flex-end}
+.fuerkarte span{display:flex;align-items:center;gap:6px;margin-bottom:6px;background:rgba(8,28,27,.78);color:#fff;font-size:11.5px;font-weight:600;border-radius:8px;padding:3px 9px}
+.fuerkarte span::before{content:"";width:9px;height:9px;border-radius:50%;box-shadow:inset 0 0 0 2px #fff}
+.fuerkarte[aria-pressed=true] span{background:#fff;color:#10302E}
+.fuerkarte[aria-pressed=true] span::before{background:#1F6F6B;box-shadow:none}
+.galerie figcaption{position:absolute;left:10px;bottom:10px;background:rgba(8,28,27,.78);color:#fff;font-size:11.5px;font-weight:600;border-radius:8px;padding:3px 9px}
+.nachweis{font-size:11px;color:var(--leise);padding:8px 16px 0}
 .nachweis a{color:inherit}
 .detail section,.detail .kopfteil{padding:18px 16px 0}
-.kopfteil h2{font-size:27px;line-height:1.12;font-weight:750;font-stretch:114%;letter-spacing:-.01em}
-.kopfteil .ort{font-size:16px;margin-top:4px}
+.kopfteil h2{font-size:24px;line-height:1.12;font-weight:750;font-stretch:114%;letter-spacing:-.01em}
+.kopfteil .ort{font-size:14px;margin-top:4px}
 .kopfteil .x{margin-top:10px}
 .abhaken{display:flex;align-items:center;gap:12px;width:100%;margin-top:16px;padding:12px 14px;border-radius:16px;background:var(--flaeche);border:2px solid var(--linie);min-height:64px}
 .abhaken.noe{border-color:var(--gelb)}
 .abhaken .haken{width:auto;pointer-events:none}
 .abhaken strong{display:block;font-weight:650;line-height:1.25}
-.abhaken small{font-size:14px;color:var(--leise)}
-.datum{display:flex;align-items:center;gap:10px;margin-top:8px;font-size:14.5px;color:var(--leise)}
+.abhaken small{font-size:12.5px;color:var(--leise)}
+.datum{display:flex;align-items:center;gap:10px;margin-top:8px;font-size:13px;color:var(--leise)}
 .datum input{min-height:40px;border:1px solid var(--linie);border-radius:10px;background:var(--flaeche);padding:0 10px}
 .werte{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--linie);border-radius:16px;overflow:hidden;margin:18px 16px 0}
 .werte div{background:var(--flaeche);padding:11px 14px}
 .werte div:last-child:nth-child(odd){grid-column:1/3}
-.werte dt{font-size:13.5px;color:var(--leise)}
-.werte dd{margin:0;font-weight:650;font-size:17px;line-height:1.3}
-.werte dd small{display:block;font-weight:450;font-size:13.5px;color:var(--leise)}
+.werte dt{font-size:12px;color:var(--leise)}
+.werte dd{margin:0;font-weight:650;font-size:15px;line-height:1.3}
+.werte dd small{display:block;font-weight:450;font-size:12px;color:var(--leise)}
 dl{margin:0}
-.detail h3{font-size:20px;font-weight:700;font-stretch:108%;margin-bottom:4px}
-.unter{font-size:14.5px;color:var(--leise);margin-bottom:8px}
+.detail h3{font-size:17.5px;font-weight:700;font-stretch:108%;margin-bottom:4px}
+.unter{font-size:13px;color:var(--leise);margin-bottom:8px}
 .sprossen{list-style:none;margin:0;padding:0}
 .sprosse{display:grid;grid-template-columns:1fr auto;gap:1px 12px;padding:8px 0 9px;border-top:1px solid var(--linie)}
 .sprosse:first-child{border-top:0}
 .sprosse .g{font-weight:700;font-stretch:88%;white-space:nowrap}
-.sprosse .g.kg{font-weight:450;color:var(--leise);font-size:14px;font-stretch:100%}
+.sprosse .g.kg{font-weight:450;color:var(--leise);font-size:12.5px;font-stretch:100%}
 .sprosse .strich{grid-column:1/3;height:7px;border-radius:7px;background:var(--linie);position:relative;margin-top:4px;opacity:.95}
 .sprosse .strich i{position:absolute;top:0;bottom:0;border-radius:7px;min-width:9px}
 .kasten{background:var(--flaeche);border-radius:16px;padding:14px;margin-top:8px}
 .kasten+.kasten{margin-top:10px}
-.kasten h4{margin:0 0 3px;font-size:16px;font-weight:650}
-.kasten p{font-size:15px}
+.kasten h4{margin:0 0 3px;font-size:14px;font-weight:650}
+.kasten p{font-size:13px}
 .kasten .links{margin-top:12px;grid-template-columns:1fr}
 .kasten .links .knopf{grid-column:auto}
 .kasten.noe{box-shadow:inset 0 0 0 2px var(--gelb)}
-.hinweis{background:var(--warn-fl);color:var(--warn);border-radius:14px;padding:12px 14px;font-size:15px;margin:16px 16px 0}
+.hinweis{background:var(--warn-fl);color:var(--warn);border-radius:14px;padding:12px 14px;font-size:13px;margin:16px 16px 0}
 .links{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
 .links .knopf{text-align:center;line-height:1.2;padding:8px 10px}
 .links .knopf:first-child{grid-column:1/3}
@@ -175,7 +184,7 @@ dl{margin:0}
 .blatt{border:0;padding:0;margin:auto auto 0;width:100%;max-width:560px;max-height:88dvh;border-radius:22px 22px 0 0;background:var(--dampf);color:var(--tinte)}
 .blatt::backdrop{background:rgba(6,24,23,.5)}
 .blatt .b-innen{padding:18px 18px calc(18px + env(safe-area-inset-bottom));display:grid;gap:18px}
-.blatt h2{font-size:22px;font-weight:700;font-stretch:110%}
+.blatt h2{font-size:19.5px;font-weight:700;font-stretch:110%}
 .blatt fieldset{border:0;padding:0;margin:0;min-width:0}
 .blatt legend,.blatt .feld{font-weight:650;padding:0;margin-bottom:8px;display:flex;justify-content:space-between;width:100%}
 .blatt output{font-weight:600;color:var(--kachel)}
@@ -183,10 +192,10 @@ dl{margin:0}
 .auswahl{display:flex;flex-wrap:wrap;gap:8px}
 .reihe{display:flex;gap:10px}
 .reihe>*{flex:1}
-.blatt p{font-size:15px}
-.blatt ol{margin:0;padding-left:22px;font-size:15px}
-.blatt pre{background:var(--flaeche);border-radius:12px;padding:12px;overflow-x:auto;font-size:13px;margin:0}
-.meldung{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:var(--tinte);color:var(--dampf);padding:11px 16px;border-radius:12px;font-size:15px;opacity:0;pointer-events:none;transition:.2s;z-index:40;width:max-content;max-width:calc(100vw - 32px);text-align:center}
+.blatt p{font-size:13px}
+.blatt ol{margin:0;padding-left:22px;font-size:13px}
+.blatt pre{background:var(--flaeche);border-radius:12px;padding:12px;overflow-x:auto;font-size:11.5px;margin:0}
+.meldung{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:var(--tinte);color:var(--dampf);padding:11px 16px;border-radius:12px;font-size:13px;opacity:0;pointer-events:none;transition:.2s;z-index:40;width:max-content;max-width:calc(100vw - 32px);text-align:center}
 .meldung.da{opacity:1;transform:translate(-50%,0)}
 @media (min-width:640px){.blatt{margin:auto;border-radius:22px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
@@ -211,9 +220,9 @@ dl{margin:0}
 .offenzeiten .heute span{font-weight:700}
 .notizen ul{list-style:none;margin:6px 0 12px;padding:0;display:grid;gap:8px}
 .notizen li{position:relative;background:var(--flaeche);border-radius:14px;padding:11px 52px 11px 14px}
-.notizen li p{white-space:pre-wrap;font-size:15.5px}
-.notizen li small{color:var(--leise);font-size:13.5px}
-.notizen li button{position:absolute;right:4px;top:4px;min-width:44px;height:44px;display:grid;place-items:center;color:var(--leise);font-size:14px;font-weight:650;padding:0 8px;background:var(--flaeche);border-radius:12px}
+.notizen li p{white-space:pre-wrap;font-size:13.5px}
+.notizen li small{color:var(--leise);font-size:12px}
+.notizen li button{position:absolute;right:4px;top:4px;min-width:44px;height:44px;display:grid;place-items:center;color:var(--leise);font-size:12.5px;font-weight:650;padding:0 8px;background:var(--flaeche);border-radius:12px}
 .notizen li svg{width:16px;height:16px}
 textarea,.notizfuss input,.eingabe input,.suchfeld,.reise input,.etappe select{font:inherit;color:inherit;background:var(--flaeche);border:1px solid var(--linie);border-radius:var(--r);padding:0 14px;min-height:46px;min-width:0}
 textarea{width:100%;padding:11px 14px;resize:vertical;display:block;line-height:1.4}
@@ -228,21 +237,21 @@ textarea::placeholder,.notizfuss input::placeholder{color:var(--leise)}
 .reise{background:var(--flaeche);border-radius:18px;padding:4px 14px}
 .reise label,.reise .orte{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:50px;width:100%}
 .reise label+label,.reise .orte{border-top:1px solid var(--linie)}
-.reise label{color:var(--leise);font-size:15px}
+.reise label{color:var(--leise);font-size:13px}
 .reise input{border:0;background:none;padding:0;text-align:right;font-weight:600;color:var(--tinte);min-width:0;max-width:220px;color-scheme:inherit}
-.reise .orte{font-size:15px;padding:8px 0;line-height:1.3}
+.reise .orte{font-size:13px;padding:8px 0;line-height:1.3}
 .reise .orte b,.link{color:var(--kachel);font-weight:650}
 .link{display:inline;text-decoration:underline;text-underline-offset:3px;padding:6px 0}
-.summe{font-weight:650;margin:16px 2px 8px;font-size:16px;line-height:1.35}
+.summe{font-weight:650;margin:16px 2px 8px;font-size:14px;line-height:1.35}
 .rkarte{height:210px;border-radius:18px;overflow:hidden;border:1px solid var(--linie);background:var(--kachel-hell);z-index:0}
-.nr{width:26px;height:26px;border-radius:50%;background:#1F6F6B;color:#fff;border:2px solid #fff;display:grid;place-items:center;font:700 13px/1 "Mona Sans",sans-serif;box-shadow:0 1px 4px rgba(0,0,0,.4)}
+.nr{width:26px;height:26px;border-radius:50%;background:#1F6F6B;color:#fff;border:2px solid #fff;display:grid;place-items:center;font:700 11.5px/1 "Mona Sans",sans-serif;box-shadow:0 1px 4px rgba(0,0,0,.4)}
 .nr.start{background:#10302E}
 .nr svg{width:15px;height:15px}
-.fahrzeit{height:20px;border-radius:10px;background:#fff;color:#10302E;font:650 12px/20px "Mona Sans",sans-serif;text-align:center;white-space:nowrap;box-shadow:0 0 0 1px rgba(16,48,46,.18),0 1px 3px rgba(0,0,0,.25);font-variant-numeric:tabular-nums}
+.fahrzeit{height:20px;border-radius:10px;background:#fff;color:#10302E;font:650 11px/20px "Mona Sans",sans-serif;text-align:center;white-space:nowrap;box-shadow:0 0 0 1px rgba(16,48,46,.18),0 1px 3px rgba(0,0,0,.25);font-variant-numeric:tabular-nums}
 .fahrzeit.zurueck{color:#54706D}
 .rkarte .leaflet-control-attribution{font-size:10px;padding:0 5px;line-height:1.5;background:rgba(255,255,255,.8);color:#333}
 .rkarte .leaflet-control-attribution a{color:#1F6F6B}
-.hinweisbox{background:var(--kachel-hell);border-radius:16px;padding:12px 14px;margin-top:12px;display:grid;gap:10px;font-size:15px}
+.hinweisbox{background:var(--kachel-hell);border-radius:16px;padding:12px 14px;margin-top:12px;display:grid;gap:10px;font-size:13px}
 .hinweisbox .knopf{justify-self:start}
 
 /* Zeitachse: eine Linie vom Aufbruch bis zur Heimkehr, je Thermentag ein Knoten */
@@ -254,39 +263,39 @@ textarea::placeholder,.notizfuss input::placeholder{color:var(--leise)}
 .tagpunkt.start::after,.tagpunkt.heimpunkt::after,.tagpunkt.leerpunkt::after{background:var(--dampf);box-shadow:0 0 0 2px var(--kachel)}
 .tagpunkt.mitnr::after{display:none}
 .tagpunkt>.nr{position:absolute;left:-5px;top:-1px;border:0;box-shadow:0 0 0 3px var(--dampf)}
-.tagpunkt h3{font-size:16.5px;font-weight:700;font-stretch:104%;line-height:1.4}
+.tagpunkt h3{font-size:14.5px;font-weight:700;font-stretch:104%;line-height:1.4}
 .tagpunkt.drueber .halt{opacity:.72}
-.ablauf{list-style:none;margin:2px 0 0;padding:0;color:var(--leise);font-size:15px}
+.ablauf{list-style:none;margin:2px 0 0;padding:0;color:var(--leise);font-size:13px}
 .halt{background:var(--flaeche);border-radius:16px;padding:12px 14px 14px;margin-top:6px}
 .obenauf{display:flex;justify-content:space-between;gap:4px;align-items:flex-start}
 .obenauf .zeile{flex:1;min-width:0;min-height:44px}
-.obenauf strong{display:block;font-size:17.5px;font-weight:700;line-height:1.2}
-.obenauf span{font-size:14.5px;color:var(--leise)}
+.obenauf strong{display:block;font-size:15.5px;font-weight:700;line-height:1.2}
+.obenauf span{font-size:13px;color:var(--leise)}
 .tun{display:flex;margin:-6px -8px 0 0;flex:none}
 .tun button{width:38px;height:44px;display:grid;place-items:center;color:var(--leise)}
 .tun button:disabled{opacity:.28}
 .tun svg{width:18px;height:18px}
-.halt .hin,.klein{font-size:14.5px;color:var(--leise);margin-top:6px}
-.sauna{margin-top:2px;font-size:15.5px}
-.warnung{background:var(--warn-fl);color:var(--warn);border-radius:12px;padding:9px 12px;font-size:14.5px;margin-top:10px}
+.halt .hin,.klein{font-size:13px;color:var(--leise);margin-top:6px}
+.sauna{margin-top:2px;font-size:13.5px}
+.warnung{background:var(--warn-fl);color:var(--warn);border-radius:12px;padding:9px 12px;font-size:13px;margin-top:10px}
 .warnung .link{color:inherit}
 .band{position:relative;height:16px;border-radius:5px;background:var(--linie);margin:12px 0 22px}
 .band i{position:absolute;top:0;bottom:0}
 .band .offen{background:var(--glut1);opacity:.45}
 .band .weg{background:var(--sole)}
 .band .heiss{background:linear-gradient(90deg,var(--glut2),var(--glut3));border-radius:4px}
-.band b{position:absolute;top:18px;transform:translateX(-50%);font-size:11.5px;font-weight:500;color:var(--leise);font-stretch:90%}
+.band b{position:absolute;top:18px;transform:translateX(-50%);font-size:11px;font-weight:500;color:var(--leise);font-stretch:90%}
 .weiter{margin-top:22px}
-.weiter h2{font-size:20px;font-weight:700;font-stretch:108%;line-height:1.2}
+.weiter h2{font-size:17.5px;font-weight:700;font-stretch:108%;line-height:1.2}
 .weiter .unter{margin-top:3px}
 .regeln,.laender{margin:10px 0 12px}
-.regeln .chip,.laender .chip{height:40px;padding:0 13px;font-size:14.5px}
+.regeln .chip,.laender .chip{height:40px;padding:0 13px;font-size:13px}
 .weiter .ziel .zeile{padding:12px 10px 12px 14px}
 .weiter .ziel .marken{margin-top:7px}
 .knopfreihe{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .knopfreihe .knopf{flex:1 1 150px;text-align:center}
 .voll{margin-top:4px;padding-left:26px}
-.etappe{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:15px}
+.etappe{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13px}
 .etappe select{font-weight:600}
 .tourtipp{background:var(--flaeche);border-radius:18px;padding:14px;margin-top:14px}
 .tourtipp .summe{margin:0 0 8px}
@@ -301,15 +310,15 @@ textarea::placeholder,.notizfuss input::placeholder{color:var(--leise)}
 .station{min-height:26px}
 .station>.nr{position:absolute;left:0;top:0;border:0;box-shadow:0 0 0 2px var(--flaeche)}
 .station>.nr.start{background:var(--tinte);color:var(--flaeche)}
-.station p{font-size:14.5px;padding-top:3px}
+.station p{font-size:13px;padding-top:3px}
 .station .zeile{width:100%;min-height:44px;display:block;padding-top:1px}
-.etappe2{font-size:14px;color:var(--leise);padding-top:5px;padding-bottom:7px}
+.etappe2{font-size:12.5px;color:var(--leise);padding-top:5px;padding-bottom:7px}
 .etappe2 b{color:var(--kachel);font-weight:650}
 .tourtipp .zeile{flex:1;min-width:0}
 .tourtipp strong{display:block;font-weight:650;line-height:1.25}
-.tourtipp .zeile span{font-size:14.5px;color:var(--leise)}
+.tourtipp .zeile span{font-size:13px;color:var(--leise)}
 .tourtipp .knopf{width:100%;margin-top:10px}
-.eingabe{display:grid;gap:6px;font-weight:600;font-size:15px}
+.eingabe{display:grid;gap:6px;font-weight:600;font-size:13px}
 .eingabe input{font-weight:400}
 .haken2{display:flex;align-items:center;gap:10px;min-height:44px}
 .haken2 input{width:22px;height:22px;accent-color:var(--kachel)}
@@ -319,3 +328,6 @@ textarea::placeholder,.notizfuss input::placeholder{color:var(--leise)}
 .ziel.such .zeile{padding:11px 14px}
 @media (min-width:900px){.tour,.tourtipp,.reise,.umschalter,.weiter,.rkarte,.umschalter~.summe,.umschalter~.fuss,.umschalter~.knopfreihe,.umschalter~.hinweisbox,.umschalter~.warnung{max-width:760px;margin-left:auto;margin-right:auto}}
 .nb{white-space:nowrap}
+
+/* iPhones zoomen sonst beim Antippen kleiner Eingabefelder */
+@supports (-webkit-touch-callout:none){input,select,textarea{font-size:16px!important}}

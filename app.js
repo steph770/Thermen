@@ -1,8 +1,8 @@
-import { THERMEN, STAND } from "./daten.js?v=6";
-import { verbinde } from "./sync.js?v=6";
-import config from "./firebase-config.js?v=6";
-import { route as routenplaner } from "./route.js?v=6";
-import { zeitenVon } from "./planer.js?v=6";
+import { THERMEN, STAND } from "./daten.js?v=7";
+import { verbinde } from "./sync.js?v=7";
+import config from "./firebase-config.js?v=7";
+import { route as routenplaner } from "./route.js?v=7";
+import { zeitenVon } from "./planer.js?v=7";
 
 const $ = (s, w = document) => w.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -84,6 +84,10 @@ function marken(t) {
 }
 const WAS = { a: "Außenansicht", s: "Saunabereich", b: "Badebereich" };
 const bild = (b, t, extra = "") => `<img src="${esc(b.u)}" alt="${esc(`${t.n}, ${WAS[b.w]}`)}" loading="lazy" decoding="async" ${b.u.startsWith("bilder/") ? "" : 'referrerpolicy="no-referrer"'} ${extra}>`;
+// Fotos in der Reihenfolge der Galerie. Für die Karte zählt das gewählte, sonst das erste
+const galerie = (t) => [...t.bi.filter((b) => b.w === "a"), ...t.bi.filter((b) => b.w !== "a")];
+const gewaehlt = (t) => t.bi.find((b) => b.u === (besuche[t.id] || {}).kb) || null;
+const kartenbilder = (t) => { const g = gewaehlt(t); return g ? [g, ...galerie(t).filter((b) => b !== g)] : galerie(t); };
 const host = (u) => { try { return new URL(u).host.replace(/^www\./, ""); } catch (e) { return u; } };
 const suchText = new Map(THERMEN.map((t) => [t.id, [t.n, t.o, LAND[t.l], ...t.s.map((x) => x[0]), ...(t.b || []).map((x) => x[0]), t.x].join(" ").toLowerCase()]));
 
@@ -158,6 +162,7 @@ function zeigeNoe() {
     ${gruppe("inkl", "Sauna inklusive", "Hier ist die Sauna mit der Karte gratis.")}${gruppe("auf", "Sauna gegen Aufpreis", "Das Bad ist gratis, die Sauna kostet extra.")}
     <p class="fuss">Hier stehen nur Ziele, bei denen die Sauna gratis ist oder gegen Aufpreis dazukommt. Der Pfeil rechts öffnet den Eintrag ${ANDROID ? "in der NÖ-Card-App" : "auf niederoesterreich-card.at"}. Jedes Ziel gilt einmal pro Saison. Am 1. April beginnt die neue Saison, dann sind alle Häkchen wieder offen. Die Einträge der alten Saison bleiben gespeichert. Angaben laut niederoesterreich-card.at, Stand ${STAND}.${j > 2026 ? " Die Leistungen stammen noch aus der Saison 2026/27." : ""}</p>`;
 }
+let kartenstand = null;
 const FARBE = (t) => (t.noe ? "#E0A800" : t.wc[0] !== "nein" ? "#1F6F6B" : "#3E8FB0");
 function zeigeKarte() {
   const l = treffer();
@@ -167,13 +172,16 @@ function zeigeKarte() {
     karte = L.map("karte", { zoomControl: false, zoomSnap: 0.25, attributionControl: true }).setView([47.9, 15.6], 7);
     L.control.zoom({ position: "bottomright" }).addTo(karte);
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(karte);
-    marker = L.layerGroup().addTo(karte);
+    marker = L.layerGroup().addTo(karte); kartenstand = null;
   }
-  marker.clearLayers();
-  l.forEach((t) => L.marker(t.p, { title: t.n, alt: t.n, icon: L.divIcon({ className: "", html: `<div class="nadel${warDort(t) ? " war" : ""}${istFavorit(t) ? " fav" : ""}" style="--c:${FARBE(t)}"></div>`, iconSize: [22, 22], iconAnchor: [11, 24], popupAnchor: [0, -22] }) })
-    .bindPopup(`<h3>${esc(t.n)}</h3><div>${esc(t.o)}, ${fahrt(t.m)}</div><div>${saunaText(t)}${t.wt != null ? `, ${preisText(t)}` : ""}</div><button type="button" class="knopf haupt" data-auf="${t.id}">Ansehen</button>`).addTo(marker));
+  const offen = kartenstand && kartenstand.offen, gleich = kartenstand && kartenstand.ids === l.map((t) => t.id).join(); let wieder = null;
+  marker.clearLayers(); kartenstand = { ids: l.map((t) => t.id).join(), offen: null };
+  l.forEach((t) => { const m = L.marker(t.p, { title: t.n, alt: t.n, icon: L.divIcon({ className: "", html: `<div class="nadel${warDort(t) ? " war" : ""}${istFavorit(t) ? " fav" : ""}" style="--c:${FARBE(t)}"></div>`, iconSize: [22, 22], iconAnchor: [11, 24], popupAnchor: [0, -22] }) })
+    .bindPopup(() => `${t.bi.length ? `<button type="button" class="kartenbild" data-auf="${t.id}" tabindex="-1" aria-hidden="true">${bild(kartenbilder(t)[0], t, 'data-nr="0"').replace('loading="lazy"', "")}</button>` : ""}<h3>${esc(t.n)}</h3><div>${esc(t.o)}, ${fahrt(t.m)}</div><div>${saunaText(t)}${t.wt != null ? `, ${preisText(t)}` : ""}</div><button type="button" class="knopf haupt" data-auf="${t.id}">Ansehen</button>`, { minWidth: 214, maxWidth: 240 })
+    .on("popupopen", () => { kartenstand.offen = t.id; }).on("popupclose", () => { if (kartenstand.offen === t.id) kartenstand.offen = null; }).addTo(marker); if (t.id === offen) wieder = m; });
   $("#kartenzahl").textContent = `${l.length} auf der Karte`;
-  if (l.length) karte.fitBounds(L.latLngBounds(l.map((t) => t.p)).pad(0.03), { maxZoom: 11, animate: false });
+  if (wieder) wieder.openPopup();
+  if (l.length && !gleich) karte.fitBounds(L.latLngBounds(l.map((t) => t.p)).pad(0.03), { maxZoom: 11, animate: false });
 }
 
 // ---------- Detailseite ----------
@@ -190,8 +198,9 @@ function sprosse(x, blau) {
   const g = grad(x);
   return `<li class="sprosse"><span>${esc(x[0])}</span><span class="g ${g ? "" : "kg"}">${g || "keine Angabe"}</span>${x[2] ? `<span class="strich"><i style="left:${Math.min(97, auf(x[2][0]))}%;width:${Math.max(0, auf(x[2][1]) - auf(x[2][0]))}%;background:${blau ? "var(--sole)" : glut((x[2][0] + x[2][1]) / 2)}"></i></span>` : ""}</li>`;
 }
+const kartenknopf = (t, b, an) => `<button type="button" class="fuerkarte" data-kartenbild="${t.id}" data-u="${esc(b.u)}" aria-pressed="${an}"><span>${an ? "Auf der Karte" : "Für die Karte"}</span></button>`;
 function detailHtml(t) {
-  const a = t.bi.filter((b) => b.w === "a"), s = t.bi.filter((b) => b.w !== "a"), frei = t.bi.filter((b) => b.q), betr = t.bi.length > frei.length;
+  const a = t.bi.filter((b) => b.w === "a"), kb = kartenbilder(t)[0], frei = t.bi.filter((b) => b.q), betr = t.bi.length > frei.length;
   const TEXT = { nackt: ["Textilfrei", ""], gemischt: ["Teils textilfrei", "Zonen oder Tage mit Badekleidung"], badekleidung: ["Mit Badekleidung", ""], "?": ["Keine Angabe", t.l === "AT" || t.l === "DE" ? "In Österreich und Bayern meist textilfrei" : ""] }[t.t];
   const orte = encodeURIComponent(`${t.n}, ${t.o}`);
   const becken = t.t === "badekleidung" ? '<p class="unter">In diesem Bad gilt überall Badekleidung, es gibt keinen Nacktbereich mit Becken.</p>'
@@ -199,7 +208,7 @@ function detailHtml(t) {
     : `<p class="unter">${t.b.length} ${t.b.length === 1 ? "Becken" : "Beckenarten"}${t.t === "?" ? ". Ob hier Badekleidung gilt, steht nicht auf der Webseite" : ""}</p><ul class="sprossen">${t.b.map((x) => sprosse(x, true)).join("")}</ul>`;
   const wc = { ja: "WellCard gilt", teil: "WellCard mit Einschränkung", nein: "Keine WellCard" }[t.wc[0]];
   return `<div class="innen"><div class="zurueck"><button type="button" data-zu><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Zurück</button>${herz(t)}</div>
-    ${t.bi.length ? `<div class="galerie">${[...a, ...s].map((b) => `<figure>${bild(b, t)}<figcaption>${b.w === "a" ? "Außen" : WAS[b.w]}</figcaption></figure>`).join("")}</div>
+    ${t.bi.length ? `<div class="galerie">${galerie(t).map((b) => `<figure>${bild(b, t)}<figcaption>${b.w === "a" ? "Außen" : WAS[b.w]}</figcaption>${t.bi.length > 1 ? kartenknopf(t, b, b === kb) : ""}</figure>`).join("")}</div>
     <p class="nachweis">${frei.map((b) => `Außenfoto: <a href="${esc(b.l)}" target="_blank" rel="noopener">${esc(b.q)}</a>`).join("<br>")}${frei.length && betr ? "<br>" : ""}${betr ? `${frei.length ? "Übrige Fotos" : "Fotos"}: ${esc(host(t.url))}, direkt von der Webseite des Betreibers geladen` : ""}</p>` : ""}
     <div class="kopfteil"><h2>${esc(t.n)}</h2><p class="ort">${esc(t.o)}, ${LAND[t.l]}</p>${t.x ? `<p class="x">${esc(t.x)}</p>` : ""}${abhakenHtml(t)}<button type="button" class="knopf zurroute" data-zurroute="${t.id}">${planer.drin(t.id) ? "In eurer Route, ansehen" : "In die Route einplanen"}</button></div>
     ${t.h ? `<p class="hinweis">${esc(t.h)}</p>` : ""}
@@ -344,6 +353,7 @@ document.addEventListener("click", async (e) => {
   const z = (s) => e.target.closest(s); let b;
   if ((b = z("[data-haken]"))) return umschalten(b.dataset.haken);
   if ((b = z("[data-fav]"))) { const i = b.dataset.fav, an = !istFavorit(NACH[i]); setze(i, "fav", an || null); return melde(an ? `${NACH[i].n} ist jetzt Favorit` : `${NACH[i].n} ist kein Favorit mehr`); }
+  if ((b = z("[data-kartenbild]"))) { if (b.getAttribute("aria-pressed") === "true") return; setze(b.dataset.kartenbild, "kb", b.dataset.u); return melde("Dieses Foto erscheint jetzt auf der Karte"); }
   if ((b = z("[data-notizneu]"))) return notizNeu(b.dataset.notizneu);
   if ((b = z("[data-notizweg]"))) { if (b.dataset.sicher) { setze(b.dataset.id, b.dataset.notizweg, null); return melde("Kommentar gelöscht"); } b.dataset.sicher = "1"; b.textContent = "Löschen?"; return; }
   if ((b = z("[data-zurroute]"))) { const i = b.dataset.zurroute; if (planer.drin(i)) { ansicht = "route"; merk.setz("ansicht", ansicht); history.replaceState(null, "", location.pathname); intern = false; route(); zeichne(); scrollTo(0, 0); return; } return planer.dazu(i); }
@@ -382,9 +392,12 @@ document.addEventListener("change", (e) => {
 });
 // Fotos, die sich nicht laden lassen, verschwinden samt Rahmen
 document.addEventListener("error", (e) => {
-  const i = e.target; if (i.tagName !== "IMG" || i.closest(".leaflet-container")) return;
+  const i = e.target; if (i.tagName !== "IMG") return;
+  const kb = i.closest(".kartenbild");
+  if (kb) { const l = kartenbilder(NACH[kb.dataset.auf]), n = +i.dataset.nr + 1; if (l[n]) { i.dataset.nr = n; i.src = l[n].u; } else kb.remove(); return; }
+  if (i.closest(".leaflet-container")) return;
   const m = i.closest(".mosaik"), f = i.closest("figure");
-  if (f) f.remove();
+  if (f) { const g = f.parentElement; f.remove(); const k = g && !$('[aria-pressed="true"]', g) && $(".fuerkarte", g); if (k) { k.setAttribute("aria-pressed", "true"); k.firstElementChild.textContent = "Auf der Karte"; } }
   if (m) { i.remove(); const n = m.children.length; m.className = `mosaik n${n}`; if (!n) m.textContent = "Kein Foto verfügbar"; }
 }, true);
 document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !blatt.open && !$("#detail").hidden) $("[data-zu]").click(); });
@@ -397,7 +410,10 @@ let tag = iso(heute()); document.addEventListener("visibilitychange", () => { if
 function einladungPruefen() {
   const m = location.hash.match(/^#gruppe=([\w-]{4,60})$/); if (!m) return false;
   history.replaceState(null, "", location.pathname);
-  if (m[1] !== code) { code = m[1]; merk.setz("code", code); if (leitung) { location.reload(); return true; } melde("Gemeinsamer Stand ist eingerichtet"); verbinden(); }
+  if (m[1] === code) return false; // schon eingerichtet: normal weiter und verbinden
+  if (code) { besuche = {}; merk.setz("besuche", {}); merk.setz("wartet", []); } // nichts aus einer anderen Gruppe mitnehmen
+  code = m[1]; merk.setz("code", code); if (leitung) { location.reload(); return true; }
+  melde("Gemeinsamer Stand ist eingerichtet"); verbinden(); zeichne();
   return true;
 }
 const planer = routenplaner({ $, esc, fahrt, merk, melde, setze, zeichne, oeffneBlatt, blatt, hatWarm, istFavorit, noeGilt, THERMEN, NACH, LAND,

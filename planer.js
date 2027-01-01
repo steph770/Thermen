@@ -1,6 +1,6 @@
 // Rechenkern des Routenplaners, ohne Oberfläche. Alle Zeiten sind Minuten ab Mitternacht des Abfahrtstags.
-import { IDS, MIN, VELM } from "./wege.js?v=6";
-import { ZEITEN } from "./zeiten.js?v=6";
+import { IDS, MIN, VELM } from "./wege.js?v=7";
+import { ZEITEN } from "./zeiten.js?v=7";
 
 const N = IDS.length, NR = new Map(IDS.map((id, i) => [id, i]));
 export const TAG = 1440, WECHSEL = 30;

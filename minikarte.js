@@ -60,7 +60,7 @@ export function minikarten(merk) {
       return { an, lang: s[s.length - 1], proben: Array.from({ length: 41 }, (_, i) => an(i / 40)) };
     });
     spuren.map((_, i) => i).sort((a, b) => spuren[a].lang - spuren[b].lang).forEach((i) => {
-      const text = kurz(zeiten[i]), b = text.length * 6.3 + 14, h = 20; let best = null;
+      const text = kurz(zeiten[i]), b = text.length * 5.9 + 13, h = 20; let best = null;
       for (const t of [0.5, 0.42, 0.58, 0.34, 0.66, 0.26, 0.74, 0.18, 0.82]) {
         const [x, y] = spuren[i].an(t);
         for (const [dx, dy] of [[0, 0], [0, -15], [0, 15], [b / 2 + 5, 0], [-b / 2 - 5, 0], [0, -27], [0, 27], [b / 2 + 17, -12], [-b / 2 - 17, -12], [b / 2 + 17, 12], [-b / 2 - 17, 12]]) {

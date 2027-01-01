@@ -1,6 +1,6 @@
 // Ansicht „Route“: eigene Route mit Anschluss-Vorschlägen und fertige Routen
-import * as P from "./planer.js?v=6";
-import { minikarten, pin } from "./minikarte.js?v=6";
+import * as P from "./planer.js?v=7";
+import { minikarten, pin } from "./minikarte.js?v=7";
 
 const REGELN = [["noe", "NÖ-Card einlösen"], ["zeit", "Lange Saunatage"], ["weg", "Wenig Fahrzeit"]];
 const ETAPPEN = [[60, "1 Std."], [90, "1,5 Std."], [150, "2,5 Std."], [240, "4 Std."], [0, "egal"]];
@@ -33,7 +33,7 @@ export function route(k) {
   const tagName = (s, lang = true) => P.ausTag(s).toLocaleDateString("de-AT", lang ? { weekday: "long", day: "numeric", month: "long" } : { weekday: "short" });
   const wtag = (s) => P.ausTag(s).toLocaleDateString("de-AT", { weekday: "long" });
   const dauer = (m) => fahrt(Math.round(m / 5) * 5).replace(/ /g, "\u00a0");
-  const geld = (s) => (!s.summe && !s.offen ? "Eintritt gratis" : s.summe ? `ca. ${Math.round(s.summe)} € pro Person${s.offen ? `, ${s.offen === 1 ? "ein Preis" : `${s.offen} Preise`} unbekannt` : ""}` : "");
+  const geld = (s) => (!s.summe && !s.offen ? "Eintritt gratis" : s.summe ? `ca.\u00a0${Math.round(s.summe)}\u00a0€ pro Person${s.offen ? `, ${s.offen === 1 ? "ein Preis" : `${s.offen} Preise`} unbekannt` : ""}` : "");
   const summe = (e) => [`${dauer(e.sauna)} Sauna`, `${dauer(e.fahrtGesamt)} Fahrt`, e.noe ? `<span class="nb">${e.noe}-mal NÖ-Card</span>` : "", geld(e.kosten)].filter(Boolean).join(", ");
   const spanne = (f) => `${uhrzeit(f.von)} bis ${uhrzeit(f.bis)}`;
 
