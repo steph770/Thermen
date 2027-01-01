@@ -171,7 +171,7 @@ function sprosse(x, blau) {
 }
 function detailHtml(t) {
   const a = t.bi.filter((b) => b.w === "a"), s = t.bi.filter((b) => b.w === "s"), frei = t.bi.filter((b) => b.q), betr = t.bi.length > frei.length;
-  const TEXT = { nackt: ["Textilfrei", ""], gemischt: ["Teils textilfrei", "Zonen oder Tage mit Badekleidung"], badekleidung: ["Mit Badekleidung", ""], "?": ["Keine Angabe", t.l === "AT" || t.l === "DE" ? "Hierzulande meist textilfrei" : ""] }[t.t];
+  const TEXT = { nackt: ["Textilfrei", ""], gemischt: ["Teils textilfrei", "Zonen oder Tage mit Badekleidung"], badekleidung: ["Mit Badekleidung", ""], "?": ["Keine Angabe", t.l === "AT" || t.l === "DE" ? "In Österreich und Bayern meist textilfrei" : ""] }[t.t];
   const orte = encodeURIComponent(`${t.n}, ${t.o}`);
   const becken = t.t === "badekleidung" ? '<p class="unter">In diesem Bad gilt überall Badekleidung, es gibt keinen Nacktbereich mit Becken.</p>'
     : !t.b ? '<p class="unter">Der Betreiber nennt keine Becken im Saunabereich.</p>'
