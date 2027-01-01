@@ -15,11 +15,10 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
-      - run: pip install -q requests beautifulsoup4 lxml pillow
+      - run: pip install -q requests beautifulsoup4 lxml pillow playwright
       - run: |
-          if [ ! -f recherche/orte.json ]; then python recherche/orte.py & fi
-          python recherche/lesen.py "$(cat recherche/NUR 2>/dev/null)"
-          wait
+          split -n l/3 recherche/tief.tsv /tmp/a_ ; split -n l/3 recherche/tief2.tsv /tmp/b_
+          for f in /tmp/a_* /tmp/b_*; do timeout 1500 python recherche/tief.py "$f" recherche/tief & done; wait
       - if: always()
         run: |
           git config user.name "thermen-recherche"
