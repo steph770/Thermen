@@ -1,8 +1,8 @@
-import { THERMEN, STAND } from "./daten.js?v=7";
-import { verbinde } from "./sync.js?v=7";
-import config from "./firebase-config.js?v=7";
-import { route as routenplaner } from "./route.js?v=7";
-import { zeitenVon } from "./planer.js?v=7";
+import { THERMEN, STAND } from "./daten.js?v=8";
+import { verbinde } from "./sync.js?v=8";
+import config from "./firebase-config.js?v=8";
+import { route as routenplaner } from "./route.js?v=8";
+import { zeitenVon } from "./planer.js?v=8";
 
 const $ = (s, w = document) => w.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -32,6 +32,10 @@ const istFavorit = (t) => !!(besuche[t.id] || {}).fav;
 const notizen = (t) => Object.entries(besuche[t.id] || {}).filter(([f, w]) => f.startsWith("k_") && w && w.t).map(([f, w]) => ({ f, ...w })).sort((a, b) => (a.z || 0) - (b.z || 0));
 // Manche NÖ-Card-Leistungen gelten nur in einem Teil der Saison (Monat-Tag von/bis)
 const pausiert = (t, d = iso(heute())) => { if (!t.noe || !t.noe[3]) return false; const h = d.slice(5); return h < t.noe[3].slice(5) || h > t.noe[4].slice(5); };
+// Ganz gedeckt: Sauna inklusive und ohne Stundenlimit (dunkelgelb). Sonst Aufpreis oder Zeitlimit (hellgelb)
+const noeVoll = (t) => !!t.noe && t.noe[0] === "inkl" && !t.nl;
+const noeKl = (t) => (noeVoll(t) ? "ganz" : "teil");
+const noeText = (t) => `NÖ-Card, ${t.noe[0] === "inkl" ? "Sauna gratis" : "Sauna mit Aufpreis"}${t.nl ? `, ${t.nl} Std.` : ""}`;
 const noeGilt = (t, d) => !!t.noe && !pausiert(t, d) && !(besuche[t.id] || {})[`n${saisonJahr(ausIso(d))}`];
 
 // ---------- Zustand ----------
@@ -74,7 +78,7 @@ function preisText(t) {
 function marken(t) {
   const m = [], d = warDort(t);
   if (d) m.push(`<span class="marke war">Eingelöst ${ausIso(d).toLocaleDateString("de-AT", { day: "numeric", month: "numeric", year: "numeric" })}</span>`);
-  if (t.noe) m.push(t.noe[0] === "inkl" ? '<span class="marke noe">NÖ-Card, Sauna gratis</span>' : '<span class="marke noe schwach">NÖ-Card, Sauna mit Aufpreis</span>');
+  if (t.noe) m.push(`<span class="marke noe ${noeKl(t)}">${noeText(t)}</span>`);
   if (t.wc[0] !== "nein") m.push(`<span class="marke">WellCard${t.wc[0] === "teil" ? " mit Einschränkung" : ""}</span>`);
   if (t.vc) m.push('<span class="marke">Vitality Club</span>');
   if (t.bar === "ja") m.push('<span class="marke">Saunabar</span>');
@@ -157,17 +161,17 @@ function zeigeNoe() {
       ${d ? `<p class="da">Eingelöst am ${schoen(d)}</p>` : p ? `<p class="pause">Derzeit nicht gültig, nur ${tagMonat(t.noe[3])} bis ${tagMonat(t.noe[4])}</p>` : ""}</button>
       <a class="hin" ${noeZiel(t)} aria-label="${esc(t.n)} ${ANDROID ? "in der NÖ-Card-App" : "auf niederoesterreich-card.at"} öffnen"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4H4v12h12v-4M11.5 3.5h5v5M16 4l-7 7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>`;
   };
-  const gruppe = (k, n, u) => { const l = alle.filter((t) => t.noe[0] === k); return `<h2 class="gruppe">${n}</h2><p>${u}</p><div class="ziele">${l.map(zeile).join("")}</div>`; };
+  const gruppe = (k, n, u) => { const l = alle.filter((t) => noeKl(t) === k); return `<h2 class="gruppe ${k}">${n}</h2><p>${u}</p><div class="ziele noe ${k}">${l.map(zeile).join("")}</div>`; };
   $("#inhalt").innerHTML = `<div class="saison"><p class="gross">${da} von ${alle.length} eingelöst</p><p>Saison ${j}/${String(j + 1).slice(2)}, ${rest === 0 ? "heute ist der letzte Tag" : `noch ${rest} ${rest === 1 ? "Tag" : "Tage"} bis 31. März`}</p><div class="balken"><i style="width:${(da / alle.length) * 100}%"></i></div></div>
-    ${gruppe("inkl", "Sauna inklusive", "Hier ist die Sauna mit der Karte gratis.")}${gruppe("auf", "Sauna gegen Aufpreis", "Das Bad ist gratis, die Sauna kostet extra.")}
+    ${gruppe("ganz", "Sauna inklusive, den ganzen Tag", "Hier zahlt ihr mit der Karte nichts dazu.")}${gruppe("teil", "Mit Aufpreis oder Zeitlimit", "Die Sauna kostet extra oder die Karte gilt nur ein paar Stunden.")}
     <p class="fuss">Hier stehen nur Ziele, bei denen die Sauna gratis ist oder gegen Aufpreis dazukommt. Der Pfeil rechts öffnet den Eintrag ${ANDROID ? "in der NÖ-Card-App" : "auf niederoesterreich-card.at"}. Jedes Ziel gilt einmal pro Saison. Am 1. April beginnt die neue Saison, dann sind alle Häkchen wieder offen. Die Einträge der alten Saison bleiben gespeichert. Angaben laut niederoesterreich-card.at, Stand ${STAND}.${j > 2026 ? " Die Leistungen stammen noch aus der Saison 2026/27." : ""}</p>`;
 }
 let kartenstand = null;
-const FARBE = (t) => (t.noe ? "#E0A800" : t.wc[0] !== "nein" ? "#1F6F6B" : "#3E8FB0");
+const FARBE = (t) => (t.noe ? (noeVoll(t) ? "#D39600" : "#FFE15C") : t.wc[0] !== "nein" ? "#1F6F6B" : "#3E8FB0");
 function zeigeKarte() {
   const l = treffer();
   if (!karte || !$("#karte")) {
-    $("#inhalt").innerHTML = `<div class="kartenfeld"><div id="karte"></div></div><div class="legende"><span><i style="--c:#E0A800"></i>NÖ-Card</span><span><i style="--c:#1F6F6B"></i>WellCard</span><span><i style="--c:#3E8FB0"></i>Ohne Karte</span><span><i class="favpunkt"></i>Favorit</span><span id="kartenzahl"></span></div>`;
+    $("#inhalt").innerHTML = `<div class="kartenfeld"><div id="karte"></div></div><div class="legende"><span><i style="--c:#D39600"></i>NÖ-Card, Sauna gratis</span><span><i style="--c:#FFE15C"></i>NÖ-Card, Aufpreis oder Zeitlimit</span><span><i style="--c:#1F6F6B"></i>WellCard</span><span><i style="--c:#3E8FB0"></i>Ohne Karte</span><span><i class="favpunkt"></i>Favorit</span><span id="kartenzahl"></span></div>`;
     if (!window.L) { $("#karte").innerHTML = '<div class="leer">Die Karte konnte nicht geladen werden.</div>'; return; }
     karte = L.map("karte", { zoomControl: false, zoomSnap: 0.25, attributionControl: true }).setView([47.9, 15.6], 7);
     L.control.zoom({ position: "bottomright" }).addTo(karte);
@@ -191,7 +195,7 @@ function abhakenHtml(t) {
   const titel = "NÖ-Card eingelöst";
   const unter = d ? schoen(d) : `Saison ${j}/${String(j + 1).slice(2)}, noch offen`;
   const max = iso(heute()) < bis ? iso(heute()) : bis;
-  return `<button type="button" class="abhaken noe" role="checkbox" aria-checked="${!!d}" data-haken="${t.id}"><span class="haken" aria-checked="${!!d}">${HAKEN}</span><span><strong>${titel}</strong><small>${unter}</small></span></button>
+  return `<button type="button" class="abhaken noe ${noeKl(t)}" role="checkbox" aria-checked="${!!d}" data-haken="${t.id}"><span class="haken" aria-checked="${!!d}">${HAKEN}</span><span><strong>${titel}</strong><small>${unter}</small></span></button>
     ${d ? `<label class="datum">Anderer Tag <input type="date" value="${d}" min="${von}" max="${max}" data-datum="${t.id}"></label>` : ""}`;
 }
 function sprosse(x, blau) {
@@ -220,7 +224,7 @@ function detailHtml(t) {
     <section><h3>Saunen</h3><p class="unter">${t.sn ? `${t.sn}${t.sg ? " laut Betreiber" : ""}, samt Dampfbädern und Infrarot${t.sg && t.s.length < t.sn ? ". Nicht alle sind einzeln angeführt" : ""}` : "Der Betreiber nennt keine genaue Anzahl"}</p>${t.s.length ? `<ul class="sprossen">${t.s.map((x) => sprosse(x)).join("")}</ul>` : ""}</section>
     <section><h3>Becken im Saunabereich</h3>${becken}</section>
     <section><h3>Eure Karten</h3>
-      ${t.noe ? `<div class="kasten noe"><h4>NÖ-Card: ${esc(t.noe[1])}</h4><p>${esc(t.noe[2] || "Einmal pro Saison.")}</p><div class="links"><a class="knopf" ${noeZiel(t)}>${ANDROID ? "In der NÖ-Card-App öffnen" : "NÖ-Card-Eintrag öffnen"}</a>${ANDROID ? `<a class="knopf" href="${noeWeb(t)}" target="_blank" rel="noopener">Eintrag auf der Webseite</a>` : ""}</div></div>` : t.l === "AT" ? '<div class="kasten"><h4>Keine NÖ-Card</h4><p>Nicht im Programm der Niederösterreich-Card.</p></div>' : ""}
+      ${t.noe ? `<div class="kasten noe ${noeKl(t)}"><h4>NÖ-Card: ${esc(t.noe[1])}</h4><p>${esc(t.noe[2] || "Einmal pro Saison.")}</p><div class="links"><a class="knopf" ${noeZiel(t)}>${ANDROID ? "In der NÖ-Card-App öffnen" : "NÖ-Card-Eintrag öffnen"}</a>${ANDROID ? `<a class="knopf" href="${noeWeb(t)}" target="_blank" rel="noopener">Eintrag auf der Webseite</a>` : ""}</div></div>` : t.l === "AT" ? '<div class="kasten"><h4>Keine NÖ-Card</h4><p>Nicht im Programm der Niederösterreich-Card.</p></div>' : ""}
       <div class="kasten"><h4>${wc}</h4><p>${esc(t.wc[1] || "Steht nicht auf der Partnerliste der WellCard.")}</p></div>
       ${t.vc ? `<div class="kasten"><h4>Vitality Club gilt</h4><p>Therme der VAMED Vitality World: mit der VitalityClub-App Punkte sammeln und Gutscheine einlösen, die Mitgliedschaft ist kostenlos.${t.id === "laa" ? " Viele Gutscheine gelten in den Schulferien nicht, zuletzt von 24. Dezember bis 6. Jänner." : " Gutscheine können in den Ferien gesperrt sein, vorher nachfragen."}</p></div>` : ""}</section>
     ${notizHtml(t)}
@@ -416,7 +420,7 @@ function einladungPruefen() {
   melde("Gemeinsamer Stand ist eingerichtet"); verbinden(); zeichne();
   return true;
 }
-const planer = routenplaner({ $, esc, fahrt, merk, melde, setze, zeichne, oeffneBlatt, blatt, hatWarm, istFavorit, noeGilt, THERMEN, NACH, LAND,
+const planer = routenplaner({ $, esc, fahrt, merk, melde, setze, zeichne, oeffneBlatt, blatt, hatWarm, istFavorit, noeGilt, noeKl, THERMEN, NACH, LAND,
   besuche: () => besuche, saison: (d) => saisonJahr(d ? ausIso(d) : heute()), stempel: () => JSON.stringify(Object.entries(besuche).filter(([i]) => i !== "_route").map(([i, b]) => [i, b.fav, Object.keys(b).filter((f) => /^n\d/.test(f) && b[f])])) });
 zeichne();
 if (!einladungPruefen()) { route(); verbinden(); }

@@ -1,6 +1,6 @@
 :root{
   --dampf:#EEF3F1;--flaeche:#fff;--tinte:#10302E;--leise:#54706D;--linie:#D3DFDB;--kachel:#1F6F6B;--kachel-hell:#DCEBE8;
-  --sole:#3E8FB0;--sole-hell:#DCEDF4;--glut1:#F2B84B;--glut2:#E9832F;--glut3:#D6452B;--gelb:#FFD94A;--gelb-tinte:#3B2F00;--warn:#9A3412;--warn-fl:#FDEBDD;
+  --sole:#3E8FB0;--sole-hell:#DCEDF4;--glut1:#F2B84B;--glut2:#E9832F;--glut3:#D6452B;--gelb:#FFD94A;--gelb-tinte:#3B2F00;--noe-voll:#DDA012;--noe-teil:#FFEC94;--noe-rand:#E6CB4E;--warn:#9A3412;--warn-fl:#FDEBDD;
   --r:14px;--schatten:0 1px 0 rgba(16,48,46,.06);
   color-scheme:light;
 }
@@ -57,8 +57,12 @@ main{padding:4px 16px 0;outline:none}
 .fakten{font-size:13px;margin-top:8px}
 .marken{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .marke{font-size:11.5px;font-weight:600;padding:3px 9px;border-radius:7px;background:var(--kachel-hell);color:var(--tinte)}
-.marke.noe{background:var(--gelb);color:var(--gelb-tinte)}
-.marke.noe.schwach{background:none;box-shadow:inset 0 0 0 1.5px var(--gelb);color:var(--tinte)}
+/* NÖ-Card: dunkelgelb = Sauna ganztags inklusive, hellgelb = Aufpreis oder Zeitlimit */
+.marke.noe.ganz,.nmarke.ganz{background:var(--noe-voll);color:#2B2100}
+.marke.noe.teil,.nmarke.teil{background:var(--noe-teil);color:var(--gelb-tinte);box-shadow:inset 0 0 0 1px var(--noe-rand)}
+.nmarke{display:inline-block;font-size:11.5px;font-weight:650;line-height:1.5;padding:0 6px;border-radius:5px;margin-left:3px;white-space:nowrap}
+.ziele.noe .ziel{box-shadow:inset 6px 0 0 var(--noe-voll)}
+.ziele.noe.teil .ziel{box-shadow:inset 6px 0 0 var(--noe-teil)}
 .marke.war{background:var(--kachel);color:var(--flaeche)}
 .marke.warn{background:var(--warn-fl);color:var(--warn)}
 
@@ -146,7 +150,8 @@ main{padding:4px 16px 0;outline:none}
 .kopfteil .ort{font-size:14px;margin-top:4px}
 .kopfteil .x{margin-top:10px}
 .abhaken{display:flex;align-items:center;gap:12px;width:100%;margin-top:16px;padding:12px 14px;border-radius:16px;background:var(--flaeche);border:2px solid var(--linie);min-height:64px}
-.abhaken.noe{border-color:var(--gelb)}
+.abhaken.noe{border-color:var(--noe-voll)}
+.abhaken.noe.teil{border-color:var(--noe-rand)}
 .abhaken .haken{width:auto;pointer-events:none}
 .abhaken strong{display:block;font-weight:650;line-height:1.25}
 .abhaken small{font-size:12.5px;color:var(--leise)}
@@ -173,8 +178,9 @@ dl{margin:0}
 .kasten h4{margin:0 0 3px;font-size:14px;font-weight:650}
 .kasten p{font-size:13px}
 .kasten .links{margin-top:12px;grid-template-columns:1fr}
-.kasten .links .knopf{grid-column:auto}
-.kasten.noe{box-shadow:inset 0 0 0 2px var(--gelb)}
+.kasten .links .knopf,.kasten .links .knopf:first-child{grid-column:auto}
+.kasten.noe{box-shadow:inset 6px 0 0 var(--noe-voll);overflow:hidden;padding-left:20px}
+.kasten.noe.teil{box-shadow:inset 6px 0 0 var(--noe-teil)}
 .hinweis{background:var(--warn-fl);color:var(--warn);border-radius:14px;padding:12px 14px;font-size:13px;margin:16px 16px 0}
 .links{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
 .links .knopf{text-align:center;line-height:1.2;padding:8px 10px}
@@ -209,6 +215,7 @@ dl{margin:0}
 .marke.herz{background:none;box-shadow:inset 0 0 0 1.5px var(--glut3)}
 .marke.notiz{background:none;box-shadow:inset 0 0 0 1.5px var(--linie)}
 .nadel.fav{outline:3px solid var(--glut3);outline-offset:1px;opacity:1}
+.legende i{box-shadow:inset 0 0 0 1px rgba(60,45,0,.22)}
 .legende i.favpunkt{background:none;box-shadow:inset 0 0 0 3px var(--glut3)}
 .zurroute{width:100%;margin-top:10px}
 

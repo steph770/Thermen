@@ -1,6 +1,6 @@
 // Ansicht „Route“: eigene Route mit Anschluss-Vorschlägen und fertige Routen
-import * as P from "./planer.js?v=7";
-import { minikarten, pin } from "./minikarte.js?v=7";
+import * as P from "./planer.js?v=8";
+import { minikarten, pin } from "./minikarte.js?v=8";
 
 const REGELN = [["noe", "NÖ-Card einlösen"], ["zeit", "Lange Saunatage"], ["weg", "Wenig Fahrzeit"]];
 const ETAPPEN = [[60, "1 Std."], [90, "1,5 Std."], [150, "2,5 Std."], [240, "4 Std."], [0, "egal"]];
@@ -51,7 +51,7 @@ export function route(k) {
   function kartenmarken(f) {
     const t = f.t, m = [];
     if (k.istFavorit(t)) m.push('<span class="marke herz">Favorit</span>');
-    if (f.noe) m.push(`<span class="marke noe">NÖ-Card, ${t.noe[0] === "inkl" ? "Sauna gratis" : "Sauna mit Aufpreis"}${f.begrenzt ? `, ${t.nl} Std.` : ""}</span>`);
+    if (f.noe) m.push(`<span class="marke noe ${k.noeKl(t)}">NÖ-Card, ${t.noe[0] === "inkl" ? "Sauna gratis" : "Sauna mit Aufpreis"}${f.begrenzt ? `, ${t.nl} Std.` : ""}</span>`);
     if (t.wc[0] !== "nein") m.push('<span class="marke">WellCard</span>');
     if (t.vc) m.push('<span class="marke">Vitality Club</span>');
     return m.length ? `<div class="marken">${m.join("")}</div>` : "";
@@ -136,7 +136,7 @@ export function route(k) {
     const fahrtzeile = (m, text) => `<li class="etappe2"><b>${dauer(m)}</b>${text}</li>`;
     return `<article class="tourtipp"><p class="summe">${summe(e)}</p><div class="rkarte ${e.tage.length > 4 ? "hoch" : ""}" data-karte="${i}"></div>
       <ol class="stationen"><li class="station">${pin("")}<p>${ab}</p></li>${e.tage.map((f, j) => `${fahrtzeile(f.fahrt, f.art === "vorabend" ? " am Vorabend" : f.art === "morgens" ? ` ab ${uhrzeit(f.los)}` : "")}
-        <li class="station">${pin(j + 1)}<button type="button" class="zeile" data-auf="${f.t.id}"><strong>${esc(f.t.n)}</strong><span>${wtag(f.datum)}, Sauna ${spanne(f)}${f.noe ? `, <span class="nb">NÖ-Card${f.begrenzt ? ` ${f.t.nl} Std.` : ""}</span>` : ""}</span></button></li>`).join("")}
+        <li class="station">${pin(j + 1)}<button type="button" class="zeile" data-auf="${f.t.id}"><strong>${esc(f.t.n)}</strong><span>${wtag(f.datum)}, Sauna ${spanne(f)}${f.noe ? ` <b class="nmarke ${k.noeKl(f.t)}">NÖ-Card${f.begrenzt ? ` ${f.t.nl} Std.` : ""}</b>` : ""}</span></button></li>`).join("")}
         ${fahrtzeile(h.fahrt, ` ${h.spaetestens ? "spätestens " : ""}ab ${uhrzeit(h.los)}`)}<li class="station">${pin("")}<p>${an}</p></li></ol>
       <button type="button" class="knopf haupt" data-r="nimm" data-i="${i}">Diese Route übernehmen</button></article>`;
   }
