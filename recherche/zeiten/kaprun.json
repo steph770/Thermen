@@ -1,0 +1,9 @@
+{
+"id": "kaprun",
+"seiten": {},
+"fehler": [
+"https://www.tauernspakaprun.com/de TimeoutError",
+"https://www.tauernspakaprun.com/de/therme/spa-saunawelt TimeoutError",
+"https://www.tauernspakaprun.com/de/therme/preise-oeffnungszeiten TimeoutError"
+]
+}

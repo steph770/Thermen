@@ -1,0 +1,6961 @@
+{
+"therme-wien": {
+"oh": [
+{
+"name": "Therme Wien",
+"opening_hours": "Mo-Su 09:00-22:00",
+"amenity": "public_bath",
+"fee": "yes",
+"website": "https://www.thermewien.at",
+"km": 0.01,
+"p": [
+48.14385,
+16.40126
+]
+}
+],
+"platz": [
+{
+"name": "Reisemobil-Stellplatz Wien",
+"opening_hours": "24/7",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "25 EUR",
+"website": "https://www.reisemobilstellplatz-wien.at/",
+"tents": "no",
+"capacity": "167",
+"power_supply": "yes",
+"seasonal": "no",
+"km": 6.41,
+"p": [
+48.13615,
+16.31597
+]
+},
+{
+"name": "MICAMPA Wien Donau",
+"opening_hours": "Apr-Oct 08:00-20:00",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://micampa.com/standort-wien-donau/",
+"caravans": "yes",
+"tents": "yes",
+"km": 8.11,
+"p": [
+48.21005,
+16.44685
+]
+}
+]
+},
+"roemertherme": {
+"oh": [],
+"platz": []
+},
+"linsberg": {
+"oh": [
+{
+"name": "Therme Linsberg Asia",
+"opening_hours": "Mo-Th,Su 09:00-22:00; Fr-Sa 09:00-23:00",
+"leisure": "water_park",
+"website": "https://www.linsbergasia.at/",
+"km": 0.01,
+"p": [
+47.73287,
+16.20527
+]
+}
+],
+"platz": []
+},
+"laa": {
+"oh": [
+{
+"name": "freilich Hotel - digitaler self check in",
+"opening_hours": "Mo-Sa 00:00-23:59; Su 00:01-23:58",
+"tourism": "hotel",
+"website": "https://www.freilich.at/",
+"km": 0.33,
+"p": [
+48.72557,
+16.40003
+]
+},
+{
+"name": "Therme Laa an der Thaya",
+"opening_hours": "Mo-Su 09:00-22:00",
+"leisure": "water_park",
+"amenity": "public_bath",
+"fee": "yes",
+"website": "https://www.therme-laa.at/cs/wellness-hotel.html",
+"km": 0.23,
+"p": [
+48.72302,
+16.39377
+]
+}
+],
+"platz": [
+{
+"name": "Tábořiště Hevlín",
+"tourism": "camp_site",
+"website": "http://pujcovna.vodaci.org/taboriste",
+"km": 2.55,
+"p": [
+48.74368,
+16.38018
+]
+}
+]
+},
+"gmuend": {
+"oh": [],
+"platz": [
+{
+"name": "Campingplatz Sole-Felsen-Bad",
+"tourism": "camp_site",
+"website": "https://www.sole-felsen-bad.at/",
+"caravans": "yes",
+"tents": "yes",
+"km": 2.25,
+"p": [
+48.75813,
+14.99269
+]
+},
+{
+"name": "Stellplatz Sole-Felsen-Bad Gmünd",
+"tourism": "caravan_site",
+"fee": "no",
+"caravans": "yes",
+"tents": "no",
+"capacity": "14",
+"power_supply": "yes",
+"km": 2.21,
+"p": [
+48.75871,
+14.99285
+]
+},
+{
+"name": "Camping Waldenstein",
+"opening_hours": "Apr-Oct",
+"tourism": "caravan_site",
+"charge": "23 EUR",
+"website": "https://camping-waldenstein.at/campingplatz/",
+"motorhome": "yes",
+"caravans": "yes",
+"capacity": "12",
+"power_supply": "yes",
+"km": 6.53,
+"p": [
+48.72463,
+15.02155
+]
+},
+{
+"name": "Wohnmobilstellplatz Kulturhaus in Schrems",
+"tourism": "caravan_site",
+"fee": "no",
+"tents": "no",
+"power_supply": "no",
+"km": 7.31,
+"p": [
+48.79217,
+15.0683
+]
+},
+{
+"name": "Wohnmobilstellplatz Schrems Moorbad",
+"tourism": "caravan_site",
+"fee": "no",
+"tents": "no",
+"capacity": "4",
+"km": 8.05,
+"p": [
+48.79582,
+15.077
+]
+}
+]
+},
+"goestling": {
+"oh": [
+{
+"name": "Ybbstaler Solebad",
+"opening_hours": "09:00-22:00",
+"leisure": "water_park",
+"website": "https://www.ybbstaler-solebad.at/",
+"km": 0.01,
+"p": [
+47.81009,
+14.93377
+]
+}
+],
+"platz": [
+{
+"name": "Krenn Camping-Stellplatz",
+"opening_hours": "week 01-53",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "21 EUR",
+"website": "https://camping-stellplatz.at/",
+"tents": "yes",
+"capacity": "20",
+"power_supply": "yes",
+"km": 0.61,
+"p": [
+47.80695,
+14.94065
+]
+}
+]
+},
+"stmartins": {
+"oh": [],
+"platz": [
+{
+"name": "Mobilheimpl. St.Andrä/Zicksee",
+"tourism": "camp_site",
+"km": 2.07,
+"p": [
+47.78939,
+16.91631
+]
+},
+{
+"name": "Zicksee",
+"tourism": "camp_site",
+"website": "https://www.zicksee-camping.at/",
+"caravans": "yes",
+"tents": "yes",
+"km": 1.65,
+"p": [
+47.79339,
+16.91423
+]
+},
+{
+"name": "Strandcamping Podersdorf am See",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.strandcamping-podersdorfamsee.at/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 8.55,
+"p": [
+47.85242,
+16.82418
+]
+},
+{
+"tourism": "camp_site",
+"caravans": "no",
+"tents": "no",
+"km": 8.52,
+"p": [
+47.84896,
+16.82117
+]
+},
+{
+"name": "Camping-Paula",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://camping-paula.com/",
+"access": "yes",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 4.24,
+"p": [
+47.84542,
+16.92853
+]
+},
+{
+"name": "Weingut Sloboda Wohnmobilstellplatz",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "25 EUR",
+"website": "https://sloboda.at/stellplaetze/",
+"power_supply": "yes",
+"km": 8.02,
+"p": [
+47.85036,
+16.83071
+]
+},
+{
+"name": "Campingplatz Pusztasee Andau",
+"opening_hours": "Apr 15-Oct 15",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "http://www.andau.info/camping.10.0.html",
+"access": "yes",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 8.08,
+"p": [
+47.77517,
+17.01459
+]
+},
+{
+"name": "Wohnmobilstellplatz Podersdorf am See",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "25 EUR",
+"website": "https://www.hfettl-wein.at/stellplaetze/",
+"capacity": "5",
+"power_supply": "yes",
+"km": 8.46,
+"p": [
+47.85689,
+16.83082
+]
+},
+{
+"name": "Weingut Schaller vom See Wohnmobilstellplatz",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "25 EUR",
+"website": "https://www.schallervomsee.at/stellplaetze/",
+"power_supply": "yes",
+"km": 7.47,
+"p": [
+47.84983,
+16.83926
+]
+}
+]
+},
+"sonnentherme": {
+"oh": [],
+"platz": [
+{
+"name": "Bene-hegy Camping",
+"tourism": "camp_site",
+"km": 7.45,
+"p": [
+47.39898,
+16.67683
+]
+},
+{
+"name": "Camping Sonnenland",
+"tourism": "camp_site",
+"website": "https://camping-sonnenland.at",
+"caravans": "yes",
+"tents": "yes",
+"km": 1.28,
+"p": [
+47.46739,
+16.64071
+]
+},
+{
+"tourism": "camp_site",
+"km": 5.23,
+"p": [
+47.43327,
+16.70954
+]
+},
+{
+"name": "Ottó Camping és Horgásztó",
+"tourism": "camp_site",
+"km": 8.75,
+"p": [
+47.39635,
+16.71553
+]
+}
+]
+},
+"avita": {
+"oh": [],
+"platz": [
+{
+"name": "Thermencamp",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.thermencamping.at/",
+"access": "yes",
+"caravans": "yes",
+"tents": "yes",
+"km": 0.48,
+"p": [
+47.33978,
+16.2191
+]
+},
+{
+"name": "Paradies 49, mein Freiraum",
+"tourism": "camp_site",
+"website": "www.paradies49.at",
+"km": 7.96,
+"p": [
+47.40242,
+16.26474
+]
+}
+]
+},
+"stegersbach": {
+"oh": [],
+"platz": [
+{
+"name": "Campingplatz Rauchwart",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://rauchwart.at/campingplatz/",
+"caravans": "yes",
+"tents": "yes",
+"km": 5.67,
+"p": [
+47.13239,
+16.22255
+]
+},
+{
+"name": "Camping Schloss Burgau",
+"tourism": "camp_site",
+"website": "https://www.campingburgau.at",
+"access": "permissive",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 5.68,
+"p": [
+47.14619,
+16.09909
+]
+}
+]
+},
+"waltersdorf": {
+"oh": [
+{
+"name": "Heiltherme Bad Waltersdorf",
+"opening_hours": "Mo-Th,Sa,PH 08:30-22:00; Fr 08:30-23:00; Su 08:30-21:00",
+"leisure": "water_park",
+"km": 0.18,
+"p": [
+47.16906,
+16.02731
+]
+}
+],
+"platz": [
+{
+"name": "Camping Schloss Burgau",
+"tourism": "camp_site",
+"website": "https://www.campingburgau.at",
+"access": "permissive",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 5.96,
+"p": [
+47.14619,
+16.09909
+]
+},
+{
+"name": "Thermenlandcamping Bad Waltersdorf",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "http://camping-bad-waltersdorf.at/",
+"access": "yes",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 1.05,
+"p": [
+47.16196,
+16.02235
+]
+}
+]
+},
+"h2o": {
+"oh": [
+{
+"name": "H2O Therme",
+"opening_hours": "Su-Th 09:00-21:30; Fr-Sa 09:00-22:00",
+"amenity": "public_bath",
+"fee": "yes",
+"website": "https://www.hoteltherme.at",
+"km": 0.01,
+"p": [
+47.17728,
+16.00102
+]
+}
+],
+"platz": [
+{
+"name": "Camping Schloss Burgau",
+"tourism": "camp_site",
+"website": "https://www.campingburgau.at",
+"access": "permissive",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 8.07,
+"p": [
+47.14619,
+16.09909
+]
+},
+{
+"name": "Thermenlandcamping Bad Waltersdorf",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "http://camping-bad-waltersdorf.at/",
+"access": "yes",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 2.32,
+"p": [
+47.16196,
+16.02235
+]
+},
+{
+"name": "Stellplatz Kaindorf",
+"tourism": "caravan_site",
+"fee": "yes",
+"website": "https://www.stellplatz-kaindorf.at/",
+"capacity": "10",
+"power_supply": "yes",
+"seasonal": "no",
+"km": 8.91,
+"p": [
+47.22663,
+15.90695
+]
+}
+]
+},
+"blumau": {
+"oh": [
+{
+"opening_hours": "Mo-Su 10:00-22:30",
+"leisure": "sauna",
+"access": "customers",
+"nudism": "yes",
+"km": 0.26,
+"p": [
+47.12386,
+16.04753
+]
+},
+{
+"name": "Rognerbad Bad Blumau",
+"opening_hours": "Mo-Su 09:00-23:00",
+"amenity": "public_bath",
+"fee": "yes",
+"website": "https://www.blumau.com/",
+"km": 0.37,
+"p": [
+47.12395,
+16.04593
+]
+}
+],
+"platz": [
+{
+"name": "Camping Fürstenfeld",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.camping-fuerstenfeld.at/",
+"access": "yes",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 7.6,
+"p": [
+47.05639,
+16.06218
+]
+},
+{
+"name": "Camping Schloss Burgau",
+"tourism": "camp_site",
+"website": "https://www.campingburgau.at",
+"access": "permissive",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 4.34,
+"p": [
+47.14619,
+16.09909
+]
+},
+{
+"name": "Thermenlandcamping Bad Waltersdorf",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "http://camping-bad-waltersdorf.at/",
+"access": "yes",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 4.7,
+"p": [
+47.16196,
+16.02235
+]
+}
+]
+},
+"loipersdorf": {
+"oh": [
+{
+"name": "Thermenhotel Vier Jahreszeiten Loipersdorf",
+"opening_hours": "Mo-Su 07:00-22:00",
+"tourism": "hotel",
+"website": "https://www.jahreszeiten.at/",
+"km": 0.18,
+"p": [
+46.98553,
+16.11088
+]
+}
+],
+"platz": [
+{
+"name": "Wohnmobil- und Wohnwagenstellplatz",
+"tourism": "caravan_site",
+"caravans": "yes",
+"km": 1.58,
+"p": [
+46.98145,
+16.09138
+]
+},
+{
+"name": "Campingplatz Jennersdorf",
+"tourism": "camp_site",
+"fee": "yes",
+"charge": "14,50 EUR",
+"website": "https://www.camping-jennersdorf.at",
+"access": "yes",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 4.61,
+"p": [
+46.94559,
+16.13471
+]
+},
+{
+"name": "Camping Fürstenfeld",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.camping-fuerstenfeld.at/",
+"access": "yes",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 8.85,
+"p": [
+47.05639,
+16.06218
+]
+}
+]
+},
+"gleichenberg": {
+"oh": [],
+"platz": [
+{
+"name": "Genuss-Camping Bad Gleichenberg",
+"tourism": "camp_site",
+"website": "https://www.genuss-camping.at/",
+"capacity": "19",
+"power_supply": "yes",
+"km": 0.69,
+"p": [
+46.87374,
+15.89881
+]
+},
+{
+"name": "Camping im Thermenland",
+"tourism": "camp_site",
+"website": "https://bairisch-koelldorf.at",
+"km": 2.04,
+"p": [
+46.87593,
+15.93523
+]
+}
+]
+},
+"radkersburg": {
+"oh": [
+{
+"name": "Vitalhotel der Parktherme Bad Radkersburg",
+"opening_hours": "Check in: 15:00 / Check out: 11:00",
+"tourism": "hotel",
+"website": "https://www.vital-hotel.at/",
+"km": 0.17,
+"p": [
+46.68735,
+15.9799
+]
+}
+],
+"platz": [
+{
+"name": "Camping in Klöch",
+"tourism": "camp_site",
+"website": "http://www.camping-in-kloech.at",
+"km": 8.36,
+"p": [
+46.76175,
+15.96895
+]
+},
+{
+"name": "Campingplatz Radkersburg",
+"tourism": "camp_site",
+"website": "https://www.parktherme.at/camping-bad-radkersburg/",
+"km": 0.21,
+"p": [
+46.68758,
+15.97519
+]
+},
+{
+"tourism": "camp_site",
+"km": 1.4,
+"p": [
+46.69598,
+15.99057
+]
+},
+{
+"name": "Glamping Stariha",
+"tourism": "camp_site",
+"leisure": "resort",
+"fee": "yes",
+"website": "https://glampingstariha.com/",
+"km": 1.9,
+"p": [
+46.68245,
+15.95317
+]
+}
+]
+},
+"koeflach": {
+"oh": [],
+"platz": [
+{
+"name": "Camping Piberstein",
+"tourism": "camp_site",
+"website": "https://www.campingclub.at/campingplatz/campingplatz_piberstein",
+"caravans": "yes",
+"tents": "no",
+"km": 2.63,
+"p": [
+47.05191,
+15.06631
+]
+},
+{
+"tourism": "camp_site",
+"km": 2.68,
+"p": [
+47.05284,
+15.06355
+]
+},
+{
+"tourism": "caravan_site",
+"km": 2.57,
+"p": [
+47.05701,
+15.05984
+]
+}
+]
+},
+"grimming": {
+"oh": [
+{
+"name": "GrimmingTherme",
+"opening_hours": "Mo-Su,PH 08:00-21:30",
+"amenity": "public_bath",
+"fee": "yes",
+"contact:website": "https://www.grimming-therme.com/",
+"km": 0.01,
+"p": [
+47.54522,
+13.92914
+]
+}
+],
+"platz": [
+{
+"name": "Camping Auszeit",
+"tourism": "camp_site",
+"website": "https://www.auszeit-ausseerland.at/camping/",
+"km": 4.72,
+"p": [
+47.54881,
+13.99241
+]
+},
+{
+"name": "Camping & Pension Grimmingsicht",
+"tourism": "camp_site",
+"fee": "yes",
+"capacity": "37",
+"km": 1.27,
+"p": [
+47.55546,
+13.92187
+]
+},
+{
+"tourism": "camp_site",
+"km": 8.0,
+"p": [
+47.61616,
+13.94725
+]
+}
+]
+},
+"aussee": {
+"oh": [
+{
+"name": "Narzissentherme Bad Aussee",
+"opening_hours": "PH,Mo-Su 09:00-21:00",
+"leisure": "water_park",
+"website": "https://www.vitalresort.at/de/solebad-hotel-bad-aussee",
+"km": 0.07,
+"p": [
+47.61115,
+13.7638
+]
+}
+],
+"platz": [
+{
+"name": "Wohnmobilstellplatz Obertraun",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "32 EUR",
+"website": "https://www.obertraun.net/parken-in-obertraun/",
+"capacity": "24",
+"power_supply": "no",
+"km": 8.6,
+"p": [
+47.55901,
+13.67932
+]
+},
+{
+"name": "Camping Temel",
+"tourism": "camp_site",
+"fee": "yes",
+"charge": "23€/tent",
+"website": "https://www.camping-altaussee.com/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 2.07,
+"p": [
+47.6284,
+13.77444
+]
+},
+{
+"tourism": "camp_site",
+"website": "https://www.staudnwirt.at/campingplatz",
+"km": 3.62,
+"p": [
+47.61665,
+13.81258
+]
+},
+{
+"name": "Caravanpark Ausseerland",
+"tourism": "caravan_site",
+"amenity": "parking",
+"fee": "yes",
+"charge": "35 EUR",
+"website": "https://www.caravanpark-ausseerland.at/",
+"caravans": "no",
+"capacity": "10",
+"power_supply": "yes",
+"seasonal": "no",
+"km": 1.52,
+"p": [
+47.62199,
+13.75257
+]
+}
+]
+},
+"fohnsdorf": {
+"oh": [],
+"platz": [
+{
+"name": "50plus Campingpark Fisching",
+"tourism": "camp_site",
+"website": "https://www.camping50plus.at/",
+"caravans": "yes",
+"tents": "yes",
+"km": 5.81,
+"p": [
+47.16329,
+14.73674
+]
+},
+{
+"name": "Camping Blau",
+"tourism": "camp_site",
+"km": 6.62,
+"p": [
+47.21823,
+14.7553
+]
+},
+{
+"name": "Camping Violett",
+"tourism": "camp_site",
+"website": "https://camping-spielberg.com/",
+"km": 7.39,
+"p": [
+47.2161,
+14.76759
+]
+},
+{
+"name": "Camping Grün",
+"tourism": "camp_site",
+"website": "https://www.moitzi-spielberg.at/",
+"km": 7.53,
+"p": [
+47.21598,
+14.76959
+]
+},
+{
+"name": "Camping Blau",
+"tourism": "camp_site",
+"km": 6.36,
+"p": [
+47.21888,
+14.75093
+]
+},
+{
+"name": "Camping Blau",
+"tourism": "camp_site",
+"km": 6.36,
+"p": [
+47.22054,
+14.74979
+]
+},
+{
+"name": "Camping Blau",
+"tourism": "camp_site",
+"km": 6.33,
+"p": [
+47.21985,
+14.74985
+]
+},
+{
+"name": "Camping Blau",
+"tourism": "camp_site",
+"km": 6.48,
+"p": [
+47.21917,
+14.75257
+]
+},
+{
+"name": "Camping Blau",
+"tourism": "camp_site",
+"km": 6.33,
+"p": [
+47.2163,
+14.75224
+]
+},
+{
+"name": "Camping Blau",
+"tourism": "camp_site",
+"km": 6.53,
+"p": [
+47.21654,
+14.755
+]
+},
+{
+"tourism": "camp_site",
+"km": 6.35,
+"p": [
+47.21504,
+14.7533
+]
+},
+{
+"name": "Camping Gelb",
+"tourism": "camp_site",
+"km": 7.18,
+"p": [
+47.21667,
+14.76433
+]
+},
+{
+"name": "Camping Rot",
+"tourism": "camp_site",
+"km": 6.88,
+"p": [
+47.21749,
+14.75956
+]
+},
+{
+"name": "Dorfer",
+"tourism": "camp_site",
+"website": "https://gabi-dorfer-zimmervermietung.webnode.at/",
+"tents": "yes",
+"km": 6.85,
+"p": [
+47.20091,
+14.76537
+]
+},
+{
+"name": "Schitterhof CAMPING WEISS",
+"tourism": "camp_site",
+"fee": "yes",
+"charge": "35 Euro",
+"access": "customers",
+"caravans": "yes",
+"tents": "yes",
+"km": 8.06,
+"p": [
+47.21419,
+14.77797
+]
+}
+]
+},
+"leoben": {
+"oh": [
+{
+"name": "Asia Spa Leoben",
+"opening_hours": "Mo-Fr 10:00-21:00; Sa 09:00-21:00",
+"leisure": "water_park",
+"fee": "yes",
+"website": "https://www.asiaspa.at/",
+"km": 0.02,
+"p": [
+47.3868,
+15.09697
+]
+},
+{
+"name": "Gasthof Altmann",
+"opening_hours": "Tu-Th 10:00-23:00; Fr,Sa 10:00-24:00; Su 08:00-15:00",
+"tourism": "hotel",
+"amenity": "restaurant",
+"website": "http://members.aon.at/gasthof-altmann",
+"km": 0.2,
+"p": [
+47.38757,
+15.09964
+]
+}
+],
+"platz": [
+{
+"name": "Camping-Club Hinterberg",
+"tourism": "camp_site",
+"fee": "yes",
+"access": "yes",
+"caravans": "yes",
+"tents": "yes",
+"km": 3.76,
+"p": [
+47.36051,
+15.06565
+]
+}
+]
+},
+"schallerbach": {
+"oh": [
+{
+"name": "Tropicana - die Cabrio-Therme",
+"opening_hours": "Mo-Su 09:00-00:00",
+"leisure": "sports_centre",
+"website": "https://www.eurothermen.at/bad-schallerbach/therme-tropicana/",
+"km": 0.15,
+"p": [
+48.22607,
+13.91707
+]
+},
+{
+"name": "Eurotherme Bad Schallerbach",
+"opening_hours": "Mo-Su,PH 09:00-24:00",
+"leisure": "water_park",
+"amenity": "public_bath",
+"fee": "yes",
+"website": "https://www.eurothermen.at/bad-schallerbach/",
+"km": 0.13,
+"p": [
+48.22596,
+13.91791
+]
+},
+{
+"name": "Aquapulco die Piratenwelt",
+"opening_hours": "Su-Fr 09:00-22:00, Sa 09:00-24:00",
+"leisure": "water_park",
+"website": "https://www.piratenwelt.at/",
+"km": 0.11,
+"p": [
+48.22613,
+13.91826
+]
+}
+],
+"platz": []
+},
+"ischl": {
+"oh": [
+{
+"name": "Parkbad Bad Ischl",
+"opening_hours": "Apr,Sep Mo-Su 10:00-18:00; May-Aug Mo-Su 07:30-19:00; Jul 04 - Aug 16 Mo-Su 07:30-20:00",
+"leisure": "water_park",
+"contact:website": "https://www.parkbad-badischl.at/",
+"km": 0.3,
+"p": [
+47.7143,
+13.62191
+]
+},
+{
+"name": "EurothermenResort Bad Ischl - Salzkammergut-Therme",
+"opening_hours": "Mo-Su 09:00-24:00",
+"amenity": "public_bath",
+"website": "https://www.eurothermen.at/bad-ischl/salzkammergut-therme/",
+"km": 0.01,
+"p": [
+47.71263,
+13.62501
+]
+}
+],
+"platz": [
+{
+"name": "Wohnmobilstellplatz Kaiservilla",
+"opening_hours": "24/7",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "12 EUR",
+"website": "https://badischl.salzkammergut.at/oesterreich-poi/detail/430003542/wohnmobilstellplatz-kaiservilla.html",
+"capacity": "7",
+"power_supply": "cee_17_blue",
+"seasonal": "no",
+"km": 0.25,
+"p": [
+47.7148,
+13.62491
+]
+},
+{
+"name": "Wohnmobil-Stellplatz Mörtlmühle",
+"tourism": "caravan_site",
+"km": 8.42,
+"p": [
+47.63726,
+13.61402
+]
+}
+]
+},
+"hall": {
+"oh": [],
+"platz": []
+},
+"geinberg": {
+"oh": [],
+"platz": [
+{
+"name": "Panorama Camping Obernberg",
+"opening_hours": "easter-Oct 01: open",
+"tourism": "camp_site",
+"contact:website": "http://obernberg-panoramacamping.jimdo.com/",
+"caravans": "yes",
+"tents": "yes",
+"km": 6.1,
+"p": [
+48.31455,
+13.32264
+]
+},
+{
+"name": "Kur- und Feriencamping Max1",
+"tourism": "camp_site",
+"website": "https://www.campingmax.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 7.81,
+"p": [
+48.33184,
+13.31417
+]
+},
+{
+"name": "Campingplatz Preishof",
+"tourism": "camp_site",
+"website": "http://www.preishof.de",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 8.41,
+"p": [
+48.3376,
+13.28219
+]
+},
+{
+"name": "Kurcamping Fuchs",
+"tourism": "camp_site",
+"website": "https://www.kurcamping-fuchs.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 7.89,
+"p": [
+48.33237,
+13.31543
+]
+}
+]
+},
+"amade": {
+"oh": [
+{
+"name": "Therme Amadé",
+"opening_hours": "Mo-Th 09:00-22:00; Fr-Sa 09:00-23:00; Su 09:00-22:00",
+"leisure": "sports_centre",
+"website": "https://www.thermeamade.at/",
+"km": 0.01,
+"p": [
+47.38153,
+13.40777
+]
+}
+],
+"platz": [
+{
+"name": "Wohnmobilstellplatz Alter Jagdhof",
+"opening_hours": "24/7",
+"tourism": "caravan_site",
+"fee": "yes",
+"website": "https://www.restaurant-flachau.at/jagdhof/",
+"tents": "no",
+"capacity": "10",
+"power_supply": "yes",
+"km": 3.22,
+"p": [
+47.35378,
+13.39523
+]
+},
+{
+"name": "Ennspark coworking Stellplatz",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "20 EUR",
+"website": "https://www.like2camp.com/de/stellplatz/ennspark-coworking",
+"km": 0.78,
+"p": [
+47.38764,
+13.40271
+]
+},
+{
+"name": "Nachtstellplatz Hinterrohrgut",
+"opening_hours": "Mo-Su 18:00-09:00",
+"tourism": "caravan_site",
+"km": 6.97,
+"p": [
+47.31965,
+13.39309
+]
+},
+{
+"name": "See-Camping Eben",
+"tourism": "camp_site",
+"fee": "yes",
+"charge": "15",
+"website": "https://www.seecamping-schneider.at/",
+"access": "private",
+"caravans": "yes",
+"tents": "yes",
+"km": 2.17,
+"p": [
+47.39932,
+13.39619
+]
+},
+{
+"name": "Tauerncamping Lerchenhof-Radstadt",
+"tourism": "camp_site",
+"website": "https://www.tauerncamping.at/",
+"km": 4.03,
+"p": [
+47.38715,
+13.4613
+]
+},
+{
+"name": "Forellencamp",
+"tourism": "camp_site",
+"fee": "yes",
+"charge": "23 EUR",
+"website": "https://forellencamp.com/campingplatz/",
+"access": "private",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 2.95,
+"p": [
+47.3826,
+13.44751
+]
+},
+{
+"name": "Wohnmobilstellplatz Kellerbauer",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "20 EUR/24 hours",
+"website": "https://www.kellerbauer.co.at/",
+"contact:website": "https://www.kellerbauer.co.at/",
+"power_supply": "yes",
+"seasonal": "no",
+"km": 2.05,
+"p": [
+47.3705,
+13.42993
+]
+},
+{
+"name": "Passrucker",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.camping-passrucker.at/",
+"access": "private",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 1.45,
+"p": [
+47.37099,
+13.41934
+]
+},
+{
+"name": "Campingplatz Glonerbauer",
+"tourism": "camp_site",
+"fee": "yes",
+"charge": "16 EUR/person",
+"website": "https://www.glonerbauer.at/camping",
+"access": "private",
+"caravans": "yes",
+"power_supply": "yes",
+"km": 2.07,
+"p": [
+47.3662,
+13.4237
+]
+}
+]
+},
+"felsentherme": {
+"oh": [],
+"platz": [
+{
+"name": "Bertahof – Camping",
+"tourism": "camp_site",
+"website": "https://camping-bertahof.at/",
+"km": 3.86,
+"p": [
+47.14421,
+13.11845
+]
+},
+{
+"name": "Camping Erlengrund",
+"tourism": "camp_site",
+"website": "https://www.kurcamping-gastein.at/",
+"km": 2.61,
+"p": [
+47.13435,
+13.12961
+]
+},
+{
+"name": "Pub Gastein",
+"tourism": "camp_site",
+"website": "http://members.aon.at/gastein/informationen.html",
+"km": 1.99,
+"p": [
+47.12887,
+13.13425
+]
+},
+{
+"name": "Sommer und Winterstellplatz Bad Gastein",
+"tourism": "camp_site",
+"fee": "yes",
+"charge": "15 EUR",
+"website": "https://www.like2camp.com/de/stellplatz/sommer-und-winterstellplatz-bad-gastein",
+"caravans": "yes",
+"tents": "yes",
+"capacity": "3",
+"seasonal": "no",
+"km": 2.47,
+"p": [
+47.13313,
+13.13607
+]
+}
+]
+},
+"alpentherme": {
+"oh": [
+{
+"name": "Alpentherme Gastein",
+"opening_hours": "Su-We 09:00-21:00; Th-Sa 09:00-22:00",
+"amenity": "public_bath",
+"fee": "yes",
+"website": "https://www.alpentherme.com/de",
+"km": 0.03,
+"p": [
+47.16916,
+13.10438
+]
+}
+],
+"platz": [
+{
+"name": "Bertahof – Camping",
+"tourism": "camp_site",
+"website": "https://camping-bertahof.at/",
+"km": 2.96,
+"p": [
+47.14421,
+13.11845
+]
+},
+{
+"name": "Camping Erlengrund",
+"tourism": "camp_site",
+"website": "https://www.kurcamping-gastein.at/",
+"km": 4.29,
+"p": [
+47.13435,
+13.12961
+]
+},
+{
+"name": "Pub Gastein",
+"tourism": "camp_site",
+"website": "http://members.aon.at/gastein/informationen.html",
+"km": 4.99,
+"p": [
+47.12887,
+13.13425
+]
+},
+{
+"name": "Sommer und Winterstellplatz Bad Gastein",
+"tourism": "camp_site",
+"fee": "yes",
+"charge": "15 EUR",
+"website": "https://www.like2camp.com/de/stellplatz/sommer-und-winterstellplatz-bad-gastein",
+"caravans": "yes",
+"tents": "yes",
+"capacity": "3",
+"seasonal": "no",
+"km": 4.64,
+"p": [
+47.13313,
+13.13607
+]
+}
+]
+},
+"kaprun": {
+"oh": [],
+"platz": [
+{
+"name": "Camping zur Mühle",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "http://www.campkaprun.at/",
+"motorhome": "yes",
+"caravans": "yes",
+"tents": "yes",
+"seasonal": "yes",
+"km": 2.18,
+"p": [
+47.26494,
+12.74694
+]
+},
+{
+"name": "Panorama Camp",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.panoramacamp.at/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 4.64,
+"p": [
+47.30174,
+12.81533
+]
+},
+{
+"name": "Seecamp",
+"tourism": "camp_site",
+"website": "https://www.seecamp.at/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 7.36,
+"p": [
+47.33945,
+12.81042
+]
+},
+{
+"name": "Lampenhäusl Camping",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.lampenhaeusl.at/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 8.2,
+"p": [
+47.22398,
+12.82706
+]
+},
+{
+"name": "Sportcamp Woferlgut",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.sportcamp.at/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 4.05,
+"p": [
+47.28192,
+12.81435
+]
+}
+]
+},
+"aquasalza": {
+"oh": [
+{
+"name": "Aqua Salza",
+"opening_hours": "Mo-Su 09:00-20:00",
+"leisure": "sports_centre",
+"website": "https://www.aqua-salza.at/",
+"km": 0.0,
+"p": [
+47.59602,
+13.17452
+]
+}
+],
+"platz": [
+{
+"name": "Camping Martina",
+"opening_hours": "May-Oct",
+"tourism": "camp_site",
+"website": "https://www.campingmartina.at/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 0.73,
+"p": [
+47.59728,
+13.16484
+]
+},
+{
+"name": "Torrener Hof",
+"tourism": "camp_site",
+"website": "https://www.torrenerhof.com/de/camping-3.htm",
+"km": 2.45,
+"p": [
+47.60181,
+13.14275
+]
+},
+{
+"name": "Wohnmobilpark Aqua Salza",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "24.50 EUR",
+"website": "https://www.aqua-salza.at/aqua-salza/wohnmobil-park/",
+"caravans": "no",
+"capacity": "15",
+"power_supply": "yes",
+"km": 0.14,
+"p": [
+47.5955,
+13.17273
+]
+}
+]
+},
+"vigaun": {
+"oh": [],
+"platz": [
+{
+"name": "Camping Martina",
+"opening_hours": "May-Oct",
+"tourism": "camp_site",
+"website": "https://www.campingmartina.at/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 8.07,
+"p": [
+47.59728,
+13.16484
+]
+},
+{
+"name": "Camping Allweglehen",
+"tourism": "camp_site",
+"website": "https://www.allweglehen.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 7.09,
+"p": [
+47.64714,
+13.03904
+]
+},
+{
+"name": "Torrener Hof",
+"tourism": "camp_site",
+"website": "https://www.torrenerhof.com/de/camping-3.htm",
+"km": 7.2,
+"p": [
+47.60181,
+13.14275
+]
+},
+{
+"name": "CAMPING SÜDLICH VON SALZBURG",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.auwirt.com/camping.html",
+"tents": "yes",
+"km": 6.18,
+"p": [
+47.70421,
+13.06971
+]
+},
+{
+"name": "Wohnmobilhafen Allweglehen",
+"tourism": "caravan_site",
+"fee": "yes",
+"website": "https://www.allweglehen.de/",
+"power_supply": "yes",
+"km": 7.02,
+"p": [
+47.64803,
+13.03961
+]
+},
+{
+"name": "Wohnmobilpark Aqua Salza",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "24.50 EUR",
+"website": "https://www.aqua-salza.at/aqua-salza/wohnmobil-park/",
+"caravans": "no",
+"capacity": "15",
+"power_supply": "yes",
+"km": 8.46,
+"p": [
+47.5955,
+13.17273
+]
+},
+{
+"name": "Wohnmobilhafen Allweglehen",
+"tourism": "caravan_site",
+"fee": "yes",
+"website": "https://www.allweglehen.de/",
+"power_supply": "yes",
+"km": 7.04,
+"p": [
+47.6487,
+13.03916
+]
+},
+{
+"tourism": "caravan_site",
+"tents": "no",
+"power_supply": "no",
+"km": 3.3,
+"p": [
+47.68412,
+13.09492
+]
+}
+]
+},
+"warmbad": {
+"oh": [
+{
+"name": "KärntenTherme Warmbad-Villach",
+"opening_hours": "09:00-22:00",
+"leisure": "sports_centre",
+"website": "https://www.kaerntentherme.com/",
+"access": "customers",
+"km": 0.01,
+"p": [
+46.58805,
+13.8274
+]
+}
+],
+"platz": [
+{
+"name": "Wohnzimmer Swinger Club Camping",
+"opening_hours": "May 01-Oct 30",
+"tourism": "camp_site",
+"amenity": "swingerclub",
+"fee": "yes",
+"charge": "27,50 EUR",
+"access": "customers",
+"capacity": "98",
+"nudism": "yes",
+"km": 4.99,
+"p": [
+46.59658,
+13.89322
+]
+},
+{
+"name": "Wiesencamping Marhof",
+"tourism": "camp_site",
+"caravans": "yes",
+"tents": "yes",
+"km": 6.44,
+"p": [
+46.59022,
+13.91386
+]
+},
+{
+"name": "Parkplatz Silbersee Ranch",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "15 EUR",
+"seasonal": "yes",
+"km": 6.34,
+"p": [
+46.60617,
+13.90824
+]
+},
+{
+"name": "Camping Seehof",
+"tourism": "camp_site",
+"caravans": "yes",
+"tents": "no",
+"power_supply": "yes",
+"km": 5.44,
+"p": [
+46.63258,
+13.8578
+]
+},
+{
+"tourism": "camp_site",
+"km": 8.84,
+"p": [
+46.65694,
+13.88688
+]
+},
+{
+"name": "Camping Arneitz",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://camping.arneitz.at",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 8.11,
+"p": [
+46.57498,
+13.93454
+]
+},
+{
+"name": "Strandcamping Gruber",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.strandcamping.at/",
+"caravans": "yes",
+"tents": "yes",
+"km": 8.04,
+"p": [
+46.57245,
+13.93283
+]
+},
+{
+"name": "Camping Gerli",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.campinggerli.at",
+"access": "yes",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 3.38,
+"p": [
+46.61526,
+13.80716
+]
+},
+{
+"name": "Anderwald",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.campinganderwald.at/de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 8.06,
+"p": [
+46.57381,
+13.9335
+]
+},
+{
+"name": "Familien-Erlebnis-Camping Poglitsch",
+"tourism": "camp_site",
+"website": "https://www.kindercamping.at",
+"motorhome": "yes",
+"caravans": "yes",
+"km": 6.14,
+"p": [
+46.57073,
+13.90574
+]
+}
+]
+},
+"roemerbad": {
+"oh": [],
+"platz": [
+{
+"name": "Camping Bodner",
+"tourism": "camp_site",
+"caravans": "yes",
+"tents": "yes",
+"km": 8.79,
+"p": [
+46.73697,
+13.76929
+]
+},
+{
+"name": "Camping Altseewirth",
+"tourism": "camp_site",
+"caravans": "yes",
+"tents": "yes",
+"km": 8.65,
+"p": [
+46.73851,
+13.76797
+]
+},
+{
+"name": "Camping Glinzner",
+"tourism": "camp_site",
+"website": "https://www.glinzner.at/",
+"caravans": "yes",
+"power_supply": "yes",
+"km": 8.71,
+"p": [
+46.73751,
+13.77034
+]
+}
+]
+},
+"kathrein": {
+"oh": [],
+"platz": [
+{
+"name": "Camping Bodner",
+"tourism": "camp_site",
+"caravans": "yes",
+"tents": "yes",
+"km": 8.53,
+"p": [
+46.73697,
+13.76929
+]
+},
+{
+"name": "Camping Altseewirth",
+"tourism": "camp_site",
+"caravans": "yes",
+"tents": "yes",
+"km": 8.37,
+"p": [
+46.73851,
+13.76797
+]
+},
+{
+"name": "Camping Glinzner",
+"tourism": "camp_site",
+"website": "https://www.glinzner.at/",
+"caravans": "yes",
+"power_supply": "yes",
+"km": 8.47,
+"p": [
+46.73751,
+13.77034
+]
+}
+]
+},
+"aquadome": {
+"oh": [],
+"platz": [
+{
+"name": "Ötztal Camping Umhausen",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://oetztalcamping.com/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 7.53,
+"p": [
+47.13443,
+10.93327
+]
+},
+{
+"name": "Camping Ötztal Längenfeld",
+"tourism": "camp_site",
+"website": "https://www.camping-oetztal.com/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 0.38,
+"p": [
+47.07309,
+10.96231
+]
+},
+{
+"name": "Ötztaler Naturcamping",
+"tourism": "camp_site",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 3.74,
+"p": [
+47.03742,
+10.97672
+]
+}
+]
+},
+"zillertal": {
+"oh": [
+{
+"name": "Erlebnistherme Zillertal",
+"opening_hours": "Mo-Su,PH 10:00-22:00",
+"leisure": "water_park",
+"km": 0.01,
+"p": [
+47.33848,
+11.85511
+]
+},
+{
+"name": "Freibad Fügen",
+"opening_hours": "May-Sep: Mo-Su,PH 09:00-19:00",
+"leisure": "water_park",
+"km": 0.08,
+"p": [
+47.33795,
+11.85597
+]
+}
+],
+"platz": [
+{
+"name": "Camping Aufenfeld",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.camping-zillertal.at/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 8.86,
+"p": [
+47.26506,
+11.90166
+]
+},
+{
+"name": "Natürlich Hell Camping & Aparthotel",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.hell-tirol.at/",
+"caravans": "yes",
+"tents": "yes",
+"km": 2.34,
+"p": [
+47.35924,
+11.85101
+]
+},
+{
+"name": "Camping Hochzillertal",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.camping-hochzillertal.at/",
+"caravans": "yes",
+"tents": "yes",
+"km": 4.85,
+"p": [
+47.29697,
+11.87528
+]
+},
+{
+"name": "Camping Inntal",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.camping-inntal.at/",
+"caravans": "yes",
+"tents": "yes",
+"km": 8.3,
+"p": [
+47.40565,
+11.80671
+]
+},
+{
+"tourism": "camp_site",
+"km": 0.26,
+"p": [
+47.33771,
+11.85843
+]
+},
+{
+"tourism": "camp_site",
+"km": 0.12,
+"p": [
+47.33749,
+11.85584
+]
+}
+]
+},
+"atoll": {
+"oh": [
+{
+"name": "Penthouse-SPA",
+"opening_hours": "Mo-Su 10:00-22:00",
+"leisure": "sauna",
+"website": "https://www.atoll-achensee.com/spa/",
+"km": 0.1,
+"p": [
+47.43067,
+11.73665
+]
+},
+{
+"name": "Boulder-Halle",
+"opening_hours": "Mo-Su 08:00-22:00",
+"leisure": "sports_centre",
+"website": "https://www.atoll-achensee.com/de/boulder-halle/",
+"km": 0.08,
+"p": [
+47.43026,
+11.7368
+]
+},
+{
+"name": "Atoll Erlebnisbad",
+"opening_hours": "Mo-Su 10:00-22:00",
+"leisure": "sports_centre",
+"website": "https://www.atoll-achensee.com/",
+"km": 0.1,
+"p": [
+47.43052,
+11.73657
+]
+}
+],
+"platz": [
+{
+"name": "Stellplatz am Gasthof Rieder",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "10 EUR",
+"website": "https://www.gasthaushotel-rieder.at/",
+"motorhome": "designated",
+"caravans": "yes",
+"tents": "no",
+"seasonal": "yes",
+"km": 4.23,
+"p": [
+47.40142,
+11.77495
+]
+},
+{
+"name": "Alpen Caravan Park Achensee",
+"tourism": "camp_site",
+"website": "https://www.camping-achensee.com/",
+"caravans": "yes",
+"tents": "yes",
+"km": 8.02,
+"p": [
+47.49905,
+11.70526
+]
+},
+{
+"name": "Achensee Camping Schwarzenau",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://campingplatz-achensee.at/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 4.65,
+"p": [
+47.46886,
+11.71383
+]
+},
+{
+"name": "Seecamping Wimmer",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.achensee-camping.at/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 0.37,
+"p": [
+47.43286,
+11.73477
+]
+},
+{
+"name": "Camping Inntal",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.camping-inntal.at/",
+"caravans": "yes",
+"tents": "yes",
+"km": 5.81,
+"p": [
+47.40565,
+11.80671
+]
+},
+{
+"name": "Karwendel Camping",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.karwendel-camping.at/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 1.04,
+"p": [
+47.42115,
+11.74052
+]
+}
+]
+},
+"ehrenberg": {
+"oh": [],
+"platz": [
+{
+"name": "Parkplatz Königsschlösser P2",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "16.00 EUR / day",
+"tents": "no",
+"power_supply": "no",
+"km": 8.67,
+"p": [
+47.55872,
+10.7405
+]
+},
+{
+"name": "Campingplatz Seespitz - Plansee",
+"tourism": "camp_site",
+"website": "https://www.camping-plansee.com/camping-seespitz.html",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 5.0,
+"p": [
+47.47444,
+10.78615
+]
+},
+{
+"name": "Camping Heiterwanger See Fischer am See",
+"tourism": "camp_site",
+"website": "https://www.camping-heiterwangersee.at/",
+"caravans": "yes",
+"tents": "yes",
+"km": 4.12,
+"p": [
+47.4558,
+10.75905
+]
+},
+{
+"name": "Campingplatz Segelflugverein Ausserfern",
+"tourism": "camp_site",
+"website": "https://www.segelflugvereinausserfern.at/fliegerurlaub/campingplatz/",
+"caravans": "yes",
+"tents": "yes",
+"km": 2.68,
+"p": [
+47.47035,
+10.68846
+]
+},
+{
+"name": "Camping Sunnawirt",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.sunnawirt.at/camping/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 4.13,
+"p": [
+47.44998,
+10.74808
+]
+},
+{
+"name": "Lechcamping Spirkenhof",
+"tourism": "camp_site",
+"caravans": "yes",
+"tents": "yes",
+"km": 5.9,
+"p": [
+47.44133,
+10.66913
+]
+}
+]
+},
+"aquanova": {
+"oh": [
+{
+"name": "Aqua Nova",
+"opening_hours": "Mo-Su, PH 09:00-21:00",
+"leisure": "water_park",
+"website": "https://www.aqua-nova.at/",
+"km": 0.01,
+"p": [
+47.84079,
+16.25917
+]
+}
+],
+"platz": [
+{
+"name": "Camping Stellplatz Wiener Neustadt",
+"tourism": "caravan_site",
+"fee": "no",
+"website": "https://tourismus.wiener-neustadt.at/a-campingplatz-wiener-neustadt",
+"capacity": "5",
+"power_supply": "yes",
+"km": 3.05,
+"p": [
+47.81706,
+16.23822
+]
+}
+]
+},
+"donausplash": {
+"oh": [],
+"platz": [
+{
+"name": "Donaupark Camping Tulln",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.campingtulln.at/",
+"access": "yes",
+"caravans": "yes",
+"tents": "yes",
+"km": 0.65,
+"p": [
+48.33149,
+16.07064
+]
+}
+]
+},
+"raabs": {
+"oh": [
+{
+"name": "Thayatal Vitalbad",
+"opening_hours": "Mo-Fr 14:00-21:00; Sa,Su 12:00-20:00",
+"leisure": "water_park",
+"website": "https://www.thayatal-vitalbad.at/",
+"km": 0.01,
+"p": [
+48.84923,
+15.48797
+]
+},
+{
+"name": "Thayatalbad",
+"opening_hours": "Mo-Fr 14:00-21:00; Sa,Su,PH 12:00-21:00",
+"leisure": "water_park",
+"website": "https://www.thayatal-vitalbad.at/",
+"km": 0.02,
+"p": [
+48.84916,
+15.4878
+]
+}
+],
+"platz": [
+{
+"name": "Wohnmobilstellplatz Karlstein/Thaya",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "10 EUR/24hour",
+"website": "https://www.karlstein-thaya.at/Wohnmobilstellplatz",
+"power_supply": "yes",
+"km": 7.86,
+"p": [
+48.88825,
+15.39984
+]
+}
+]
+},
+"yspertal": {
+"oh": [],
+"platz": [
+{
+"name": "Waldhausen Wohnmobil-Stellplatz",
+"tourism": "caravan_site",
+"fee": "donation",
+"charge": "9.80 EUR",
+"website": "https://www.waldhausen.at/Leben_in_Waldhausen/Tourismus/Wohnmobilstellplatz",
+"capacity": "6",
+"power_supply": "yes",
+"km": 7.72,
+"p": [
+48.28425,
+14.9592
+]
+},
+{
+"name": "Zeltplatz",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "yspertal.com",
+"km": 2.28,
+"p": [
+48.30509,
+15.05767
+]
+}
+]
+},
+"scheibbs": {
+"oh": [],
+"platz": [
+{
+"name": "Aktiv Camp Purgstall",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.topcamp.at",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 6.94,
+"p": [
+48.05535,
+15.12862
+]
+}
+]
+},
+"zwettl": {
+"oh": [
+{
+"name": "ZwettlBad",
+"opening_hours": "Mo-We 15:00-21:00; Th-Fr 14:00-21:00; Sa 09:00-21:00; Su, PH 09:00-20:00",
+"leisure": "sports_centre",
+"fee": "yes",
+"website": "https://www.zwettlbad.at/",
+"km": 0.0,
+"p": [
+48.60753,
+15.16244
+]
+},
+{
+"name": "Freibad",
+"opening_hours": "09:00-20:00",
+"leisure": "water_park",
+"fee": "yes",
+"website": "https://www.zwettlbad.at",
+"km": 0.03,
+"p": [
+48.60778,
+15.1626
+]
+}
+],
+"platz": [
+{
+"name": "Campingplatz Wirtshaus zur Minidampfbahn",
+"opening_hours": "Apr-Oct",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "14.00 EUR",
+"website": "https://www.minidampfbahn.at/wohnmobil-abstellplatz/",
+"access": "yes",
+"caravans": "yes",
+"tents": "yes",
+"capacity": "10",
+"power_supply": "yes",
+"km": 6.1,
+"p": [
+48.66207,
+15.15424
+]
+},
+{
+"name": "Wohnmobilstellplatz Kampparkplatz",
+"tourism": "caravan_site",
+"fee": "no",
+"website": "https://www.zwettl.info/Tourismus/Naechtigen/Wohnmobilstellplaetze",
+"caravans": "no",
+"capacity": "3",
+"power_supply": "yes",
+"km": 0.73,
+"p": [
+48.60553,
+15.1717
+]
+}
+]
+},
+"weitra": {
+"oh": [
+{
+"name": "Gasthof Rathskeller",
+"opening_hours": "We-Mo 08:00-24:00; Tu off",
+"tourism": "hotel",
+"amenity": "restaurant",
+"website": "https://www.rathskeller-weitra.at/",
+"km": 0.02,
+"p": [
+48.70101,
+14.8948
+]
+}
+],
+"platz": [
+{
+"name": "Campingplatz St. Martin",
+"tourism": "camp_site",
+"contact:website": "https://www.st-martin.eu/Campingplatz_Sankt_Martin/",
+"km": 7.05,
+"p": [
+48.66458,
+14.81759
+]
+},
+{
+"name": "Camping am Biobauernhof - Familie Binder",
+"tourism": "camp_site",
+"km": 7.72,
+"p": [
+48.63459,
+14.92506
+]
+}
+]
+},
+"wuerflach": {
+"oh": [],
+"platz": [
+{
+"name": "Zeltplatz Hohe Wand Blick-Camp",
+"opening_hours": "Apr-Oct",
+"tourism": "camp_site",
+"fee": "yes",
+"charge": "15 EUR/tent, 3.1 EUR/person",
+"website": "https://www.naturpark-hohewand.at/en/a-zeltplatz-hohe-wand-blick-camp",
+"caravans": "yes",
+"tents": "yes",
+"backcountry": "no",
+"power_supply": "yes",
+"km": 5.94,
+"p": [
+47.82629,
+16.05421
+]
+}
+]
+},
+"thermeeins": {
+"oh": [
+{
+"name": "Therme eins",
+"opening_hours": "Mo,Tu 08:00-18:00; We-Su,PH 08:00-21:00",
+"amenity": "public_bath",
+"fee": "yes",
+"contact:website": "https://www.thermeeins.de/",
+"km": 0.01,
+"p": [
+48.35467,
+13.31327
+]
+},
+{
+"name": "Saunahof Theme eins",
+"opening_hours": "Mo-Su,PH 10:00-22:00",
+"leisure": "sauna",
+"fee": "yes",
+"contact:website": "https://www.thermeeins.de/saunahof",
+"access": "customers",
+"km": 0.09,
+"p": [
+48.35467,
+13.31445
+]
+}
+],
+"platz": [
+{
+"name": "Seecamp",
+"tourism": "caravan_site",
+"km": 3.3,
+"p": [
+48.38356,
+13.30359
+]
+},
+{
+"tourism": "caravan_site",
+"km": 0.92,
+"p": [
+48.35793,
+13.3245
+]
+},
+{
+"name": "Panorama Camping Obernberg",
+"opening_hours": "easter-Oct 01: open",
+"tourism": "camp_site",
+"contact:website": "http://obernberg-panoramacamping.jimdo.com/",
+"caravans": "yes",
+"tents": "yes",
+"km": 4.51,
+"p": [
+48.31455,
+13.32264
+]
+},
+{
+"name": "Camping Holmernhof",
+"tourism": "camp_site",
+"website": "https://www.holmernhof-camping.de/",
+"capacity": "9",
+"km": 0.68,
+"p": [
+48.35917,
+13.3072
+]
+},
+{
+"name": "Kur- und Feriencamping Max1",
+"tourism": "camp_site",
+"website": "https://www.campingmax.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 2.53,
+"p": [
+48.33184,
+13.31417
+]
+},
+{
+"name": "Riedlhof",
+"tourism": "camp_site",
+"fee": "yes",
+"charge": "14€ (2P)",
+"website": "https://riedlhof.de/camping/",
+"power_supply": "yes",
+"km": 1.06,
+"p": [
+48.34614,
+13.30671
+]
+},
+{
+"name": "Campingplatz Preishof",
+"tourism": "camp_site",
+"website": "http://www.preishof.de",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 2.98,
+"p": [
+48.3376,
+13.28219
+]
+},
+{
+"name": "Kurcamping Fuchs",
+"tourism": "camp_site",
+"website": "https://www.kurcamping-fuchs.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 2.48,
+"p": [
+48.33237,
+13.31543
+]
+},
+{
+"name": "Stellplatz vorm CP Holmernhof",
+"tourism": "caravan_site",
+"fee": "yes",
+"website": "https://www.holmernhof.de/",
+"tents": "no",
+"capacity": "7",
+"power_supply": "yes",
+"km": 0.61,
+"p": [
+48.35813,
+13.30688
+]
+},
+{
+"name": "Maier´s Burgwirtschaft",
+"tourism": "caravan_site",
+"fee": "yes",
+"website": "https://www.burgwirtschaft.com/",
+"capacity": "8",
+"power_supply": "no",
+"km": 1.31,
+"p": [
+48.34375,
+13.31995
+]
+},
+{
+"name": "Camping Belinda",
+"tourism": "camp_site",
+"caravans": "yes",
+"tents": "no",
+"km": 1.27,
+"p": [
+48.36591,
+13.31044
+]
+}
+]
+},
+"europatherme": {
+"oh": [
+{
+"name": "Europa Therme",
+"opening_hours": "Tu,Th,Sa,Su 07:00-19:00; Mo,We,Fr 07:00-22:00",
+"leisure": "water_park",
+"website": "https://www.europatherme.de/",
+"km": 0.03,
+"p": [
+48.35177,
+13.32062
+]
+}
+],
+"platz": [
+{
+"name": "Seecamp",
+"tourism": "caravan_site",
+"km": 3.74,
+"p": [
+48.38356,
+13.30359
+]
+},
+{
+"tourism": "caravan_site",
+"km": 0.75,
+"p": [
+48.35793,
+13.3245
+]
+},
+{
+"name": "Panorama Camping Obernberg",
+"opening_hours": "easter-Oct 01: open",
+"tourism": "camp_site",
+"contact:website": "http://obernberg-panoramacamping.jimdo.com/",
+"caravans": "yes",
+"tents": "yes",
+"km": 4.15,
+"p": [
+48.31455,
+13.32264
+]
+},
+{
+"name": "Camping Holmernhof",
+"tourism": "camp_site",
+"website": "https://www.holmernhof-camping.de/",
+"capacity": "9",
+"km": 1.27,
+"p": [
+48.35917,
+13.3072
+]
+},
+{
+"name": "Kur- und Feriencamping Max1",
+"tourism": "camp_site",
+"website": "https://www.campingmax.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 2.26,
+"p": [
+48.33184,
+13.31417
+]
+},
+{
+"name": "Riedlhof",
+"tourism": "camp_site",
+"fee": "yes",
+"charge": "14€ (2P)",
+"website": "https://riedlhof.de/camping/",
+"power_supply": "yes",
+"km": 1.19,
+"p": [
+48.34614,
+13.30671
+]
+},
+{
+"name": "Campingplatz Preishof",
+"tourism": "camp_site",
+"website": "http://www.preishof.de",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 3.24,
+"p": [
+48.3376,
+13.28219
+]
+},
+{
+"name": "Kurcamping Fuchs",
+"tourism": "camp_site",
+"website": "https://www.kurcamping-fuchs.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 2.19,
+"p": [
+48.33237,
+13.31543
+]
+},
+{
+"name": "Stellplatz vorm CP Holmernhof",
+"tourism": "caravan_site",
+"fee": "yes",
+"website": "https://www.holmernhof.de/",
+"tents": "no",
+"capacity": "7",
+"power_supply": "yes",
+"km": 1.22,
+"p": [
+48.35813,
+13.30688
+]
+},
+{
+"name": "Maier´s Burgwirtschaft",
+"tourism": "caravan_site",
+"fee": "yes",
+"website": "https://www.burgwirtschaft.com/",
+"capacity": "8",
+"power_supply": "no",
+"km": 0.9,
+"p": [
+48.34375,
+13.31995
+]
+},
+{
+"name": "Camping Belinda",
+"tourism": "camp_site",
+"caravans": "yes",
+"tents": "no",
+"km": 1.73,
+"p": [
+48.36591,
+13.31044
+]
+}
+]
+},
+"johannesbad": {
+"oh": [],
+"platz": [
+{
+"name": "Seecamp",
+"tourism": "caravan_site",
+"km": 4.3,
+"p": [
+48.38356,
+13.30359
+]
+},
+{
+"tourism": "caravan_site",
+"km": 1.06,
+"p": [
+48.35793,
+13.3245
+]
+},
+{
+"name": "Panorama Camping Obernberg",
+"opening_hours": "easter-Oct 01: open",
+"tourism": "camp_site",
+"contact:website": "http://obernberg-panoramacamping.jimdo.com/",
+"caravans": "yes",
+"tents": "yes",
+"km": 3.86,
+"p": [
+48.31455,
+13.32264
+]
+},
+{
+"name": "Camping Holmernhof",
+"tourism": "camp_site",
+"website": "https://www.holmernhof-camping.de/",
+"capacity": "9",
+"km": 2.0,
+"p": [
+48.35917,
+13.3072
+]
+},
+{
+"name": "Kur- und Feriencamping Max1",
+"tourism": "camp_site",
+"website": "https://www.campingmax.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 2.22,
+"p": [
+48.33184,
+13.31417
+]
+},
+{
+"name": "Riedlhof",
+"tourism": "camp_site",
+"fee": "yes",
+"charge": "14€ (2P)",
+"website": "https://riedlhof.de/camping/",
+"power_supply": "yes",
+"km": 1.72,
+"p": [
+48.34614,
+13.30671
+]
+},
+{
+"name": "Campingplatz Preishof",
+"tourism": "camp_site",
+"website": "http://www.preishof.de",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 3.74,
+"p": [
+48.3376,
+13.28219
+]
+},
+{
+"name": "Kurcamping Fuchs",
+"tourism": "camp_site",
+"website": "https://www.kurcamping-fuchs.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 2.12,
+"p": [
+48.33237,
+13.31543
+]
+},
+{
+"name": "Stellplatz vorm CP Holmernhof",
+"tourism": "caravan_site",
+"fee": "yes",
+"website": "https://www.holmernhof.de/",
+"tents": "no",
+"capacity": "7",
+"power_supply": "yes",
+"km": 1.96,
+"p": [
+48.35813,
+13.30688
+]
+},
+{
+"name": "Maier´s Burgwirtschaft",
+"tourism": "caravan_site",
+"fee": "yes",
+"website": "https://www.burgwirtschaft.com/",
+"capacity": "8",
+"power_supply": "no",
+"km": 0.91,
+"p": [
+48.34375,
+13.31995
+]
+},
+{
+"name": "Camping Belinda",
+"tourism": "camp_site",
+"caravans": "yes",
+"tents": "no",
+"km": 2.35,
+"p": [
+48.36591,
+13.31044
+]
+}
+]
+},
+"griesbach": {
+"oh": [],
+"platz": [
+{
+"name": "Kur-Gutshof Arterhof",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "20 EUR",
+"website": "https://www.arterhof.de/camping/",
+"km": 5.71,
+"p": [
+48.43612,
+13.10995
+]
+},
+{
+"name": "W. Hartl´s Kur- und Feriencamping Dreiquellenbad e.K.",
+"tourism": "camp_site",
+"website": "https://www.camping-bad-griesbach.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 0.93,
+"p": [
+48.42195,
+13.19262
+]
+},
+{
+"name": "Kur-Gutshof-Camping Arterhof",
+"tourism": "camp_site",
+"website": "https://www.arterhof.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 5.76,
+"p": [
+48.43648,
+13.10939
+]
+},
+{
+"name": "Vital Camping",
+"tourism": "camp_site",
+"website": "https://www.vitalcamping-bayerbach.de/",
+"caravans": "yes",
+"power_supply": "yes",
+"km": 4.51,
+"p": [
+48.41438,
+13.12938
+]
+},
+{
+"name": "Wohnmobilhafen Vital Camping",
+"tourism": "caravan_site",
+"amenity": "parking",
+"fee": "yes",
+"charge": "20 EUR",
+"website": "https://www.vitalcamping-bayerbach.de/",
+"access": "customers",
+"tents": "no",
+"km": 4.41,
+"p": [
+48.4152,
+13.13034
+]
+},
+{
+"name": "Kur- & Feriencamping Holmernhof Dreiquellenbad",
+"tourism": "caravan_site",
+"fee": "yes",
+"website": "https://www.camping-bad-griesbach.de/",
+"capacity": "29",
+"power_supply": "yes",
+"km": 1.13,
+"p": [
+48.41958,
+13.1917
+]
+},
+{
+"name": "Camping Theresienhof",
+"tourism": "camp_site",
+"website": "https://www.camping-theresienhof.de/index.php?id=c_index",
+"km": 7.19,
+"p": [
+48.45032,
+13.09478
+]
+},
+{
+"tourism": "caravan_site",
+"tents": "no",
+"km": 5.9,
+"p": [
+48.43634,
+13.10752
+]
+}
+]
+},
+"birnbach": {
+"oh": [
+{
+"name": "Therapiebad Rottal-Terme",
+"opening_hours": "08:00-17:00",
+"leisure": "sports_centre",
+"website": "https://www.badbirnbach.de/rottal-terme",
+"access": "customers",
+"km": 0.09,
+"p": [
+48.44081,
+13.08318
+]
+},
+{
+"name": "Vitarium Rottal-Terme",
+"opening_hours": "Mo-Su 09:00-21:00",
+"leisure": "sports_centre",
+"website": "https://www.badbirnbach.de/index.php?menu_id=39",
+"access": "customers",
+"km": 0.03,
+"p": [
+48.44012,
+13.0829
+]
+}
+],
+"platz": [
+{
+"name": "Kur-Gutshof Arterhof",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "20 EUR",
+"website": "https://www.arterhof.de/camping/",
+"km": 2.03,
+"p": [
+48.43612,
+13.10995
+]
+},
+{
+"name": "W. Hartl´s Kur- und Feriencamping Dreiquellenbad e.K.",
+"tourism": "camp_site",
+"website": "https://www.camping-bad-griesbach.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 8.39,
+"p": [
+48.42195,
+13.19262
+]
+},
+{
+"name": "Kur-Gutshof-Camping Arterhof",
+"tourism": "camp_site",
+"website": "https://www.arterhof.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 1.98,
+"p": [
+48.43648,
+13.10939
+]
+},
+{
+"name": "Vital Camping",
+"tourism": "camp_site",
+"website": "https://www.vitalcamping-bayerbach.de/",
+"caravans": "yes",
+"power_supply": "yes",
+"km": 4.46,
+"p": [
+48.41438,
+13.12938
+]
+},
+{
+"name": "Wohnmobilhafen Vital Camping",
+"tourism": "caravan_site",
+"amenity": "parking",
+"fee": "yes",
+"charge": "20 EUR",
+"website": "https://www.vitalcamping-bayerbach.de/",
+"access": "customers",
+"tents": "no",
+"km": 4.46,
+"p": [
+48.4152,
+13.13034
+]
+},
+{
+"name": "Kur- & Feriencamping Holmernhof Dreiquellenbad",
+"tourism": "caravan_site",
+"fee": "yes",
+"website": "https://www.camping-bad-griesbach.de/",
+"capacity": "29",
+"power_supply": "yes",
+"km": 8.39,
+"p": [
+48.41958,
+13.1917
+]
+},
+{
+"name": "Camping Theresienhof",
+"tourism": "camp_site",
+"website": "https://www.camping-theresienhof.de/index.php?id=c_index",
+"km": 1.43,
+"p": [
+48.45032,
+13.09478
+]
+},
+{
+"tourism": "caravan_site",
+"tents": "no",
+"km": 1.85,
+"p": [
+48.43634,
+13.10752
+]
+}
+]
+},
+"erding": {
+"oh": [
+{
+"name": "Therme Erding",
+"opening_hours": "Mo-Fr 10:00-23:00; Sa 09:00-00:00; Su,PH 09:00-23:00",
+"leisure": "water_park",
+"amenity": "public_bath",
+"fee": "yes",
+"website": "https://www.therme-erding.de/",
+"km": 0.03,
+"p": [
+48.28976,
+11.88675
+]
+}
+],
+"platz": [
+{
+"name": "Wohnmobilpark Erding",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "19 EUR",
+"website": "https://www.wohnmobilpark-erding.de/wohnmobil-stellplatz.html",
+"contact:website": "http://www.wohnmobilpark-erding.de/",
+"tents": "no",
+"capacity": "55",
+"power_supply": "yes",
+"km": 0.31,
+"p": [
+48.29237,
+11.8859
+]
+}
+]
+},
+"rupertus": {
+"oh": [
+{
+"name": "Spa & Familien Resort RupertusTherme",
+"opening_hours": "10:00-22:00",
+"leisure": "water_park",
+"website": "https://www.rupertustherme.de/",
+"km": 0.04,
+"p": [
+47.73221,
+12.87557
+]
+}
+],
+"platz": [
+{
+"name": "Staufeneck",
+"opening_hours": "Apr-Oct",
+"tourism": "camp_site",
+"website": "https://www.camping-staufeneck.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 2.21,
+"p": [
+47.74598,
+12.89643
+]
+},
+{
+"name": "Campingplatz Winkl-Landthal",
+"opening_hours": "Jan 01-Oct 31,Dec 01-31",
+"tourism": "camp_site",
+"website": "https://www.camping-winkl.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 7.64,
+"p": [
+47.67666,
+12.93548
+]
+},
+{
+"name": "Rupertus Therme",
+"tourism": "caravan_site",
+"fee": "yes",
+"website": "https://www.rupertustherme.de/de/wohnmobilpark/",
+"capacity": "25",
+"power_supply": "yes",
+"km": 0.25,
+"p": [
+47.73446,
+12.8753
+]
+}
+]
+},
+"endorf": {
+"oh": [
+{
+"name": "Erdsauna",
+"opening_hours": "Mo-Su,PH 09:00-22:00",
+"leisure": "sauna",
+"km": 0.04,
+"p": [
+47.90063,
+12.29851
+]
+},
+{
+"name": "Saunawelt",
+"opening_hours": "Mo-Su,PH 09:00-22:00",
+"leisure": "sauna",
+"fee": "yes",
+"km": 0.02,
+"p": [
+47.90078,
+12.29846
+]
+},
+{
+"name": "Chiemgau Thermen",
+"opening_hours": "Mo-Su 09:00-22:00",
+"leisure": "water_park",
+"fee": "yes",
+"website": "https://www.chiemgau-thermen.de/",
+"km": 0.01,
+"p": [
+47.90099,
+12.29849
+]
+}
+],
+"platz": [
+{
+"name": "Schraml",
+"opening_hours": "18:00-10:00",
+"tourism": "caravan_site",
+"fee": "yes",
+"power_supply": "no",
+"km": 7.32,
+"p": [
+47.85428,
+12.36766
+]
+},
+{
+"tourism": "caravan_site",
+"power_supply": "no",
+"km": 6.46,
+"p": [
+47.86407,
+12.36538
+]
+},
+{
+"name": "Camping Stein",
+"opening_hours": "Apr 1-Oct 15",
+"tourism": "camp_site",
+"website": "https://www.camping-stein.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 2.89,
+"p": [
+47.88447,
+12.26844
+]
+},
+{
+"name": "Panorama Camping Harras",
+"tourism": "camp_site",
+"website": "https://www.camping-harras.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 8.8,
+"p": [
+47.8402,
+12.37407
+]
+},
+{
+"name": "Campingplatz Hofbauer",
+"tourism": "camp_site",
+"fee": "yes",
+"contact:website": "https://www.camping-prien-chiemsee.de/",
+"caravans": "yes",
+"tents": "yes",
+"nudism": "no",
+"km": 7.97,
+"p": [
+47.83836,
+12.35033
+]
+},
+{
+"name": "Camping Sebastian Huber",
+"tourism": "camp_site",
+"km": 4.16,
+"p": [
+47.89589,
+12.2431
+]
+},
+{
+"tourism": "camp_site",
+"km": 4.71,
+"p": [
+47.89959,
+12.36154
+]
+},
+{
+"name": "Wohnmobilstellplatz Beilhack WEST",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "15 EUR",
+"website": "https://www.chiemsee-alpenland.de/entdecken/alle-sehenswuerdigkeiten/wohnmobilstellplatz-beilhack-west-b19fbfce0b",
+"contact:website": "https://www.tourismus.prien.de/camping-am-chiemsee",
+"tents": "no",
+"capacity": "7",
+"power_supply": "yes",
+"km": 6.14,
+"p": [
+47.85376,
+12.34098
+]
+}
+]
+},
+"aibling": {
+"oh": [
+{
+"name": "Freibad an der Therme",
+"opening_hours": "May-Sep: Mo-Su 09:00-20:00",
+"leisure": "sports_centre",
+"website": "https://www.therme-bad-aibling.de/freibad/",
+"km": 0.07,
+"p": [
+47.85818,
+12.00281
+]
+},
+{
+"name": "Therme Bad Aibling",
+"opening_hours": "Mo-Th 10:00-22:00, Fr 10:00-22:30, Sa 09:30-22:30, Su,PH 09:30-22:00",
+"leisure": "sports_centre",
+"fee": "yes",
+"website": "https://www.therme-bad-aibling.de/",
+"km": 0.01,
+"p": [
+47.85757,
+12.00266
+]
+},
+{
+"name": "Eishalle Bad Aibling",
+"opening_hours": "Nov-Mar: Th 20:00-22:00, Nov-Mar: Sa 13:30-15:30,19:15-21:15, Nov-Mar: Su 13:30-15:30",
+"leisure": "sports_centre",
+"website": "https://www.stadtwerke-bad-aibling.de/de/Eishalle/",
+"km": 0.11,
+"p": [
+47.85732,
+12.00387
+]
+}
+],
+"platz": [
+{
+"name": "Kaiser Camping Outdoor Resort",
+"tourism": "camp_site",
+"website": "https://www.kaiser-camping.com/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 7.68,
+"p": [
+47.78857,
+12.00738
+]
+},
+{
+"name": "Zeltplatz Oberhart",
+"tourism": "camp_site",
+"website": "https://www.zeltplatz-oberhart.de/",
+"caravans": "no",
+"tents": "yes",
+"km": 5.33,
+"p": [
+47.83246,
+12.06344
+]
+},
+{
+"name": "Wohnmobilstellplatz an der Therme Bad Aibling",
+"opening_hours": "24/7",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "15 EUR/day",
+"website": "https://www.therme-bad-aibling.de/service/wohnmobilplatz",
+"motorhome": "designated",
+"caravans": "no",
+"capacity": "31",
+"power_supply": "yes",
+"km": 0.32,
+"p": [
+47.85629,
+12.00633
+]
+},
+{
+"name": "Moarhof Hackling",
+"opening_hours": "Mar-Oct",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "55€/Nacht",
+"website": "https://www.moarhof-hackling.de/",
+"tents": "no",
+"power_supply": "yes",
+"km": 8.45,
+"p": [
+47.84831,
+11.88994
+]
+}
+]
+},
+"goegging": {
+"oh": [
+{
+"name": "Limestherme",
+"opening_hours": "We-Tu,PH 08:00-20:00; Th 08:00-22:00; Dec 24: off; Dec 25: off; Dec 31 off; Jan 01: 14:00-20:00",
+"amenity": "public_bath",
+"fee": "yes",
+"website": "https://www.limes-therme.de/",
+"km": 0.16,
+"p": [
+48.81878,
+11.78902
+]
+}
+],
+"platz": [
+{
+"name": "Campingplatz Felbermühle",
+"tourism": "camp_site",
+"fee": "yes",
+"contact:website": "http://www.felbermuehle.de",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 1.5,
+"p": [
+48.81712,
+11.76998
+]
+},
+{
+"name": "Reisemobilstellplatz Limes-Therme",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "14 EUR",
+"website": "https://www.limes-therme.de/footer/spalte-5/wohnmobil/",
+"power_supply": "yes",
+"km": 0.07,
+"p": [
+48.81691,
+11.7899
+]
+},
+{
+"name": "Trekkingcamp-Altmühlhonig",
+"opening_hours": "24/7",
+"tourism": "camp_site",
+"fee": "yes",
+"charge": "15,- € je Erwachsenen;5,- €/ Kind;3,-€ Strom",
+"website": "https://www.trekkingcamp-altmuehlhonig.de/",
+"access": "yes",
+"caravans": "yes",
+"tents": "yes",
+"backcountry": "yes",
+"capacity": "10",
+"power_supply": "yes",
+"km": 8.21,
+"p": [
+48.87849,
+11.72798
+]
+},
+{
+"name": "Reisemobilstellplatz Limes-Therme, lang",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "14 EUR",
+"website": "https://www.limes-therme.de/footer/spalte-5/wohnmobil/",
+"power_supply": "yes",
+"km": 0.0,
+"p": [
+48.81753,
+11.79005
+]
+},
+{
+"name": "Spargelhof Kügel",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "10 EUR",
+"website": "https://www.spargelhof-kuegel.de/camping",
+"caravans": "yes",
+"capacity": "12",
+"power_supply": "yes",
+"km": 2.89,
+"p": [
+48.83371,
+11.82033
+]
+}
+]
+},
+"watzmann": {
+"oh": [
+{
+"name": "Watzmanntherme",
+"opening_hours": "10:00-22:00",
+"leisure": "water_park",
+"website": "https://www.watzmann-therme.de/",
+"km": 0.18,
+"p": [
+47.6346,
+13.01084
+]
+}
+],
+"platz": [
+{
+"name": "Campingplatz Winkl-Landthal",
+"opening_hours": "Jan 01-Oct 31,Dec 01-31",
+"tourism": "camp_site",
+"website": "https://www.camping-winkl.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 7.13,
+"p": [
+47.67666,
+12.93548
+]
+},
+{
+"name": "Camping Allweglehen",
+"tourism": "camp_site",
+"website": "https://www.allweglehen.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 2.6,
+"p": [
+47.64714,
+13.03904
+]
+},
+{
+"name": "Grafenlehen",
+"opening_hours": "Mo-Su 08:00-12:30; Mo-Su 14:00-20:00",
+"tourism": "camp_site",
+"website": "https://www.camping-grafenlehen.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 4.77,
+"p": [
+47.59525,
+12.98631
+]
+},
+{
+"name": "Camping Mühlleiten",
+"tourism": "camp_site",
+"website": "https://www.camping-muehlleiten.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 4.2,
+"p": [
+47.60001,
+12.98903
+]
+},
+{
+"name": "CAMPING SÜDLICH VON SALZBURG",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.auwirt.com/camping.html",
+"tents": "yes",
+"km": 8.9,
+"p": [
+47.70421,
+13.06971
+]
+},
+{
+"name": "Wohnmobilstellplatz Großparkplatz Königssee",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "25 EUR",
+"contact:website": "https://www.koenigssee.de/parkplaetze-tarife",
+"caravans": "yes",
+"power_supply": "no",
+"km": 5.09,
+"p": [
+47.59234,
+12.98569
+]
+},
+{
+"name": "Wohnmobilhafen Allweglehen",
+"tourism": "caravan_site",
+"fee": "yes",
+"website": "https://www.allweglehen.de/",
+"power_supply": "yes",
+"km": 2.69,
+"p": [
+47.64803,
+13.03961
+]
+},
+{
+"name": "Wohnmobilhafen Allweglehen",
+"tourism": "caravan_site",
+"fee": "yes",
+"website": "https://www.allweglehen.de/",
+"power_supply": "yes",
+"km": 2.7,
+"p": [
+47.6487,
+13.03916
+]
+},
+{
+"tourism": "caravan_site",
+"tents": "no",
+"power_supply": "no",
+"km": 8.4,
+"p": [
+47.68412,
+13.09492
+]
+}
+]
+},
+"prien": {
+"oh": [
+{
+"name": "Prienavera",
+"opening_hours": "Mo-Su,PH 10:00-18:00 \"Erlebnisbad\" || Mo-Su,PH 10:00-18:00 \"Strandbad (An niederschlagsfreien Tagen und bei einer Luftemperatur über 18° und angemessener Wassertemperatur)\"",
+"leisure": "water_park",
+"website": "https://www.prienavera.de/de/",
+"km": 0.1,
+"p": [
+47.86393,
+12.367
+]
+}
+],
+"platz": [
+{
+"name": "Schraml",
+"opening_hours": "18:00-10:00",
+"tourism": "caravan_site",
+"fee": "yes",
+"power_supply": "no",
+"km": 1.05,
+"p": [
+47.85428,
+12.36766
+]
+},
+{
+"tourism": "camp_site",
+"km": 4.63,
+"p": [
+47.88441,
+12.41959
+]
+},
+{
+"name": "Wohnmobilstellplatz Seiserhof & Seiseralm",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "15 EUR",
+"website": "https://www.seiserhof.de/navid.72/wohnmobil-mieten-reisemobil-kaufen-camperverleih.htm",
+"tents": "no",
+"power_supply": "no",
+"km": 7.41,
+"p": [
+47.79706,
+12.36012
+]
+},
+{
+"tourism": "caravan_site",
+"power_supply": "no",
+"km": 0.06,
+"p": [
+47.86407,
+12.36538
+]
+},
+{
+"name": "Chiemsee Camping Rödlgries",
+"opening_hours": "Apr 1-Oct 31",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.chiemsee-camping.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"nudism": "no",
+"km": 8.27,
+"p": [
+47.84106,
+12.47153
+]
+},
+{
+"name": "Camping Stein",
+"opening_hours": "Apr 1-Oct 15",
+"tourism": "camp_site",
+"website": "https://www.camping-stein.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 7.62,
+"p": [
+47.88447,
+12.26844
+]
+},
+{
+"name": "Panorama Camping Harras",
+"tourism": "camp_site",
+"website": "https://www.camping-harras.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 2.67,
+"p": [
+47.8402,
+12.37407
+]
+},
+{
+"name": "Campingplatz Hofbauer",
+"tourism": "camp_site",
+"fee": "yes",
+"contact:website": "https://www.camping-prien-chiemsee.de/",
+"caravans": "yes",
+"tents": "yes",
+"nudism": "no",
+"km": 3.03,
+"p": [
+47.83836,
+12.35033
+]
+},
+{
+"name": "Stellplatz für Wohnmobile Übersee (Upper Bavaria)",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "23 EUR",
+"tents": "no",
+"capacity": "44",
+"power_supply": "yes",
+"km": 8.95,
+"p": [
+47.84023,
+12.48071
+]
+},
+{
+"name": "Wohnmobilhafen Chiemsee Bernau-Felden",
+"opening_hours": "24/7",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "15€ bis 25€ Saisonabhängig",
+"website": "https://wohnmobilhafen-am-chiemsee.de/",
+"capacity": "50",
+"power_supply": "yes",
+"km": 3.92,
+"p": [
+47.83095,
+12.38562
+]
+},
+{
+"name": "Wohnmobilstellplatz Tenniszentrum Bernau am Chiemsee",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "23 EUR",
+"website": "https://www.wohnmobilstellplaetze-bernau.de/",
+"tents": "no",
+"capacity": "40",
+"power_supply": "yes",
+"km": 6.12,
+"p": [
+47.80967,
+12.38224
+]
+},
+{
+"tourism": "camp_site",
+"km": 4.02,
+"p": [
+47.89959,
+12.36154
+]
+},
+{
+"name": "Wohnmobilstellplatz Beilhack WEST",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "15 EUR",
+"website": "https://www.chiemsee-alpenland.de/entdecken/alle-sehenswuerdigkeiten/wohnmobilstellplatz-beilhack-west-b19fbfce0b",
+"contact:website": "https://www.tourismus.prien.de/camping-am-chiemsee",
+"tents": "no",
+"capacity": "7",
+"power_supply": "yes",
+"km": 2.15,
+"p": [
+47.85376,
+12.34098
+]
+},
+{
+"name": "Campingplatz Mariengrund",
+"tourism": "camp_site",
+"website": "https://www.campingplatz-mariengrund.de/",
+"km": 5.17,
+"p": [
+47.81709,
+12.3642
+]
+}
+]
+},
+"donautherme": {
+"oh": [
+{
+"name": "Lifepark Max DCC",
+"opening_hours": "Mo-Fr 06:00-23:00; Sa-Su 08:00-21:00",
+"leisure": "sports_centre",
+"contact:website": "http://lifepark-max.de",
+"km": 0.39,
+"p": [
+48.76581,
+11.43883
+]
+},
+{
+"name": "Donautherme",
+"opening_hours": "Mo-Su,PH 10:00-22:00",
+"leisure": "water_park",
+"website": "https://www.donautherme.de/",
+"km": 0.01,
+"p": [
+48.76233,
+11.43841
+]
+}
+],
+"platz": [
+{
+"name": "AZUR Camping Am Auwaldsee",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "28 EUR",
+"website": "https://www.azur-camping.com/camp/Camp-Auwaldsee",
+"power_supply": "yes",
+"km": 2.17,
+"p": [
+48.75368,
+11.46472
+]
+},
+{
+"name": "Am Braunweiher",
+"tourism": "caravan_site",
+"amenity": "parking",
+"fee": "no",
+"access": "yes",
+"capacity": "50",
+"power_supply": "no",
+"km": 7.17,
+"p": [
+48.71032,
+11.49557
+]
+},
+{
+"name": "AZUR Campingpark Ingolstadt am Auwaldsee",
+"tourism": "camp_site",
+"website": "https://www.azur-camping.com/camp/Camp-Auwaldsee",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 2.29,
+"p": [
+48.75381,
+11.46655
+]
+},
+{
+"name": "Jugendzeltplatz des SJR",
+"tourism": "camp_site",
+"website": "https://www.sjr-in.de/Jugendzeltlagerplatz",
+"caravans": "no",
+"tents": "yes",
+"capacity": "50",
+"km": 3.71,
+"p": [
+48.75087,
+11.39186
+]
+},
+{
+"name": "Am Hallenbad Ingolstadt",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "6 EUR",
+"website": "https://www.ingolstadt-ifg.de/parkin/parkservice/wohnmobilstellplaetze",
+"caravans": "no",
+"tents": "no",
+"capacity": "13",
+"power_supply": "yes",
+"km": 1.39,
+"p": [
+48.76041,
+11.42014
+]
+}
+]
+},
+"passau": {
+"oh": [],
+"platz": [
+{
+"name": "Zeltplatz Passau",
+"opening_hours": "Apr 15-Sep 30",
+"tourism": "camp_site",
+"fee": "yes",
+"contact:website": "https://www.zeltplatz-passau.de/",
+"caravans": "no",
+"tents": "yes",
+"power_supply": "yes",
+"km": 5.42,
+"p": [
+48.58213,
+13.47331
+]
+},
+{
+"name": "Am Parkhaus Bahnhofstraße",
+"tourism": "caravan_site",
+"fee": "yes",
+"website": "https://www.passau.de/LebeninPassau/MobilinPassau/mitdemWohnmobil.aspx",
+"km": 3.31,
+"p": [
+48.57444,
+13.44722
+]
+},
+{
+"name": "AlpacaCamping",
+"tourism": "caravan_site",
+"website": "http://www.alpacacampng.de",
+"km": 4.99,
+"p": [
+48.60307,
+13.39835
+]
+},
+{
+"tourism": "camp_site",
+"km": 7.2,
+"p": [
+48.62096,
+13.38221
+]
+},
+{
+"name": "Winterhafen Racklau",
+"tourism": "caravan_site",
+"fee": "no",
+"website": "https://www.passau.de/bauen-umwelt/mobilitaet-verkehr/parkmoeglichkeiten/",
+"access": "yes",
+"tents": "yes",
+"capacity": "30",
+"power_supply": "no",
+"km": 2.2,
+"p": [
+48.57423,
+13.42787
+]
+},
+{
+"name": "Dreiflüsse-Camping",
+"opening_hours": "Mar 29-Oct 31: 07:30-12:00, 14:00-22:00",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://dreifluesse-camping.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 7.17,
+"p": [
+48.60707,
+13.34559
+]
+},
+{
+"name": "Ilzbrücke",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "15 EUR/24 hours",
+"website": "https://www.passau.de/bauen-umwelt/mobilitaet-verkehr/parkmoeglichkeiten/",
+"tents": "no",
+"capacity": "13",
+"power_supply": "yes",
+"km": 5.29,
+"p": [
+48.57867,
+13.47398
+]
+},
+{
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "25 EUR",
+"caravans": "yes",
+"tents": "no",
+"power_supply": "no",
+"km": 1.58,
+"p": [
+48.56029,
+13.43048
+]
+}
+]
+},
+"abbach": {
+"oh": [
+{
+"name": "Kaiser Therme",
+"opening_hours": "Mo-Fr 09:00-21:00; PH,Sa,Su 09:00-20:00",
+"opening_hours:sauna": "Mo-Fr 13:00-21:00; Sa, Su, Ph 11:00-20:00",
+"amenity": "public_bath",
+"fee": "yes",
+"website": "https://www.kaiser-therme.de/home",
+"km": 0.0,
+"p": [
+48.92856,
+12.04039
+]
+}
+],
+"platz": [
+{
+"name": "Campingplatz Kelheim-Herrnsaal Poschenrieder",
+"tourism": "camp_site",
+"website": "https://www.camping-bauernhof.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 7.53,
+"p": [
+48.90894,
+11.9437
+]
+},
+{
+"name": "Wohnmobilstellplatz Kaisert-Therme",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "20.60 EUR",
+"website": "https://www.kaiser-therme.de/wohnmobilstellplatz",
+"capacity": "34",
+"power_supply": "yes",
+"km": 0.12,
+"p": [
+48.92755,
+12.04064
+]
+},
+{
+"name": "Campingplatz Freizeitinsel",
+"tourism": "camp_site",
+"website": "https://www.campingplatz-freizeitinsel.de/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 1.82,
+"p": [
+48.93709,
+12.01947
+]
+},
+{
+"name": "Campingplatz Kapfelberg",
+"tourism": "camp_site",
+"website": "https://www.kelheim.de/poi/campingplatz_kapfelberg-1003/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 3.94,
+"p": [
+48.93099,
+11.98767
+]
+},
+{
+"name": "Naturcamping - Camping mit Aussicht",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.instagram.com/camping_mitaussicht",
+"km": 7.23,
+"p": [
+48.96767,
+11.96276
+]
+},
+{
+"name": "Campingplatz Donaulände Poikam",
+"tourism": "camp_site",
+"website": "https://donaulände.de/",
+"km": 3.21,
+"p": [
+48.93202,
+11.99755
+]
+}
+]
+},
+"sarvar": {
+"oh": [],
+"platz": [
+{
+"name": "Thermal camping",
+"tourism": "camp_site",
+"contact:website": "https://thermalcamping.com/",
+"caravans": "yes",
+"tents": "yes",
+"km": 0.47,
+"p": [
+47.24713,
+16.94671
+]
+},
+{
+"name": "Vadkert Major",
+"tourism": "camp_site",
+"website": "https://vadkertmajor.hu/rooms/details/13-kemping",
+"caravans": "yes",
+"tents": "yes",
+"km": 0.69,
+"p": [
+47.24464,
+16.94677
+]
+},
+{
+"tourism": "camp_site",
+"access": "customers",
+"km": 7.63,
+"p": [
+47.28735,
+16.85606
+]
+}
+]
+},
+"buek": {
+"oh": [],
+"platz": [
+{
+"name": "Gyógycamping",
+"tourism": "camp_site",
+"km": 0.17,
+"p": [
+47.37835,
+16.78207
+]
+},
+{
+"name": "Bene-hegy Camping",
+"tourism": "camp_site",
+"km": 8.28,
+"p": [
+47.39898,
+16.67683
+]
+},
+{
+"name": "Piroska kemping",
+"tourism": "camp_site",
+"website": "http://www.piroska.hu",
+"km": 1.51,
+"p": [
+47.37565,
+16.76277
+]
+},
+{
+"name": "Thermál Gyógykemping",
+"tourism": "camp_site",
+"website": "https://www.bukfurdo.hu/",
+"caravans": "yes",
+"km": 0.06,
+"p": [
+47.37723,
+16.78379
+]
+},
+{
+"name": "Éva kemping",
+"tourism": "camp_site",
+"km": 0.82,
+"p": [
+47.38385,
+16.78704
+]
+},
+{
+"tourism": "camp_site",
+"km": 8.31,
+"p": [
+47.43327,
+16.70954
+]
+},
+{
+"name": "Ottó Camping és Horgásztó",
+"tourism": "camp_site",
+"km": 5.47,
+"p": [
+47.39635,
+16.71553
+]
+},
+{
+"name": "Romantik Camping",
+"tourism": "camp_site",
+"contact:website": "http://www.romantikcamping.hu",
+"km": 1.13,
+"p": [
+47.38507,
+16.79219
+]
+}
+]
+},
+"heviz": {
+"oh": [
+{
+"name": "Hévízi-fürdő",
+"opening_hours": "Mo-Su 09:00-17:30",
+"leisure": "swimming_area",
+"access": "customers",
+"km": 0.08,
+"p": [
+46.78647,
+17.19227
+]
+}
+],
+"platz": [
+{
+"name": "Tündérkert Kemping",
+"opening_hours": "01:01-31:12",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://tkcamping.my.canva.site/magyar",
+"access": "yes",
+"caravans": "yes",
+"tents": "yes",
+"km": 7.35,
+"p": [
+46.76499,
+17.28599
+]
+},
+{
+"name": "Caravan Camping",
+"tourism": "camp_site",
+"website": "https://www.caravancamping.hu/",
+"km": 7.63,
+"p": [
+46.76488,
+17.28998
+]
+},
+{
+"name": "Panoráma Camping",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "http://www.panoramacamping.com/",
+"km": 2.67,
+"p": [
+46.80769,
+17.21112
+]
+},
+{
+"name": "Siesta",
+"tourism": "camp_site",
+"km": 3.62,
+"p": [
+46.76159,
+17.16268
+]
+},
+{
+"name": "Szent Ilona Kemping",
+"tourism": "camp_site",
+"website": "http://sz-grof.wix.com/st_ilona_camping2",
+"km": 6.72,
+"p": [
+46.78198,
+17.28293
+]
+},
+{
+"name": "Tulipán kemping",
+"tourism": "camp_site",
+"km": 7.7,
+"p": [
+46.76486,
+17.29088
+]
+},
+{
+"name": "Wellness Park Panzió & Camping",
+"tourism": "camp_site",
+"website": "http://www.josef.hu",
+"km": 8.56,
+"p": [
+46.76415,
+17.30278
+]
+},
+{
+"name": "Fiesta",
+"tourism": "camp_site",
+"km": 1.89,
+"p": [
+46.77619,
+17.17334
+]
+},
+{
+"name": "Vadócztanya sport- és ifjúsági tábor",
+"tourism": "camp_site",
+"km": 7.68,
+"p": [
+46.76505,
+17.29072
+]
+},
+{
+"name": "Castrum Camping",
+"tourism": "camp_site",
+"fee": "yes",
+"charge": "7200 HUF",
+"website": "http://castrum.eu/keszthely",
+"access": "private",
+"caravans": "yes",
+"tents": "yes",
+"km": 5.41,
+"p": [
+46.76734,
+17.25935
+]
+},
+{
+"name": "Dutch Hill",
+"tourism": "camp_site",
+"km": 8.88,
+"p": [
+46.82166,
+17.08558
+]
+},
+{
+"tourism": "camp_site",
+"km": 7.74,
+"p": [
+46.76429,
+17.29124
+]
+},
+{
+"tourism": "camp_site",
+"km": 7.6,
+"p": [
+46.76494,
+17.28958
+]
+},
+{
+"name": "Camping Gärtnerhof",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.campinggartnerhof.eu/",
+"access": "private",
+"motorhome": "yes",
+"caravans": "yes",
+"tents": "yes",
+"km": 5.25,
+"p": [
+46.766,
+17.25615
+]
+},
+{
+"name": "Hévízi Castrum Gyógykemping és Panzió",
+"tourism": "camp_site",
+"website": "http://www.castrum-group.hu",
+"km": 0.41,
+"p": [
+46.78353,
+17.19495
+]
+}
+]
+},
+"zalakaros": {
+"oh": [],
+"platz": [
+{
+"name": "Termál Kemping Zalatour",
+"opening_hours": "Apr 01-Oct 31: 00:00-24:00",
+"tourism": "camp_site",
+"website": "http://www.zalatour.hu",
+"km": 0.23,
+"p": [
+46.55265,
+17.12599
+]
+},
+{
+"tourism": "caravan_site",
+"km": 6.36,
+"p": [
+46.50062,
+17.08879
+]
+},
+{
+"name": "Camping Oase",
+"tourism": "camp_site",
+"website": "https://sites.google.com/campingoase.camp/camping-oase-zalakaros/deutsch/magyar",
+"km": 0.37,
+"p": [
+46.55607,
+17.12483
+]
+},
+{
+"name": "Balatontourist Termál Kemping Zalakaros",
+"tourism": "camp_site",
+"km": 0.27,
+"p": [
+46.55394,
+17.12636
+]
+}
+]
+},
+"kehida": {
+"oh": [
+{
+"name": "Szauna Oázis",
+"opening_hours": "Mo-Su 09:00-20:00",
+"leisure": "sauna",
+"website": "https://kehidatermal.hu/gyogy-es-elmenyfurdo/szauna-oazis",
+"nudism": "designated",
+"km": 0.05,
+"p": [
+46.8328,
+17.10694
+]
+},
+{
+"name": "Kehida Termál",
+"opening_hours": "09:00-20:00",
+"leisure": "water_park",
+"contact:website": "https://kehidatermal.hu/",
+"km": 0.01,
+"p": [
+46.83284,
+17.10634
+]
+}
+],
+"platz": [
+{
+"name": "Panoráma Camping",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "http://www.panoramacamping.com/",
+"km": 8.3,
+"p": [
+46.80769,
+17.21112
+]
+},
+{
+"name": "Siesta",
+"tourism": "camp_site",
+"km": 8.97,
+"p": [
+46.76159,
+17.16268
+]
+},
+{
+"name": "Veronika Camping",
+"tourism": "camp_site",
+"website": "http://www.veronikawellnesshotel.hu",
+"km": 0.9,
+"p": [
+46.83954,
+17.09942
+]
+},
+{
+"name": "Fiesta",
+"tourism": "camp_site",
+"km": 8.05,
+"p": [
+46.77619,
+17.17334
+]
+},
+{
+"name": "Dutch Hill",
+"tourism": "camp_site",
+"km": 1.99,
+"p": [
+46.82166,
+17.08558
+]
+},
+{
+"name": "Hévízi Castrum Gyógykemping és Panzió",
+"tourism": "camp_site",
+"website": "http://www.castrum-group.hu",
+"km": 8.59,
+"p": [
+46.78353,
+17.19495
+]
+}
+]
+},
+"lenti": {
+"oh": [],
+"platz": [
+{
+"name": "Sárberki Horgásztó Kemping",
+"tourism": "camp_site",
+"km": 1.46,
+"p": [
+46.63345,
+16.54286
+]
+},
+{
+"name": "Castrum Termálpanzió és Kemping",
+"tourism": "camp_site",
+"website": "http://www.lentikemping.hu",
+"km": 0.57,
+"p": [
+46.61789,
+16.53151
+]
+}
+]
+},
+"gyor": {
+"oh": [
+{
+"name": "RQ Vízi Élménypark és Gyógyfürdő",
+"opening_hours": "Mo-Th 16:00-21:00; Fr 10:00-21:00; Sa,Su 10:00-19:00",
+"leisure": "water_park",
+"contact:website": "https://rabaquelle.hu/",
+"km": 0.14,
+"p": [
+47.68912,
+17.62736
+]
+}
+],
+"platz": [
+{
+"name": "Vízitúra táborhely",
+"tourism": "camp_site",
+"km": 8.03,
+"p": [
+47.73403,
+17.54338
+]
+},
+{
+"tourism": "camp_site",
+"km": 8.23,
+"p": [
+47.69408,
+17.73655
+]
+},
+{
+"name": "City Camping",
+"tourism": "camp_site",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 1.41,
+"p": [
+47.7004,
+17.63017
+]
+},
+{
+"name": "Tópart Camping",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://topart-camping-gyor.webnode.hu/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 2.06,
+"p": [
+47.67766,
+17.60348
+]
+}
+]
+},
+"papa": {
+"oh": [],
+"platz": [
+{
+"name": "Várkert Termál Camping",
+"tourism": "camp_site",
+"website": "https://www.thermalkemping.hu/",
+"caravans": "yes",
+"tents": "yes",
+"km": 0.35,
+"p": [
+47.33922,
+17.47337
+]
+},
+{
+"name": "Termál Camping Pápa",
+"tourism": "caravan_site",
+"tents": "yes",
+"power_supply": "yes",
+"km": 0.23,
+"p": [
+47.33816,
+17.47384
+]
+}
+]
+},
+"celldomolk": {
+"oh": [
+{
+"name": "Vulkán Gyógy- és Élményfürdő",
+"opening_hours": "Mo-Th 09:00-19:00; Fr-Sa 09:00-20:30; Su 09:00-19:00",
+"leisure": "water_park",
+"website": "https://vulkanfurdo.hu/",
+"km": 0.36,
+"p": [
+47.24293,
+17.14333
+]
+}
+],
+"platz": [
+{
+"name": "Mesteri Kemping",
+"tourism": "camp_site",
+"website": "https://mesteritermal.hu/hu/szallashelyek/kemping",
+"km": 4.7,
+"p": [
+47.21902,
+17.0935
+]
+},
+{
+"name": "JUFA Vulkan Camping-Resort",
+"tourism": "camp_site",
+"fee": "yes",
+"caravans": "yes",
+"tents": "yes",
+"km": 0.56,
+"p": [
+47.241,
+17.14256
+]
+}
+]
+},
+"szechenyi": {
+"oh": [
+{
+"name": "Széchenyi Gyógyfürdő és Uszoda",
+"opening_hours": "Mo-Th 07:00-20:00; Fr 07:00-22:00; Sa,Su 08:00-20:00",
+"tourism": "attraction",
+"leisure": "water_park",
+"amenity": "public_bath",
+"fee": "yes",
+"website": "https://www.szechenyifurdo.hu/",
+"km": 0.02,
+"p": [
+47.51843,
+19.08225
+]
+}
+],
+"platz": [
+{
+"name": "Hawai Camping",
+"tourism": "camp_site",
+"km": 4.24,
+"p": [
+47.55539,
+19.06887
+]
+},
+{
+"name": "Ave Natura",
+"opening_hours": "Apr 01-Oct 31",
+"tourism": "camp_site",
+"contact:website": "http://www.campingavenatura.hu/",
+"motorhome": "yes",
+"caravans": "yes",
+"tents": "yes",
+"km": 8.17,
+"p": [
+47.51467,
+18.97298
+]
+},
+{
+"name": "Haller Camping",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://hallercamping.hu/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 4.73,
+"p": [
+47.47587,
+19.08347
+]
+},
+{
+"name": "Arena Camping Budapest",
+"opening_hours": "24/7",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://arenacamping.eu/",
+"motorhome": "yes",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 5.91,
+"p": [
+47.50327,
+19.15859
+]
+}
+]
+},
+"rudas": {
+"oh": [
+{
+"name": "Rudas Gyógyfürdő és Uszoda",
+"opening_hours": "Su-Th 06:00-20:00, Fr,Sa 06:00-03:00",
+"tourism": "attraction",
+"amenity": "public_bath",
+"fee": "yes",
+"website": "https://www.rudasfurdo.hu/",
+"km": 0.01,
+"p": [
+47.48907,
+19.04791
+]
+}
+],
+"platz": [
+{
+"name": "Hawai Camping",
+"tourism": "camp_site",
+"km": 7.54,
+"p": [
+47.55539,
+19.06887
+]
+},
+{
+"name": "Ave Natura",
+"opening_hours": "Apr 01-Oct 31",
+"tourism": "camp_site",
+"contact:website": "http://www.campingavenatura.hu/",
+"motorhome": "yes",
+"caravans": "yes",
+"tents": "yes",
+"km": 6.26,
+"p": [
+47.51467,
+18.97298
+]
+},
+{
+"name": "Haller Camping",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://hallercamping.hu/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 3.04,
+"p": [
+47.47587,
+19.08347
+]
+},
+{
+"name": "Csillebérci Szabadidő és Ifjúsági Központ",
+"tourism": "camp_site",
+"km": 6.57,
+"p": [
+47.49402,
+18.95995
+]
+},
+{
+"name": "Arena Camping Budapest",
+"opening_hours": "24/7",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://arenacamping.eu/",
+"motorhome": "yes",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 8.4,
+"p": [
+47.50327,
+19.15859
+]
+}
+]
+},
+"lukacs": {
+"oh": [
+{
+"name": "Szaunavilág, naturista rész",
+"opening_hours": "Mo, We-Fr 14:00-19:00; Tu 14:00-22:00; Sa, Su 07:00-19:00",
+"leisure": "sauna",
+"website": "https://www.lukacsfurdo.hu/szaunavilag-hazirendje",
+"nudism": "designated",
+"km": 0.05,
+"p": [
+47.51847,
+19.03688
+]
+},
+{
+"name": "Irgalmasok Veli bej fürdője",
+"opening_hours": "Mo-Su 06:00-12:00, 15:00-21:00",
+"amenity": "public_bath",
+"contact:website": "http://www.irgalmasrend.hu/site/velibej/home",
+"km": 0.12,
+"p": [
+47.51905,
+19.03698
+]
+},
+{
+"name": "Császár-Komjádi uszoda",
+"opening_hours": "Mo-Su 06:00-19:00",
+"leisure": "sports_centre",
+"contact:website": "https://nsu.hu/letesitmeny/csaszar-komjadi-sportuszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/",
+"km": 0.22,
+"p": [
+47.51999,
+19.03713
+]
+},
+{
+"name": "Szent Lukács Gyógyfürdő és Uszoda",
+"opening_hours": "07:00-19:00; Tu 07:00-22:00",
+"tourism": "attraction",
+"amenity": "public_bath",
+"fee": "yes",
+"website": "https://www.lukacsfurdo.hu/",
+"km": 0.01,
+"p": [
+47.51801,
+19.03689
+]
+}
+],
+"platz": [
+{
+"name": "Hawai Camping",
+"tourism": "camp_site",
+"km": 4.79,
+"p": [
+47.55539,
+19.06887
+]
+},
+{
+"name": "Ave Natura",
+"opening_hours": "Apr 01-Oct 31",
+"tourism": "camp_site",
+"contact:website": "http://www.campingavenatura.hu/",
+"motorhome": "yes",
+"caravans": "yes",
+"tents": "yes",
+"km": 4.78,
+"p": [
+47.51467,
+18.97298
+]
+},
+{
+"name": "Haller Camping",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://hallercamping.hu/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 5.83,
+"p": [
+47.47587,
+19.08347
+]
+},
+{
+"name": "Csillebérci Szabadidő és Ifjúsági Központ",
+"tourism": "camp_site",
+"km": 6.33,
+"p": [
+47.49402,
+18.95995
+]
+}
+]
+},
+"aquaworld": {
+"oh": [
+{
+"name": "Aquaworld Budapest",
+"opening_hours": "06:00-22:00",
+"leisure": "water_park",
+"contact:website": "https://www.aquaworldresort.hu/",
+"km": 0.04,
+"p": [
+47.60121,
+19.11121
+]
+}
+],
+"platz": [
+{
+"name": "5-ös kő, evezős táborhely",
+"tourism": "camp_site",
+"km": 3.2,
+"p": [
+47.62754,
+19.0934
+]
+},
+{
+"name": "Lupa Glamping",
+"tourism": "camp_site",
+"km": 4.28,
+"p": [
+47.62948,
+19.07169
+]
+},
+{
+"name": "Hawai Camping",
+"tourism": "camp_site",
+"km": 5.97,
+"p": [
+47.55539,
+19.06887
+]
+},
+{
+"name": "Árnyas Sziget Ifjúsági Tábor",
+"tourism": "camp_site",
+"km": 6.81,
+"p": [
+47.66236,
+19.10674
+]
+},
+{
+"name": "Regatta Szabadidőközpont",
+"tourism": "camp_site",
+"km": 6.94,
+"p": [
+47.66362,
+19.11107
+]
+},
+{
+"name": "Meteor TTE Erdei Telep",
+"tourism": "camp_site",
+"website": "https://erdeitelep.hu/vendegeinknek/kiado-szallasok/",
+"km": 8.78,
+"p": [
+47.68008,
+19.11664
+]
+}
+]
+},
+"harkany": {
+"oh": [],
+"platz": [
+{
+"name": "Termál Kemping",
+"tourism": "camp_site",
+"contact:website": "http://campingharkany.hu/",
+"km": 0.73,
+"p": [
+45.85612,
+18.23868
+]
+}
+]
+},
+"eger": {
+"oh": [
+{
+"name": "Bitskey Aladár Uszoda",
+"opening_hours": "Mo-Fr 06:00-21:00; Sa-Su 07:30-18:00",
+"leisure": "sports_centre",
+"fee": "yes",
+"website": "https://bitskey.egertermal.hu/",
+"km": 0.19,
+"p": [
+47.89964,
+20.38347
+]
+},
+{
+"name": "Bárány Uszoda",
+"opening_hours": "06:00-13:00",
+"leisure": "sports_centre",
+"fee": "yes",
+"website": "https://barany.egertermal.hu/",
+"km": 0.18,
+"p": [
+47.89952,
+20.38236
+]
+},
+{
+"name": "Egri Termálfürdő",
+"opening_hours": "Su-Th 09:00-20:00; Fr,Sa 09:00-22:00",
+"leisure": "water_park",
+"website": "http://egertermal.eger.hu/",
+"km": 0.11,
+"p": [
+47.89706,
+20.38267
+]
+}
+],
+"platz": [
+{
+"name": "Nomád Camping",
+"tourism": "camp_site",
+"website": "https://nomadhotel.hu/",
+"km": 8.19,
+"p": [
+47.94823,
+20.4634
+]
+},
+{
+"name": "Tulipán Camping",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.tulipancamping.com/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 1.86,
+"p": [
+47.89377,
+20.35883
+]
+}
+]
+},
+"miskolctapolca": {
+"oh": [
+{
+"name": "Barlangfürdő",
+"opening_hours": "Mo-Su 09:00-19:00",
+"leisure": "water_park",
+"amenity": "public_bath",
+"fee": "yes",
+"contact:website": "https://barlangfurdo.hu/",
+"km": 0.31,
+"p": [
+48.06036,
+20.74464
+]
+},
+{
+"name": "Ellipsum Élményfürdő",
+"opening_hours": "PH,Mo-Su 10:00-20:00",
+"leisure": "water_park",
+"km": 0.35,
+"p": [
+48.06394,
+20.75165
+]
+},
+{
+"name": "Ellipsum komplexum Strandfürdő",
+"opening_hours": "10:00-20:00",
+"leisure": "water_park",
+"contact:website": "http://miskolctapolcaistrand.hu/",
+"km": 0.14,
+"p": [
+48.06209,
+20.74992
+]
+}
+],
+"platz": [
+{
+"name": "Bodnár Gábor Cserkésztábor",
+"tourism": "camp_site",
+"km": 8.96,
+"p": [
+48.11454,
+20.65677
+]
+}
+]
+},
+"napfeny": {
+"oh": [
+{
+"opening_hours": "May 01-Jun 13,Sep 01-30 Mo-Fr 10:00-18:00; May 01-Jun 13,Sep 01-30 Sa-Su 09:00-19:00; Jun 14-Aug 31 Mo-Fr 10:00-18:00; Jun 14-Aug 31 Sa-Su 09:00-19:00; Aug 21-Sep 08 off",
+"leisure": "swimming_pool",
+"km": 0.17,
+"p": [
+46.25182,
+20.15683
+]
+},
+{
+"opening_hours": "May 01-Jun 13,Sep 01-30 Mo-Fr 10:00-18:00; May 01-Jun 13,Sep 01-30 Sa-Su 09:00-19:00; Jun 14-Aug 31 Mo-Fr 10:00-18:00; Jun 14-Aug 31 Sa-Su 09:00-19:00; Aug 21-Sep 08 off",
+"leisure": "swimming_pool",
+"access": "customers",
+"km": 0.22,
+"p": [
+46.25281,
+20.15875
+]
+},
+{
+"name": "Hungest Hotel Forrás",
+"opening_hours": "24/7",
+"tourism": "hotel",
+"contact:website": "https://www.hunguesthotels.hu/hu/hotel/szeged/hunguest_hotel_forras/napfenyfurdo/",
+"km": 0.18,
+"p": [
+46.252,
+20.16019
+]
+}
+],
+"platz": [
+{
+"name": "Partfürdő Kemping",
+"opening_hours": "May 01-Sep 30",
+"tourism": "camp_site",
+"fee": "yes",
+"contact:website": "https://www.szegedkemping.hu/",
+"caravans": "yes",
+"tents": "yes",
+"km": 0.46,
+"p": [
+46.25433,
+20.16182
+]
+}
+]
+},
+"catez": {
+"oh": [],
+"platz": [
+{
+"name": "Kamp Terme Čatež",
+"tourism": "camp_site",
+"km": 0.08,
+"p": [
+45.89114,
+15.62568
+]
+},
+{
+"name": "PZA Brežice",
+"tourism": "caravan_site",
+"fee": "no",
+"capacity": "3",
+"power_supply": "yes",
+"km": 2.72,
+"p": [
+45.89971,
+15.5921
+]
+}
+]
+},
+"olimia": {
+"oh": [],
+"platz": [
+{
+"name": "Camping Terme Olimia/Natura",
+"tourism": "camp_site",
+"km": 0.0,
+"p": [
+46.16472,
+15.60444
+]
+},
+{
+"name": "PZA Amon",
+"tourism": "caravan_site",
+"fee": "yes",
+"power_supply": "no",
+"km": 3.75,
+"p": [
+46.14373,
+15.56492
+]
+},
+{
+"name": "PZA Terme Olimia",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "30 EUR/night @ (23:00-07:00)",
+"power_supply": "no",
+"km": 0.87,
+"p": [
+46.15747,
+15.60872
+]
+},
+{
+"name": "PZA Rogaska Slatina",
+"tourism": "caravan_site",
+"fee": "no",
+"power_supply": "yes",
+"km": 6.78,
+"p": [
+46.22076,
+15.64012
+]
+}
+]
+},
+"rimske": {
+"oh": [],
+"platz": []
+},
+"lasko": {
+"oh": [
+{
+"name": "Hotel Thermana Park Laško",
+"opening_hours": "24/7",
+"tourism": "hotel",
+"leisure": "swimming_pool",
+"contact:website": "https://www.thermana.si/sl/accommodation/hotel-thermana-park-lasko",
+"km": 0.16,
+"p": [
+46.16218,
+15.23228
+]
+},
+{
+"name": "Hotel Zdravilišče Laško",
+"opening_hours": "24/7",
+"tourism": "hotel",
+"amenity": "restaurant",
+"website": "https://www.thermana.si/",
+"km": 0.13,
+"p": [
+46.15993,
+15.2323
+]
+}
+],
+"platz": [
+{
+"name": "PZA Celje - Mestni Park",
+"tourism": "caravan_site",
+"km": 7.51,
+"p": [
+46.22544,
+15.2612
+]
+},
+{
+"name": "PZA Celje (P+R)",
+"tourism": "caravan_site",
+"website": "https://www.zpo.si/objekt/postajalisce-za-avtodome-ul-xiv-divizije/",
+"km": 7.61,
+"p": [
+46.22503,
+15.26704
+]
+},
+{
+"name": "PZA Celjska koča",
+"tourism": "caravan_site",
+"website": "https://camperstop.si/lokacija/celjska-koca/",
+"km": 5.03,
+"p": [
+46.19511,
+15.27559
+]
+},
+{
+"name": "Kmetija Tratnik Kamp",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.facebook.com/kmetijatratnik.kampkotecnik",
+"caravans": "3",
+"tents": "yes",
+"capacity": "40",
+"power_supply": "yes",
+"km": 6.09,
+"p": [
+46.1976,
+15.17074
+]
+}
+]
+},
+"ptuj": {
+"oh": [
+{
+"name": "Zunanja savna v Termah Ptuj",
+"opening_hours": "Mo-Su 12:00-20:30",
+"leisure": "sauna",
+"fee": "yes",
+"km": 0.09,
+"p": [
+46.42199,
+15.85508
+]
+},
+{
+"name": "Notranja savna v Termah Ptuj",
+"opening_hours": "Mo-Su 12:00-20:30",
+"leisure": "sauna",
+"fee": "yes",
+"km": 0.08,
+"p": [
+46.4219,
+15.85606
+]
+}
+],
+"platz": [
+{
+"name": "Green Lake Kidričevo",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://green-lake.si/en/kamp/",
+"power_supply": "yes",
+"km": 7.53,
+"p": [
+46.43057,
+15.75544
+]
+},
+{
+"name": "Kamp Terme Ptuj - Glamping Vinska vas",
+"tourism": "camp_site",
+"website": "https://www.sava-hotels-resorts.com/sl/terme-ptuj/kampiranje/glamping-vinska-vas/",
+"access": "customers",
+"km": 0.26,
+"p": [
+46.42343,
+15.85418
+]
+},
+{
+"name": "Majolka",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "10 EUR",
+"power_supply": "yes",
+"km": 6.9,
+"p": [
+46.35992,
+15.86874
+]
+},
+{
+"name": "Kamp Terme Ptuj",
+"tourism": "camp_site",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 0.2,
+"p": [
+46.42279,
+15.85412
+]
+},
+{
+"name": "PZA Zabovci",
+"tourism": "caravan_site",
+"website": "https://avtokampi.si/kampi/pza-zabovci",
+"capacity": "8",
+"power_supply": "yes",
+"km": 5.48,
+"p": [
+46.3959,
+15.91858
+]
+}
+]
+},
+"terme3000": {
+"oh": [
+{
+"name": "Ajda",
+"opening_hours": "24/7",
+"tourism": "hotel",
+"km": 0.21,
+"p": [
+46.68307,
+16.22141
+]
+},
+{
+"name": "Termalni park Terme 3000",
+"opening_hours": "Mo-Su 09:00-21:00",
+"leisure": "water_park",
+"website": "https://www.sava-hotels-resorts.com/sl/terme-3000/ponudba-in-dozivetja/termalni-park-in-hotelski-bazeni/termalni-park-terme-3000/",
+"km": 0.08,
+"p": [
+46.68084,
+16.22114
+]
+}
+],
+"platz": [
+{
+"name": "Lovenjak",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://lovenjakov-dvor.si/kampiranje/",
+"caravans": "yes",
+"tents": "yes",
+"km": 6.2,
+"p": [
+46.68287,
+16.13892
+]
+},
+{
+"name": "Camping Terme 3000",
+"tourism": "camp_site",
+"website": "https://www.sava-hotels-resorts.com/de/terme-3000/camping/camping-terme-3000/",
+"km": 0.19,
+"p": [
+46.67949,
+16.22177
+]
+}
+]
+},
+"vivat": {
+"oh": [],
+"platz": [
+{
+"name": "Lovenjak",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://lovenjakov-dvor.si/kampiranje/",
+"caravans": "yes",
+"tents": "yes",
+"km": 5.82,
+"p": [
+46.68287,
+16.13892
+]
+},
+{
+"name": "Camping Terme 3000",
+"tourism": "camp_site",
+"website": "https://www.sava-hotels-resorts.com/de/terme-3000/camping/camping-terme-3000/",
+"km": 0.96,
+"p": [
+46.67949,
+16.22177
+]
+}
+]
+},
+"radenci": {
+"oh": [],
+"platz": [
+{
+"name": "Lovenjak",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://lovenjakov-dvor.si/kampiranje/",
+"caravans": "yes",
+"tents": "yes",
+"km": 8.35,
+"p": [
+46.68287,
+16.13892
+]
+},
+{
+"name": "Campingplatz Radkersburg",
+"tourism": "camp_site",
+"website": "https://www.parktherme.at/camping-bad-radkersburg/",
+"km": 7.0,
+"p": [
+46.68758,
+15.97519
+]
+},
+{
+"tourism": "camp_site",
+"km": 6.98,
+"p": [
+46.69598,
+15.99057
+]
+},
+{
+"name": "Glamping Stariha",
+"tourism": "camp_site",
+"leisure": "resort",
+"fee": "yes",
+"website": "https://glampingstariha.com/",
+"km": 7.94,
+"p": [
+46.68245,
+15.95317
+]
+}
+]
+},
+"bioterme": {
+"oh": [],
+"platz": [
+{
+"name": "Kamp Silva",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.apartmaji-silva.com/",
+"tents": "yes",
+"km": 7.72,
+"p": [
+46.51525,
+16.15584
+]
+},
+{
+"name": "PZA Bioterme",
+"tourism": "caravan_site",
+"website": "https://bioterme.si/en/postajalisce-za-avtodome-cenik/",
+"access": "customers",
+"power_supply": "yes",
+"km": 0.23,
+"p": [
+46.51335,
+16.05156
+]
+}
+]
+},
+"zrece": {
+"oh": [],
+"platz": [
+{
+"name": "PZA Vitanje",
+"tourism": "caravan_site",
+"fee": "no",
+"power_supply": "yes",
+"km": 7.15,
+"p": [
+46.38279,
+15.2946
+]
+},
+{
+"name": "PZA Resnik",
+"tourism": "caravan_site",
+"power_supply": "yes",
+"km": 6.74,
+"p": [
+46.4253,
+15.35283
+]
+},
+{
+"name": "PZA Resnik",
+"tourism": "caravan_site",
+"website": "https://www.ticzrece.si/novice/postajalisce-za-avtodome-resnik/",
+"capacity": "4",
+"power_supply": "yes",
+"km": 6.75,
+"p": [
+46.42536,
+15.35268
+]
+}
+]
+},
+"dobrna": {
+"oh": [],
+"platz": [
+{
+"name": "Camp Steska",
+"tourism": "camp_site",
+"fee": "yes",
+"access": "customers",
+"km": 5.29,
+"p": [
+46.31807,
+15.16118
+]
+},
+{
+"name": "PZA Vitanje",
+"tourism": "caravan_site",
+"fee": "no",
+"power_supply": "yes",
+"km": 7.17,
+"p": [
+46.38279,
+15.2946
+]
+}
+]
+},
+"snovik": {
+"oh": [],
+"platz": [
+{
+"name": "Kamp Resnik",
+"tourism": "camp_site",
+"website": "http://kampresnik.com",
+"caravans": "yes",
+"tents": "yes",
+"nudism": "no",
+"km": 6.36,
+"p": [
+46.22843,
+14.61947
+]
+},
+{
+"name": "Kamp Terme Snovik",
+"tourism": "camp_site",
+"caravans": "yes",
+"km": 0.38,
+"p": [
+46.22942,
+14.70834
+]
+}
+]
+},
+"topolsica": {
+"oh": [],
+"platz": [
+{
+"name": "PZA Mozirje",
+"tourism": "caravan_site",
+"tents": "no",
+"capacity": "4",
+"power_supply": "yes",
+"km": 8.23,
+"p": [
+46.35688,
+14.92974
+]
+},
+{
+"name": "Forest Camping Mozirje",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://campingmozirje.com/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 8.19,
+"p": [
+46.33112,
+14.99117
+]
+},
+{
+"name": "Camp Velenje",
+"tourism": "camp_site",
+"website": "https://camp-velenje.com/",
+"caravans": "yes",
+"tents": "yes",
+"km": 6.33,
+"p": [
+46.3694,
+15.08519
+]
+}
+]
+},
+"paradiso": {
+"oh": [],
+"platz": [
+{
+"name": "Kamp Terme Čatež",
+"tourism": "camp_site",
+"km": 2.2,
+"p": [
+45.89114,
+15.62568
+]
+},
+{
+"name": "PZA Brežice",
+"tourism": "caravan_site",
+"fee": "no",
+"capacity": "3",
+"power_supply": "yes",
+"km": 4.61,
+"p": [
+45.89971,
+15.5921
+]
+}
+]
+},
+"dolenjske": {
+"oh": [],
+"platz": [
+{
+"name": "Mali raj",
+"tourism": "caravan_site",
+"fee": "yes",
+"website": "https://www.maliraj.si/",
+"caravans": "yes",
+"power_supply": "yes",
+"nudism": "obligatory",
+"km": 1.52,
+"p": [
+45.77139,
+15.05136
+]
+},
+{
+"name": "Kamp Dolenjske Toplice",
+"tourism": "camp_site",
+"website": "https://www.kamp-dolenjsketoplice.si/",
+"caravans": "yes",
+"tents": "yes",
+"nudism": "no",
+"km": 0.25,
+"p": [
+45.7594,
+15.05527
+]
+},
+{
+"name": "Tabor Mojca",
+"tourism": "camp_site",
+"km": 0.55,
+"p": [
+45.7551,
+15.05286
+]
+},
+{
+"name": "Kamp Polje",
+"opening_hours": "Apr-Sep",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://kamp-polje.si/",
+"tents": "yes",
+"km": 1.09,
+"p": [
+45.767,
+15.05095
+]
+}
+]
+},
+"banovci": {
+"oh": [],
+"platz": [
+{
+"name": "FKK Therme Banovci",
+"tourism": "camp_site",
+"nudism": "yes",
+"km": 0.14,
+"p": [
+46.57157,
+16.17183
+]
+},
+{
+"name": "Kamp Silva",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.apartmaji-silva.com/",
+"tents": "yes",
+"km": 6.4,
+"p": [
+46.51525,
+16.15584
+]
+},
+{
+"name": "Carthago",
+"tourism": "caravan_site",
+"amenity": "parking",
+"access": "private",
+"km": 8.6,
+"p": [
+46.58218,
+16.28438
+]
+}
+]
+},
+"lendava": {
+"oh": [
+{
+"opening_hours": "Mo-Su 08:00-20:00",
+"leisure": "swimming_pool",
+"km": 0.06,
+"p": [
+46.5528,
+16.45962
+]
+},
+{
+"opening_hours": "Mo-Su 08:00-20:00",
+"leisure": "swimming_pool",
+"km": 0.02,
+"p": [
+46.55313,
+16.45961
+]
+}
+],
+"platz": [
+{
+"name": "Campingplatz Therme Lendava (Hotel Lipa)",
+"tourism": "camp_site",
+"fee": "no",
+"contact:website": "https://www.sava-camping.com/si/camping-lendava/kamp-terme-lendava",
+"km": 0.16,
+"p": [
+46.55192,
+16.45895
+]
+},
+{
+"name": "Castrum Termálpanzió és Kemping",
+"tourism": "camp_site",
+"website": "http://www.lentikemping.hu",
+"km": 8.97,
+"p": [
+46.61789,
+16.53151
+]
+}
+]
+},
+"aqualand": {
+"oh": [
+{
+"name": "Aqualand Moravia",
+"opening_hours": "Mo-Su 10:00-21:00",
+"leisure": "water_park",
+"website": "https://www.aqualand-moravia.cz/",
+"access": "customers",
+"km": 0.05,
+"p": [
+48.90233,
+16.57297
+]
+}
+],
+"platz": [
+{
+"name": "Autokemp U Vody",
+"tourism": "camp_site",
+"website": "https://www.ulangru.cz/",
+"caravans": "yes",
+"tents": "yes",
+"capacity": "100",
+"km": 6.31,
+"p": [
+48.88724,
+16.65525
+]
+},
+{
+"name": "Autokemp Merkur Pasohlávky",
+"tourism": "caravan_site",
+"fee": "yes",
+"website": "https://www.kemp-merkur.cz/",
+"power_supply": "yes",
+"km": 0.13,
+"p": [
+48.90161,
+16.5749
+]
+},
+{
+"name": "Yacht Club",
+"tourism": "camp_site",
+"km": 1.93,
+"p": [
+48.90015,
+16.54793
+]
+},
+{
+"name": "Autokemp Adéla",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.autokemp-adela.cz/",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"nudism": "no",
+"km": 3.64,
+"p": [
+48.87957,
+16.53858
+]
+},
+{
+"name": "Autokemp Merkur Pasohlávky",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.kemp-merkur.cz/",
+"access": "yes",
+"motorhome": "yes",
+"caravans": "yes",
+"tents": "yes",
+"capacity": "3500",
+"km": 0.66,
+"p": [
+48.89839,
+16.56698
+]
+},
+{
+"name": "AutoKemp Erika",
+"tourism": "camp_site",
+"website": "https://ubytovani-palava.webnode.cz/",
+"km": 3.72,
+"p": [
+48.87984,
+16.53681
+]
+},
+{
+"name": "tábořiště Klentnice",
+"tourism": "camp_site",
+"website": "https://www.klentnice.cz/index.php?nid=1433&lid=cs&oid=1391302",
+"caravans": "no",
+"tents": "yes",
+"km": 8.99,
+"p": [
+48.83526,
+16.64086
+]
+},
+{
+"name": "Kemp YachtClub Dyje",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.ycdyje.cz/",
+"access": "customers",
+"km": 8.17,
+"p": [
+48.87964,
+16.67793
+]
+},
+{
+"name": "Free Star autokemp",
+"tourism": "caravan_site",
+"fee": "yes",
+"power_supply": "yes",
+"km": 5.77,
+"p": [
+48.90279,
+16.65109
+]
+},
+{
+"name": "Stellplatz Pálava",
+"opening_hours": "Apr-Nov: Mo-Su 00:00-24:00",
+"tourism": "caravan_site",
+"fee": "yes",
+"website": "https://www.stellplatz-palava.cz/",
+"motorhome": "yes",
+"capacity": "12",
+"power_supply": "yes",
+"km": 5.07,
+"p": [
+48.85691,
+16.57878
+]
+}
+]
+},
+"aquapalace": {
+"oh": [
+{
+"name": "Aquapalace",
+"opening_hours": "Jan-Dec Mo-Su 10:00-22:00; Th-Sa 10:00-23:00; Jul-Aug Mo-Su 09:00-23:00",
+"leisure": "water_park",
+"website": "https://www.aquapalace.cz/",
+"km": 0.0,
+"p": [
+50.00742,
+14.57164
+]
+}
+],
+"platz": [
+{
+"name": "Prager",
+"tourism": "camp_site",
+"km": 4.47,
+"p": [
+50.0124,
+14.5121
+]
+}
+]
+},
+"losiny": {
+"oh": [],
+"platz": [
+{
+"name": "Mlýn",
+"tourism": "camp_site",
+"km": 0.52,
+"p": [
+50.02749,
+17.03706
+]
+},
+{
+"name": "Autokemping Krásné",
+"tourism": "camp_site",
+"km": 7.43,
+"p": [
+49.9653,
+17.03243
+]
+}
+]
+},
+"maximus": {
+"oh": [
+{
+"name": "Infinit Maximus",
+"opening_hours": "Mo-Fr 10:00-22:30; Sa-Su 09:00-22:30",
+"leisure": "sauna",
+"website": "https://www.infinit.cz/brno-prehrada",
+"km": 0.0,
+"p": [
+49.24322,
+16.51602
+]
+}
+],
+"platz": [
+{
+"name": "Kemp Oáza",
+"tourism": "camp_site",
+"website": "https://kempoaza.cz/",
+"km": 8.81,
+"p": [
+49.21035,
+16.4084
+]
+},
+{
+"tourism": "caravan_site",
+"km": 1.72,
+"p": [
+49.22911,
+16.50659
+]
+},
+{
+"tourism": "camp_site",
+"km": 4.59,
+"p": [
+49.26312,
+16.46198
+]
+},
+{
+"name": "Stellplatz Brno",
+"opening_hours": "24/7",
+"tourism": "caravan_site",
+"fee": "yes",
+"website": "https://www.stellplatzbrno.cz/",
+"power_supply": "yes",
+"km": 8.85,
+"p": [
+49.17992,
+16.58805
+]
+},
+{
+"tourism": "camp_site",
+"km": 7.48,
+"p": [
+49.19332,
+16.44855
+]
+},
+{
+"name": "Alpa",
+"tourism": "camp_site",
+"website": "https://www.campalpa.cz/",
+"km": 8.47,
+"p": [
+49.20677,
+16.41613
+]
+},
+{
+"name": "Camp Oása Chudčice",
+"tourism": "camp_site",
+"fee": "yes",
+"capacity": "25",
+"km": 6.74,
+"p": [
+49.28815,
+16.45527
+]
+},
+{
+"name": "Camping Hana",
+"tourism": "camp_site",
+"km": 5.98,
+"p": [
+49.27629,
+16.45265
+]
+},
+{
+"tourism": "camp_site",
+"access": "private",
+"km": 8.35,
+"p": [
+49.31055,
+16.56559
+]
+},
+{
+"name": "Obora",
+"tourism": "caravan_site",
+"fee": "yes",
+"km": 3.3,
+"p": [
+49.2568,
+16.47663
+]
+}
+]
+},
+"trebon": {
+"oh": [],
+"platz": [
+{
+"tourism": "camp_site",
+"km": 8.93,
+"p": [
+49.05631,
+14.66467
+]
+},
+{
+"name": "Lužnice",
+"tourism": "camp_site",
+"km": 6.84,
+"p": [
+49.06335,
+14.75982
+]
+},
+{
+"name": "Sportcentrum Doubí",
+"tourism": "camp_site",
+"website": "http://www.doubi.treb.cz/",
+"motorhome": "yes",
+"caravans": "yes",
+"tents": "yes",
+"km": 2.61,
+"p": [
+48.98456,
+14.77651
+]
+},
+{
+"name": "Autokemp Třeboň",
+"opening_hours": "May-Sep",
+"tourism": "caravan_site",
+"fee": "yes",
+"website": "https://www.autocamp-trebon.cz/",
+"motorhome": "yes",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 1.48,
+"p": [
+48.99314,
+14.76791
+]
+}
+]
+},
+"dunstreda": {
+"oh": [],
+"platz": [
+{
+"name": "Caravan Camp",
+"tourism": "caravan_site",
+"website": "http://www.caravancamp.sk",
+"caravans": "yes",
+"tents": "yes",
+"km": 0.25,
+"p": [
+47.98636,
+17.61102
+]
+},
+{
+"name": "Autokemping Thermalpark",
+"tourism": "caravan_site",
+"website": "https://www.thermalpark.sk/",
+"caravans": "yes",
+"tents": "yes",
+"capacity": "500",
+"power_supply": "yes",
+"km": 0.45,
+"p": [
+47.98078,
+17.60952
+]
+}
+]
+},
+"velkymeder": {
+"oh": [
+{
+"name": "Perličkový bazén",
+"opening_hours": "Mo-Su 09:30-11:00,11:30-13:00,14:00-16:00,16:30-19:00",
+"leisure": "swimming_pool",
+"capacity": "9",
+"km": 0.12,
+"p": [
+47.84586,
+17.76045
+]
+},
+{
+"name": "Vitálny svet - Sauny",
+"opening_hours": "Mo-Fr 11:00-19:30; Sa-Su 10:00-19:30",
+"leisure": "sauna",
+"website": "https://www.thermalcorvinus.eu/sk/wellness-spa-velky-meder/",
+"access": "customers",
+"km": 0.16,
+"p": [
+47.84556,
+17.76068
+]
+}
+],
+"platz": []
+},
+"senec": {
+"oh": [],
+"platz": [
+{
+"name": "Lúka Tomášov",
+"tourism": "camp_site",
+"fee": "no",
+"caravans": "yes",
+"tents": "yes",
+"backcountry": "yes",
+"km": 8.5,
+"p": [
+48.15294,
+17.34143
+]
+},
+{
+"name": "Vlčanská lúka",
+"tourism": "camp_site",
+"fee": "no",
+"tents": "yes",
+"backcountry": "yes",
+"km": 7.16,
+"p": [
+48.16081,
+17.35649
+]
+},
+{
+"tourism": "camp_site",
+"fee": "no",
+"backcountry": "yes",
+"km": 7.08,
+"p": [
+48.1527,
+17.41582
+]
+},
+{
+"tourism": "camp_site",
+"fee": "no",
+"caravans": "no",
+"backcountry": "yes",
+"km": 6.67,
+"p": [
+48.15635,
+17.39697
+]
+},
+{
+"name": "(backcounty)",
+"tourism": "camp_site",
+"fee": "no",
+"caravans": "no",
+"backcountry": "no",
+"km": 8.42,
+"p": [
+48.14476,
+17.44432
+]
+},
+{
+"tourism": "camp_site",
+"fee": "no",
+"caravans": "yes",
+"km": 7.42,
+"p": [
+48.15061,
+17.426
+]
+},
+{
+"tourism": "caravan_site",
+"amenity": "parking",
+"fee": "no",
+"km": 7.09,
+"p": [
+48.15253,
+17.41577
+]
+},
+{
+"name": "Táborisko Nová Dedinka",
+"tourism": "camp_site",
+"km": 6.85,
+"p": [
+48.17506,
+17.33739
+]
+},
+{
+"name": "Totemová lúka",
+"tourism": "camp_site",
+"fee": "no",
+"caravans": "no",
+"tents": "yes",
+"backcountry": "yes",
+"km": 8.81,
+"p": [
+48.179,
+17.30137
+]
+},
+{
+"name": "Karavanový kemp",
+"tourism": "caravan_site",
+"fee": "yes",
+"charge": "3 EUR/car; 2 EUR/motorcycle; 9 EUR/bus",
+"website": "https://slnecnejazera.eu/ubytovanie/",
+"km": 0.36,
+"p": [
+48.21395,
+17.40978
+]
+},
+{
+"name": "Stanový tábor SCR",
+"tourism": "camp_site",
+"website": "https://slnecnejazera.eu/ubytovanie/",
+"km": 1.36,
+"p": [
+48.22156,
+17.4222
+]
+}
+]
+},
+"rajecke": {
+"oh": [
+{
+"name": "Penzión Flámm",
+"opening_hours": "Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 11:00-22:00",
+"tourism": "hotel",
+"amenity": "restaurant",
+"website": "https://flamm.sk/",
+"km": 0.24,
+"p": [
+49.12688,
+18.68127
+]
+}
+],
+"platz": [
+{
+"name": "Slnečné skaly",
+"tourism": "camp_site",
+"website": "http://camping-raj.sk/",
+"caravans": "yes",
+"tents": "yes",
+"km": 3.19,
+"p": [
+49.14204,
+18.71919
+]
+},
+{
+"name": "Penzión Štefánik Autokemp",
+"opening_hours": "Apr-Oct Mo-Su 00:00-24:00",
+"tourism": "camp_site",
+"website": "https://www.penzionstefanik.sk/",
+"km": 7.94,
+"p": [
+49.16183,
+18.58632
+]
+}
+]
+},
+"trencianske": {
+"oh": [
+{
+"name": "Krym",
+"opening_hours": "24/7",
+"tourism": "hotel",
+"website": "https://www.kupele-teplice.sk/liecebne_domy/krym/",
+"km": 0.19,
+"p": [
+48.90971,
+18.17055
+]
+},
+{
+"name": "Margit",
+"opening_hours": "Mo-Fr 07:00-22:00 \"na objednávku/on appointment\"; Sa 08:00-22:00 \"na objednávku/on appointment\"; Su 08:00-21:00 \"na objednávku/on appointment\"",
+"tourism": "hotel",
+"website": "https://hotel-margit.webnode.sk/",
+"km": 0.24,
+"p": [
+48.90974,
+18.16816
+]
+}
+],
+"platz": []
+},
+"turcianske": {
+"oh": [
+{
+"name": "Rezident",
+"opening_hours": "Mo-Su 08:00-22:00",
+"tourism": "hotel",
+"amenity": "restaurant",
+"km": 0.26,
+"p": [
+48.86193,
+18.86098
+]
+},
+{
+"name": "Spa & Aquapark",
+"opening_hours": "Mo-Su 10:00-20:00",
+"tourism": "attraction",
+"leisure": "water_park",
+"website": "https://aquapark.therme.sk/",
+"km": 0.13,
+"p": [
+48.86148,
+18.8587
+]
+},
+{
+"name": "Spa & Aquapark",
+"opening_hours": "Mo-Fr 11:00-20:00; Sa-Su 10:00-20:00",
+"leisure": "water_park",
+"website": "https://aquapark.therme.sk/",
+"km": 0.01,
+"p": [
+48.86025,
+18.85849
+]
+}
+],
+"platz": [
+{
+"name": "Camping Drienok",
+"tourism": "camp_site",
+"km": 5.24,
+"p": [
+48.90135,
+18.89291
+]
+}
+]
+},
+"besenova": {
+"oh": [],
+"platz": [
+{
+"name": "Mara CAMPING / ATC Liptovský Trnovec",
+"tourism": "camp_site",
+"website": "https://maracamping.sk/",
+"caravans": "yes",
+"tents": "yes",
+"km": 8.2,
+"p": [
+49.11027,
+19.5454
+]
+},
+{
+"tourism": "caravan_site",
+"km": 6.7,
+"p": [
+49.12953,
+19.51593
+]
+},
+{
+"tourism": "caravan_site",
+"km": 6.7,
+"p": [
+49.12994,
+19.51574
+]
+},
+{
+"tourism": "caravan_site",
+"km": 6.71,
+"p": [
+49.13088,
+19.51503
+]
+},
+{
+"tourism": "caravan_site",
+"km": 6.71,
+"p": [
+49.13065,
+19.51526
+]
+},
+{
+"name": "Camping Marina Liptov",
+"tourism": "camp_site",
+"caravans": "yes",
+"tents": "yes",
+"km": 3.57,
+"p": [
+49.11796,
+19.47758
+]
+},
+{
+"name": "Kemping Villa Betula Resort",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.villabetula.sk/sk/kemping-rezervacia",
+"motorhome": "yes",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 6.73,
+"p": [
+49.13675,
+19.51002
+]
+},
+{
+"name": "Kemping Chalúpkovo",
+"tourism": "camp_site",
+"website": "https://www.chalupkovo.sk/kemping/",
+"km": 8.63,
+"p": [
+49.04727,
+19.3539
+]
+}
+]
+},
+"tatralandia": {
+"oh": [
+{
+"name": "Liptov Aréna",
+"opening_hours": "Mo-Su 08:00-22:00",
+"leisure": "sports_centre",
+"website": "https://www.liptovarena.sk/",
+"km": 0.3,
+"p": [
+49.10438,
+19.57111
+]
+}
+],
+"platz": [
+{
+"name": "Mara CAMPING / ATC Liptovský Trnovec",
+"tourism": "camp_site",
+"website": "https://maracamping.sk/",
+"caravans": "yes",
+"tents": "yes",
+"km": 1.96,
+"p": [
+49.11027,
+19.5454
+]
+},
+{
+"name": "Táborisko pri studničke",
+"tourism": "camp_site",
+"fee": "yes",
+"access": "yes",
+"capacity": "15",
+"km": 7.11,
+"p": [
+49.15553,
+19.63362
+]
+},
+{
+"name": "Teepeecko",
+"tourism": "camp_site",
+"website": "https://www.teepeecko.com/",
+"km": 3.76,
+"p": [
+49.14083,
+19.57382
+]
+},
+{
+"tourism": "caravan_site",
+"fee": "yes",
+"km": 5.97,
+"p": [
+49.05384,
+19.58166
+]
+},
+{
+"tourism": "caravan_site",
+"km": 4.82,
+"p": [
+49.12953,
+19.51593
+]
+},
+{
+"tourism": "caravan_site",
+"km": 4.86,
+"p": [
+49.12994,
+19.51574
+]
+},
+{
+"tourism": "caravan_site",
+"km": 4.96,
+"p": [
+49.13088,
+19.51503
+]
+},
+{
+"tourism": "caravan_site",
+"km": 4.93,
+"p": [
+49.13065,
+19.51526
+]
+},
+{
+"name": "Camping Marina Liptov",
+"tourism": "camp_site",
+"caravans": "yes",
+"tents": "yes",
+"km": 7.09,
+"p": [
+49.11796,
+19.47758
+]
+},
+{
+"name": "Bystrina",
+"tourism": "camp_site",
+"website": "https://bystrinaresort.sk/kemping-bystrina/",
+"caravans": "yes",
+"tents": "yes",
+"backcountry": "yes",
+"km": 8.16,
+"p": [
+49.03385,
+19.57739
+]
+},
+{
+"name": "Kemping Villa Betula Resort",
+"tourism": "camp_site",
+"fee": "yes",
+"website": "https://www.villabetula.sk/sk/kemping-rezervacia",
+"motorhome": "yes",
+"caravans": "yes",
+"tents": "yes",
+"power_supply": "yes",
+"km": 5.63,
+"p": [
+49.13675,
+19.51002
+]
+}
+]
+},
+"poprad": {
+"oh": [],
+"platz": []
+},
+"kesov": {
+"oh": [],
+"platz": [
+{
+"tourism": "camp_site",
+"km": 4.14,
+"p": [
+48.19914,
+18.11681
+]
+},
+{
+"name": "Karavan kemp Kesov",
+"tourism": "caravan_site",
+"website": "https://kesov.sk/",
+"tents": "yes",
+"km": 1.16,
+"p": [
+48.16869,
+18.06724
+]
+}
+]
+}
+}

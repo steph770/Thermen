@@ -1,0 +1,26 @@
+{
+"id": "trencianske",
+"seiten": {
+"https://www.kupele-teplice.sk/": [
+"Parkovanie pre hostí",
+"Infolinka o pobytoch",
+"+421 905 841 061",
+"Po-Ne 8:00-21:00 hod.",
+"Rezervácie pobytov",
+"+421 32 6514 000",
+"Po-Pi 8:00-16:30 hod.",
+"Rezervácie procedúr",
+"+421 32 6514 140",
+"+421 32 6514 775",
+"predajprocedur@slktn.sk",
+"Po-Ne 08:00-18:00 hod.",
+"eShop",
+"Vernostný program",
+"Partnerské zľavy"
+]
+},
+"fehler": [
+"https://www.kupele-teplice.sk/en/about-us/historical-hammam/ 403",
+"https://www.kupele-teplice.sk/de/behandlungen-und-wellness/wellmed-wellness-center/ 403"
+]
+}
