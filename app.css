@@ -190,3 +190,113 @@ dl{margin:0}
 .meldung.da{opacity:1;transform:translate(-50%,0)}
 @media (min-width:640px){.blatt{margin:auto;border-radius:22px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Favoriten */
+.herzknopf{width:44px;height:44px;display:grid;place-items:center;border-radius:50%}
+.herzknopf svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+.herzknopf[aria-pressed=true] svg{fill:var(--glut3);stroke:var(--glut3)}
+.karte>.herzknopf{position:absolute;top:8px;right:8px;background:var(--flaeche);color:var(--tinte)}
+.zurueck{justify-content:space-between;align-items:center}
+.marke.herz{background:none;box-shadow:inset 0 0 0 1.5px var(--glut3)}
+.marke.notiz{background:none;box-shadow:inset 0 0 0 1.5px var(--linie)}
+.nadel.fav{outline:3px solid var(--glut3);outline-offset:1px;opacity:1}
+.legende i.favpunkt{background:none;box-shadow:inset 0 0 0 3px var(--glut3)}
+.zurroute{width:100%;margin-top:10px}
+
+/* Öffnungszeiten und Kommentare */
+.offenzeiten{list-style:none;margin:4px 0 8px;padding:0}
+.offenzeiten li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px solid var(--linie)}
+.offenzeiten li:first-child{border-top:0}
+.offenzeiten b{font-weight:600;font-stretch:92%}
+.offenzeiten .heute span{font-weight:700}
+.notizen ul{list-style:none;margin:6px 0 12px;padding:0;display:grid;gap:8px}
+.notizen li{position:relative;background:var(--flaeche);border-radius:14px;padding:11px 52px 11px 14px}
+.notizen li p{white-space:pre-wrap;font-size:15.5px}
+.notizen li small{color:var(--leise);font-size:13.5px}
+.notizen li button{position:absolute;right:4px;top:4px;min-width:44px;height:44px;display:grid;place-items:center;color:var(--leise);font-size:14px;font-weight:650;padding:0 8px;background:var(--flaeche);border-radius:12px}
+.notizen li svg{width:16px;height:16px}
+textarea,.notizfuss input,.eingabe input,.suchfeld,.reise input,.etappe select{font:inherit;color:inherit;background:var(--flaeche);border:1px solid var(--linie);border-radius:var(--r);padding:0 14px;min-height:46px;min-width:0}
+textarea{width:100%;padding:11px 14px;resize:vertical;display:block;line-height:1.4}
+textarea::placeholder,.notizfuss input::placeholder{color:var(--leise)}
+.notizfuss{display:flex;gap:8px;margin-top:8px}
+.notizfuss input{flex:1}
+
+/* Route */
+.umschalter{display:grid;grid-template-columns:1fr 1fr;background:var(--kachel-hell);border-radius:14px;padding:4px;margin:6px 0 12px}
+.umschalter button{min-height:44px;border-radius:11px;text-align:center;font-weight:600}
+.umschalter button[aria-pressed=true]{background:var(--flaeche);box-shadow:0 1px 3px rgba(16,48,46,.16)}
+.reise{background:var(--flaeche);border-radius:18px;padding:4px 14px}
+.reise label,.reise .orte{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:50px;width:100%}
+.reise label+label,.reise .orte{border-top:1px solid var(--linie)}
+.reise label{color:var(--leise);font-size:15px}
+.reise input{border:0;background:none;padding:0;text-align:right;font-weight:600;color:var(--tinte);min-width:0;max-width:220px;color-scheme:inherit}
+.reise .orte{font-size:15px;padding:8px 0;line-height:1.3}
+.reise .orte b,.link{color:var(--kachel);font-weight:650}
+.link{display:inline;text-decoration:underline;text-underline-offset:3px;padding:6px 0}
+.summe{font-weight:650;margin:16px 2px 8px;font-size:16px;line-height:1.35}
+.rkarte{height:210px;border-radius:18px;overflow:hidden;border:1px solid var(--linie);background:var(--kachel-hell);z-index:0}
+.nr{width:26px;height:26px;border-radius:50%;background:#1F6F6B;color:#fff;border:2px solid #fff;display:grid;place-items:center;font:700 13px/1 "Mona Sans",sans-serif;box-shadow:0 1px 4px rgba(0,0,0,.4)}
+.nr.start{background:#10302E}
+.hinweisbox{background:var(--kachel-hell);border-radius:16px;padding:12px 14px;margin-top:12px;display:grid;gap:10px;font-size:15px}
+.hinweisbox .knopf{justify-self:start}
+
+/* Zeitachse: eine Linie vom Aufbruch bis zur Heimkehr, je Thermentag ein Knoten */
+.tour{list-style:none;margin:18px 0 0;padding:0}
+.tagpunkt{position:relative;padding:0 0 20px 26px}
+.tagpunkt::before{content:"";position:absolute;left:7px;top:12px;bottom:-12px;width:2.5px;background:var(--kachel)}
+.tagpunkt:last-child::before{display:none}
+.tagpunkt::after{content:"";position:absolute;left:0;top:4px;width:16px;height:16px;border-radius:50%;background:var(--glut2);border:3px solid var(--dampf);box-sizing:border-box;box-shadow:0 0 0 2px var(--glut2)}
+.tagpunkt.start::after,.tagpunkt.heimpunkt::after,.tagpunkt.leerpunkt::after{background:var(--dampf);box-shadow:0 0 0 2px var(--kachel)}
+.tagpunkt h3{font-size:16.5px;font-weight:700;font-stretch:104%;line-height:1.4}
+.tagpunkt.drueber .halt{opacity:.72}
+.ablauf{list-style:none;margin:2px 0 0;padding:0;color:var(--leise);font-size:15px}
+.halt{background:var(--flaeche);border-radius:16px;padding:12px 14px 14px;margin-top:6px}
+.obenauf{display:flex;justify-content:space-between;gap:4px;align-items:flex-start}
+.obenauf .zeile{flex:1;min-width:0;min-height:44px}
+.obenauf strong{display:block;font-size:17.5px;font-weight:700;line-height:1.2}
+.obenauf span{font-size:14.5px;color:var(--leise)}
+.tun{display:flex;margin:-6px -8px 0 0;flex:none}
+.tun button{width:38px;height:44px;display:grid;place-items:center;color:var(--leise)}
+.tun button:disabled{opacity:.28}
+.tun svg{width:18px;height:18px}
+.halt .hin,.klein{font-size:14.5px;color:var(--leise);margin-top:6px}
+.sauna{margin-top:2px;font-size:15.5px}
+.warnung{background:var(--warn-fl);color:var(--warn);border-radius:12px;padding:9px 12px;font-size:14.5px;margin-top:10px}
+.warnung .link{color:inherit}
+.band{position:relative;height:16px;border-radius:5px;background:var(--linie);margin:12px 0 22px}
+.band i{position:absolute;top:0;bottom:0}
+.band .offen{background:var(--glut1);opacity:.45}
+.band .weg{background:var(--sole)}
+.band .heiss{background:linear-gradient(90deg,var(--glut2),var(--glut3));border-radius:4px}
+.band b{position:absolute;top:18px;transform:translateX(-50%);font-size:11.5px;font-weight:500;color:var(--leise);font-stretch:90%}
+.weiter{margin-top:22px}
+.weiter h2{font-size:20px;font-weight:700;font-stretch:108%;line-height:1.2}
+.weiter .unter{margin-top:3px}
+.regeln,.laender{margin:10px 0 12px}
+.regeln .chip,.laender .chip{height:40px;padding:0 13px;font-size:14.5px}
+.weiter .ziel .zeile{padding:12px 10px 12px 14px}
+.weiter .ziel .marken{margin-top:7px}
+.knopfreihe{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.knopfreihe .knopf{flex:1 1 150px;text-align:center}
+.voll{margin-top:4px;padding-left:26px}
+.etappe{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:15px}
+.etappe select{font-weight:600}
+.tourtipp{background:var(--flaeche);border-radius:18px;padding:14px;margin-top:14px}
+.tourtipp .summe{margin:0 0 8px}
+.tourtipp ol{list-style:none;margin:0;padding:0}
+.tourtipp li{display:flex;gap:12px;padding:9px 0;border-top:1px solid var(--linie)}
+.tourtipp li>b{width:26px;flex:none;font-weight:650;color:var(--kachel);padding-top:1px}
+.tourtipp .zeile{flex:1;min-width:0}
+.tourtipp strong{display:block;font-weight:650;line-height:1.25}
+.tourtipp span{font-size:14.5px;color:var(--leise)}
+.tourtipp .knopf{width:100%;margin-top:10px}
+.eingabe{display:grid;gap:6px;font-weight:600;font-size:15px}
+.eingabe input{font-weight:400}
+.haken2{display:flex;align-items:center;gap:10px;min-height:44px}
+.haken2 input{width:22px;height:22px;accent-color:var(--kachel)}
+.suchfeld{width:100%}
+.suchliste{max-height:52dvh;overflow-y:auto}
+.ziel.such{width:100%}
+.ziel.such .zeile{padding:11px 14px}
+@media (min-width:900px){.tour,.tourtipp,.reise,.umschalter,.weiter,.rkarte,.umschalter~.summe,.umschalter~.fuss,.umschalter~.knopfreihe,.umschalter~.hinweisbox,.umschalter~.warnung{max-width:760px;margin-left:auto;margin-right:auto}}
+.nb{white-space:nowrap}

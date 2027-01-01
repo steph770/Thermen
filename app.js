@@ -1,6 +1,8 @@
-import { THERMEN, STAND } from "./daten.js?v=3";
-import { verbinde } from "./sync.js?v=3";
-import config from "./firebase-config.js?v=3";
+import { THERMEN, STAND } from "./daten.js?v=4";
+import { verbinde } from "./sync.js?v=4";
+import config from "./firebase-config.js?v=4";
+import { route as routenplaner } from "./route.js?v=4";
+import { zeitenVon } from "./planer.js?v=4";
 
 const $ = (s, w = document) => w.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -22,17 +24,21 @@ const ausIso = (s) => { const [j, m, t] = s.split("-").map(Number); return new D
 const schoen = (s) => ausIso(s).toLocaleDateString("de-AT", { day: "numeric", month: "long", year: "numeric" });
 const tagMonat = (s) => ausIso(s).toLocaleDateString("de-AT", { day: "numeric", month: "long" });
 const saisonJahr = (d = heute()) => (d.getMonth() >= 3 ? d.getFullYear() : d.getFullYear() - 1);
-const feldVon = (t) => (t.noe ? `n${saisonJahr()}` : `j${heute().getFullYear()}`);
-const zeitraum = (t) => (t.noe ? [`${saisonJahr()}-04-01`, `${saisonJahr() + 1}-03-31`] : [`${heute().getFullYear()}-01-01`, `${heute().getFullYear()}-12-31`]);
-const warDort = (t) => (besuche[t.id] || {})[feldVon(t)] || null;
+const feldVon = () => `n${saisonJahr()}`;
+const zeitraum = () => [`${saisonJahr()}-04-01`, `${saisonJahr() + 1}-03-31`];
+// Abgehakt wird nur die NÖ-Card: ein Eintritt pro Ziel und Saison
+const warDort = (t) => (t.noe && (besuche[t.id] || {})[feldVon()]) || null;
+const istFavorit = (t) => !!(besuche[t.id] || {}).fav;
+const notizen = (t) => Object.entries(besuche[t.id] || {}).filter(([f, w]) => f.startsWith("k_") && w && w.t).map(([f, w]) => ({ f, ...w })).sort((a, b) => (a.z || 0) - (b.z || 0));
 // Manche NÖ-Card-Leistungen gelten nur in einem Teil der Saison (Monat-Tag von/bis)
-const pausiert = (t) => { if (!t.noe || !t.noe[3]) return false; const h = iso(heute()).slice(5); return h < t.noe[3].slice(5) || h > t.noe[4].slice(5); };
+const pausiert = (t, d = iso(heute())) => { if (!t.noe || !t.noe[3]) return false; const h = d.slice(5); return h < t.noe[3].slice(5) || h > t.noe[4].slice(5); };
+const noeGilt = (t, d) => !!t.noe && !pausiert(t, d) && !(besuche[t.id] || {})[`n${saisonJahr(ausIso(d))}`];
 
 // ---------- Zustand ----------
 const LEER = { laender: [], max: 400, preis: 90, saunen: 0, nackt: false, sort: "zeit" };
 let besuche = merk.lies("besuche", {});
 let filter = { ...LEER, ...merk.lies("filter", {}) };
-let chips = new Set(merk.lies("chips", []));
+let chips = new Set(merk.lies("chips", []).filter((c) => c !== "offen"));
 let ansicht = merk.lies("ansicht", "liste");
 let suche = "", code = merk.lies("code", null), leitung = null, stand = code ? "verbinde" : "lokal", karte = null, marker = null, scrollY0 = 0;
 
@@ -67,10 +73,12 @@ function preisText(t) {
 }
 function marken(t) {
   const m = [], d = warDort(t);
-  if (d) m.push(`<span class="marke war">Dort am ${ausIso(d).toLocaleDateString("de-AT", { day: "numeric", month: "numeric", year: "numeric" })}</span>`);
+  if (d) m.push(`<span class="marke war">Eingelöst ${ausIso(d).toLocaleDateString("de-AT", { day: "numeric", month: "numeric", year: "numeric" })}</span>`);
   if (t.noe) m.push(t.noe[0] === "inkl" ? '<span class="marke noe">NÖ-Card, Sauna gratis</span>' : '<span class="marke noe schwach">NÖ-Card, Sauna mit Aufpreis</span>');
   if (t.wc[0] !== "nein") m.push(`<span class="marke">WellCard${t.wc[0] === "teil" ? " mit Einschränkung" : ""}</span>`);
+  if (t.vc) m.push('<span class="marke">Vitality Club</span>');
   if (t.bar === "ja") m.push('<span class="marke">Saunabar</span>');
+  const k = notizen(t).length; if (k) m.push(`<span class="marke notiz">${k} ${k === 1 ? "Kommentar" : "Kommentare"}</span>`);
   if (t.id === "abbach") m.push('<span class="marke warn">Schließt am 1. Februar</span>');
   return m.length ? `<div class="marken">${m.join("")}</div>` : "";
 }
@@ -81,10 +89,12 @@ const suchText = new Map(THERMEN.map((t) => [t.id, [t.n, t.o, LAND[t.l], ...t.s.
 
 // ---------- Filter ----------
 const CHIPS = [
+  ["fav", "Favoriten", istFavorit],
   ["noe", "NÖ-Card", (t) => !!t.noe],
   ["noesauna", "NÖ-Card, Sauna gratis", (t) => t.noe && t.noe[0] === "inkl"],
+  ["noeoffen", "NÖ-Card noch offen", (t) => t.noe && !warDort(t)],
   ["wc", "WellCard", (t) => t.wc[0] !== "nein"],
-  ["offen", "Noch nicht dort", (t) => !warDort(t)],
+  ["vc", "Vitality Club", (t) => !!t.vc],
   ["warm", "Whirlpool oder Warmbecken", hatWarm],
   ["bar", "Saunabar", (t) => t.bar === "ja"],
 ];
@@ -107,12 +117,14 @@ function treffer() {
 // ---------- Ansichten ----------
 function zeichne() {
   document.querySelectorAll(".leiste button").forEach((b) => (b.dataset.ansicht === ansicht ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current")));
-  $("#suchzeile").hidden = $("#chips").hidden = ansicht === "noe";
+  $("#suchzeile").hidden = $("#chips").hidden = ansicht === "noe" || ansicht === "route";
   $("#chips").innerHTML = CHIPS.map(([k, n]) => `<button type="button" class="chip ${k.startsWith("noe") ? "noe" : ""}" data-chip="${k}" aria-pressed="${chips.has(k)}">${n}</button>`).join("");
   const z = filterZahl(); $("#filterZahl").hidden = !z; $("#filterZahl").textContent = z;
   if (ansicht !== "karte" && karte) { karte.remove(); karte = null; }
-  ({ liste: zeigeListe, noe: zeigeNoe, karte: zeigeKarte }[ansicht] || zeigeListe)();
+  if (ansicht !== "route") planer.zu();
+  ({ liste: zeigeListe, noe: zeigeNoe, karte: zeigeKarte, route: planer.zeige }[ansicht] || zeigeListe)();
 }
+const herz = (t) => `<button type="button" class="herzknopf" data-fav="${t.id}" aria-pressed="${istFavorit(t)}" aria-label="${esc(t.n)} ist Favorit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3 4.3 12.8a4.9 4.9 0 0 1 0-7 5 5 0 0 1 7 0l.7.7.7-.7a5 5 0 0 1 7 0 4.9 4.9 0 0 1 0 7Z"/></svg></button>`;
 function karteHtml(t) {
   const a = t.bi.filter((b) => b.w === "a"), s = t.bi.filter((b) => b.w !== "a");
   const b = [...a.slice(0, 1), ...s.slice(0, a.length ? 2 : 3)]; if (b.length < 3) b.push(...a.slice(1, 4 - b.length));
@@ -120,7 +132,7 @@ function karteHtml(t) {
     <div class="mosaik n${Math.min(3, b.length)}">${b.length ? b.slice(0, 3).map((x) => bild(x, t)).join("") : "Kein Foto verfügbar"}</div>
     <div class="text"><div class="titel"><h2>${esc(t.n)}</h2><span class="preis">${preisText(t)}</span></div>
     <p class="ort">${esc(t.o)}${t.l === "AT" ? "" : ", " + LAND[t.l]}, ${fahrt(t.m)} ab Wien</p>
-    ${leiter(t)}<p class="fakten">${saunaText(t)}<br>${beckenText(t)}</p>${marken(t)}</div></button></article>`;
+    ${leiter(t)}<p class="fakten">${saunaText(t)}<br>${beckenText(t)}</p>${marken(t)}</div></button>${herz(t)}</article>`;
 }
 function zeigeListe() {
   const l = treffer();
@@ -150,7 +162,7 @@ const FARBE = (t) => (t.noe ? "#E0A800" : t.wc[0] !== "nein" ? "#1F6F6B" : "#3E8
 function zeigeKarte() {
   const l = treffer();
   if (!karte || !$("#karte")) {
-    $("#inhalt").innerHTML = `<div class="kartenfeld"><div id="karte"></div></div><div class="legende"><span><i style="--c:#E0A800"></i>NÖ-Card</span><span><i style="--c:#1F6F6B"></i>WellCard</span><span><i style="--c:#3E8FB0"></i>Ohne Karte</span><span id="kartenzahl"></span></div>`;
+    $("#inhalt").innerHTML = `<div class="kartenfeld"><div id="karte"></div></div><div class="legende"><span><i style="--c:#E0A800"></i>NÖ-Card</span><span><i style="--c:#1F6F6B"></i>WellCard</span><span><i style="--c:#3E8FB0"></i>Ohne Karte</span><span><i class="favpunkt"></i>Favorit</span><span id="kartenzahl"></span></div>`;
     if (!window.L) { $("#karte").innerHTML = '<div class="leer">Die Karte konnte nicht geladen werden.</div>'; return; }
     karte = L.map("karte", { zoomControl: false, zoomSnap: 0.25, attributionControl: true }).setView([47.9, 15.6], 7);
     L.control.zoom({ position: "bottomright" }).addTo(karte);
@@ -158,7 +170,7 @@ function zeigeKarte() {
     marker = L.layerGroup().addTo(karte);
   }
   marker.clearLayers();
-  l.forEach((t) => L.marker(t.p, { title: t.n, alt: t.n, icon: L.divIcon({ className: "", html: `<div class="nadel${warDort(t) ? " war" : ""}" style="--c:${FARBE(t)}"></div>`, iconSize: [22, 22], iconAnchor: [11, 24], popupAnchor: [0, -22] }) })
+  l.forEach((t) => L.marker(t.p, { title: t.n, alt: t.n, icon: L.divIcon({ className: "", html: `<div class="nadel${warDort(t) ? " war" : ""}${istFavorit(t) ? " fav" : ""}" style="--c:${FARBE(t)}"></div>`, iconSize: [22, 22], iconAnchor: [11, 24], popupAnchor: [0, -22] }) })
     .bindPopup(`<h3>${esc(t.n)}</h3><div>${esc(t.o)}, ${fahrt(t.m)}</div><div>${saunaText(t)}${t.wt != null ? `, ${preisText(t)}` : ""}</div><button type="button" class="knopf haupt" data-auf="${t.id}">Ansehen</button>`).addTo(marker));
   $("#kartenzahl").textContent = `${l.length} auf der Karte`;
   if (l.length) karte.fitBounds(L.latLngBounds(l.map((t) => t.p)).pad(0.03), { maxZoom: 11, animate: false });
@@ -166,11 +178,12 @@ function zeigeKarte() {
 
 // ---------- Detailseite ----------
 function abhakenHtml(t) {
+  if (!t.noe) return "";
   const d = warDort(t), [von, bis] = zeitraum(t), j = saisonJahr();
-  const titel = t.noe ? "NÖ-Card eingelöst" : `Heuer schon dort gewesen`;
-  const unter = d ? schoen(d) : t.noe ? `Saison ${j}/${String(j + 1).slice(2)}, noch offen` : "Noch nicht abgehakt";
+  const titel = "NÖ-Card eingelöst";
+  const unter = d ? schoen(d) : `Saison ${j}/${String(j + 1).slice(2)}, noch offen`;
   const max = iso(heute()) < bis ? iso(heute()) : bis;
-  return `<button type="button" class="abhaken ${t.noe ? "noe" : ""}" role="checkbox" aria-checked="${!!d}" data-haken="${t.id}"><span class="haken" aria-checked="${!!d}">${HAKEN}</span><span><strong>${titel}</strong><small>${unter}</small></span></button>
+  return `<button type="button" class="abhaken noe" role="checkbox" aria-checked="${!!d}" data-haken="${t.id}"><span class="haken" aria-checked="${!!d}">${HAKEN}</span><span><strong>${titel}</strong><small>${unter}</small></span></button>
     ${d ? `<label class="datum">Anderer Tag <input type="date" value="${d}" min="${von}" max="${max}" data-datum="${t.id}"></label>` : ""}`;
 }
 function sprosse(x, blau) {
@@ -185,31 +198,59 @@ function detailHtml(t) {
     : !t.b ? '<p class="unter">Der Betreiber nennt keine Becken im Saunabereich.</p>'
     : `<p class="unter">${t.b.length} ${t.b.length === 1 ? "Becken" : "Beckenarten"}${t.t === "?" ? ". Ob hier Badekleidung gilt, steht nicht auf der Webseite" : ""}</p><ul class="sprossen">${t.b.map((x) => sprosse(x, true)).join("")}</ul>`;
   const wc = { ja: "WellCard gilt", teil: "WellCard mit Einschränkung", nein: "Keine WellCard" }[t.wc[0]];
-  return `<div class="innen"><div class="zurueck"><button type="button" data-zu><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Zurück</button></div>
+  return `<div class="innen"><div class="zurueck"><button type="button" data-zu><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Zurück</button>${herz(t)}</div>
     ${t.bi.length ? `<div class="galerie">${[...a, ...s].map((b) => `<figure>${bild(b, t)}<figcaption>${b.w === "a" ? "Außen" : WAS[b.w]}</figcaption></figure>`).join("")}</div>
     <p class="nachweis">${frei.map((b) => `Außenfoto: <a href="${esc(b.l)}" target="_blank" rel="noopener">${esc(b.q)}</a>`).join("<br>")}${frei.length && betr ? "<br>" : ""}${betr ? `${frei.length ? "Übrige Fotos" : "Fotos"}: ${esc(host(t.url))}, direkt von der Webseite des Betreibers geladen` : ""}</p>` : ""}
-    <div class="kopfteil"><h2>${esc(t.n)}</h2><p class="ort">${esc(t.o)}, ${LAND[t.l]}</p>${t.x ? `<p class="x">${esc(t.x)}</p>` : ""}${abhakenHtml(t)}</div>
+    <div class="kopfteil"><h2>${esc(t.n)}</h2><p class="ort">${esc(t.o)}, ${LAND[t.l]}</p>${t.x ? `<p class="x">${esc(t.x)}</p>` : ""}${abhakenHtml(t)}<button type="button" class="knopf zurroute" data-zurroute="${t.id}">${planer.drin(t.id) ? "In eurer Route, ansehen" : "In die Route einplanen"}</button></div>
     ${t.h ? `<p class="hinweis">${esc(t.h)}</p>` : ""}
     <dl class="werte"><div><dt>Eintritt mit Sauna</dt><dd>${t.wt != null ? preisText(t) : "Keine Angabe"}${t.tk ? `<small>${esc(t.tk)}</small>` : ""}</dd></div>
       <div><dt>Ab Wien</dt><dd>${fahrt(t.m)}<small>${t.km} km, ohne Verkehr</small></dd></div>
       <div><dt>Saunabar</dt><dd>${t.bar === "ja" ? "Ja" : t.bar === "nein" ? "Nein" : "Keine Angabe"}</dd></div>
       <div><dt>Kleidung</dt><dd>${TEXT[0]}${TEXT[1] || t.ab ? `<small>${[TEXT[1], t.ab ? `Zutritt ${esc(t.ab)}${/Jahre|begleitet/.test(t.ab) ? "" : " Jahren"}` : ""].filter(Boolean).join(". ")}</small>` : ""}</dd></div></dl>
+    ${offenHtml(t)}
     <section><h3>Saunen</h3><p class="unter">${t.sn ? `${t.sn}${t.sg ? " laut Betreiber" : ""}, samt Dampfbädern und Infrarot${t.sg && t.s.length < t.sn ? ". Nicht alle sind einzeln angeführt" : ""}` : "Der Betreiber nennt keine genaue Anzahl"}</p>${t.s.length ? `<ul class="sprossen">${t.s.map((x) => sprosse(x)).join("")}</ul>` : ""}</section>
     <section><h3>Becken im Saunabereich</h3>${becken}</section>
     <section><h3>Eure Karten</h3>
       ${t.noe ? `<div class="kasten noe"><h4>NÖ-Card: ${esc(t.noe[1])}</h4><p>${esc(t.noe[2] || "Einmal pro Saison.")}</p><div class="links"><a class="knopf" ${noeZiel(t)}>${ANDROID ? "In der NÖ-Card-App öffnen" : "NÖ-Card-Eintrag öffnen"}</a>${ANDROID ? `<a class="knopf" href="${noeWeb(t)}" target="_blank" rel="noopener">Eintrag auf der Webseite</a>` : ""}</div></div>` : t.l === "AT" ? '<div class="kasten"><h4>Keine NÖ-Card</h4><p>Nicht im Programm der Niederösterreich-Card.</p></div>' : ""}
-      <div class="kasten"><h4>${wc}</h4><p>${esc(t.wc[1] || "Steht nicht auf der Partnerliste der WellCard.")}</p></div></section>
+      <div class="kasten"><h4>${wc}</h4><p>${esc(t.wc[1] || "Steht nicht auf der Partnerliste der WellCard.")}</p></div>
+      ${t.vc ? `<div class="kasten"><h4>Vitality Club gilt</h4><p>Therme der VAMED Vitality World: mit der VitalityClub-App Punkte sammeln und Gutscheine einlösen, die Mitgliedschaft ist kostenlos.${t.id === "laa" ? " Viele Gutscheine gelten in den Schulferien nicht, zuletzt von 24. Dezember bis 6. Jänner." : " Gutscheine können in den Ferien gesperrt sein, vorher nachfragen."}</p></div>` : ""}</section>
+    ${notizHtml(t)}
     <section><h3>Weiter</h3><div class="links"><a class="knopf haupt" href="https://www.google.com/maps/dir/?api=1&destination=${orte}" target="_blank" rel="noopener">Route starten</a>
       <a class="knopf" href="${esc(t.url)}" target="_blank" rel="noopener">Webseite</a>${t.su ? `<a class="knopf" href="${esc(t.su)}" target="_blank" rel="noopener">Saunabereich</a>` : ""}${t.pu ? `<a class="knopf" href="${esc(t.pu)}" target="_blank" rel="noopener">Preise</a>` : ""}
       <a class="knopf" href="https://www.google.com/maps/search/?api=1&query=${orte}" target="_blank" rel="noopener">${a.length ? "Mehr Fotos" : "Fotos auf Google Maps"}</a></div>
       <p class="fuss">Angaben von den Webseiten der Betreiber, Stand ${STAND}. Preise und Sperrtage vor der Fahrt kurz prüfen.${fremd(t) ? " Umgerechnet zum EZB-Kurs vom 30. Dezember 2026." : ""}</p></section></div>`;
 }
+// Öffnungszeiten der Sauna, gleiche Tage zusammengefasst
+function offenHtml(t) {
+  const z = zeitenVon(t.id), T = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"], h = (m) => `${Math.floor(m / 60) % 24 || (m >= 1440 ? "0" : 0)}:${String(m % 60).padStart(2, "0")}`.replace(/^0:00$/, "24:00");
+  if (!z) return '<section><h3>Öffnungszeiten</h3><p class="unter">Der Betreiber nennt online keine eindeutigen Zeiten für die Sauna.</p></section>';
+  const text = z.w.map((w) => (w ? `${h(w[0])} bis ${h(w[1])}` : "zu")), gr = [];
+  text.forEach((x, i) => { const g = gr[gr.length - 1]; if (g && g.x === x) g.b = i; else gr.push({ a: i, b: i, x }); });
+  const heuteIdx = (heute().getDay() + 6) % 7, zu = (z.zu || []).filter(([, b]) => b >= iso(heute()));
+  return `<section><h3>${z.q === "t" ? "Öffnungszeiten" : "Öffnungszeiten der Sauna"}</h3><ul class="offenzeiten">${gr.map((g) => `<li class="${heuteIdx >= g.a && heuteIdx <= g.b ? "heute" : ""}"><span>${g.a === 0 && g.b === 6 ? "Täglich" : g.a === g.b ? T[g.a] : g.b === g.a + 1 ? `${T[g.a]} und ${T[g.b]}` : `${T[g.a]} bis ${T[g.b]}`}</span><b>${g.x}</b></li>`).join("")}</ul>
+    <p class="unter">${[z.h, zu.map(([a, b]) => (b > "2090" ? `Ab ${schoen(a)} geschlossen.` : `Geschlossen von ${tagMonat(a)} bis ${schoen(b)}.`)).join(" "), { s: "", t: "Zeiten der Therme, die Sauna kann kürzer offen sein.", o: "Nicht vom Betreiber bestätigt, bitte prüfen." }[z.q]].filter(Boolean).map(esc).join(" ")}</p></section>`;
+}
+// Kommentare: je Eintrag ein eigenes Feld, damit sich zwei Handys nicht überschreiben
+let entwurf = {};
+function notizHtml(t) {
+  const l = notizen(t);
+  return `<section class="notizen"><h3>Kommentare</h3>${l.length ? `<ul>${l.map((n) => `<li><p>${esc(n.t)}</p><small>${[n.v, n.z ? new Date(n.z).toLocaleDateString("de-AT", { day: "numeric", month: "long", year: "numeric" }) : ""].filter(Boolean).map(esc).join(", ")}</small><button type="button" data-notizweg="${n.f}" data-id="${t.id}" aria-label="Kommentar löschen"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button></li>`).join("")}</ul>` : `<p class="unter">${code ? "Noch nichts notiert. Ihr seht die Kommentare beide." : "Noch nichts notiert."}</p>`}
+    <textarea id="n-text" rows="3" maxlength="1000" placeholder="Zum Beispiel: Aufguss um 18 Uhr war super, Liegen früh reservieren" aria-label="Neuer Kommentar">${esc(entwurf[t.id] || "")}</textarea>
+    <div class="notizfuss"><input id="n-name" value="${esc(merk.lies("name", ""))}" placeholder="Dein Name" aria-label="Dein Name" maxlength="30" autocomplete="off"><button type="button" class="knopf haupt" data-notizneu="${t.id}">Speichern</button></div></section>`;
+}
+function notizNeu(id) {
+  const text = $("#n-text").value.trim(), name = $("#n-name").value.trim(); if (!text) { $("#n-text").focus(); return; }
+  merk.setz("name", name); delete entwurf[id]; const z = Date.now(); document.activeElement?.blur();
+  setze(id, `k_${z.toString(36)}${Math.random().toString(36).slice(2, 5)}`, { t: text, v: name, z }); melde("Kommentar gespeichert");
+}
 function zeigeDetail(id) {
   const t = NACH[id], d = $("#detail");
   if (!t) { d.hidden = true; d.innerHTML = ""; document.body.style.overflow = ""; $("#app").inert = false; return; }
   const neu = d.dataset.id !== id || d.hidden, y = d.scrollTop, g = $(".galerie", d)?.scrollLeft || 0;
+  const fx = neu ? null : document.activeElement, tippt = fx && (fx.id === "n-text" || fx.id === "n-name") ? [fx.id, fx.value, fx.selectionStart, fx.selectionEnd] : null;
   d.innerHTML = detailHtml(t); d.dataset.id = id; d.hidden = false; document.body.style.overflow = "hidden"; $("#app").inert = true;
   if (neu) { d.scrollTop = 0; $("[data-zu]", d).focus({ preventScroll: true }); } else { d.scrollTop = y; if ($(".galerie", d)) $(".galerie", d).scrollLeft = g; }
+  if (tippt) { const e = $(`#${tippt[0]}`); e.value = tippt[1]; e.focus({ preventScroll: true }); e.setSelectionRange(tippt[2], tippt[3]); }
 }
 const route = () => { const m = location.hash.match(/^#t=([\w-]+)/); zeigeDetail(m ? m[1] : null); };
 
@@ -226,8 +267,8 @@ function setze(id, feld, wert) {
 }
 function umschalten(id) {
   const t = NACH[id], d = warDort(t);
-  setze(id, feldVon(t), d ? null : iso(heute()));
-  melde(d ? `Häkchen bei ${t.n} entfernt` : t.noe ? `NÖ-Card bei ${t.n} eingelöst` : `${t.n} abgehakt`);
+  setze(id, feldVon(), d ? null : iso(heute()));
+  melde(d ? `Häkchen bei ${t.n} entfernt` : `NÖ-Card bei ${t.n} eingelöst`);
 }
 function zeigeStand() {
   const [k, t] = { lokal: ["", "Nur auf diesem Gerät"], verbinde: ["", "Verbinde"], an: ["an", "Gemeinsam"], offline: ["", "Offline, wird nachgeholt"], regel: ["fehler", "Nicht freigeschaltet"] }[stand];
@@ -302,6 +343,11 @@ let intern = false;
 document.addEventListener("click", async (e) => {
   const z = (s) => e.target.closest(s); let b;
   if ((b = z("[data-haken]"))) return umschalten(b.dataset.haken);
+  if ((b = z("[data-fav]"))) { const i = b.dataset.fav, an = !istFavorit(NACH[i]); setze(i, "fav", an || null); return melde(an ? `${NACH[i].n} ist jetzt Favorit` : `${NACH[i].n} ist kein Favorit mehr`); }
+  if ((b = z("[data-notizneu]"))) return notizNeu(b.dataset.notizneu);
+  if ((b = z("[data-notizweg]"))) { if (b.dataset.sicher) { setze(b.dataset.id, b.dataset.notizweg, null); return melde("Kommentar gelöscht"); } b.dataset.sicher = "1"; b.textContent = "Löschen?"; return; }
+  if ((b = z("[data-zurroute]"))) { const i = b.dataset.zurroute; if (planer.drin(i)) { ansicht = "route"; merk.setz("ansicht", ansicht); history.replaceState(null, "", location.pathname); intern = false; route(); zeichne(); scrollTo(0, 0); return; } return planer.dazu(i); }
+  if ((b = z("[data-r]"))) return planer.klick(b);
   if ((b = z("[data-auf]"))) { intern = true; location.hash = `t=${b.dataset.auf}`; return; }
   if (z("[data-zu]")) { if (intern) history.back(); else { history.replaceState(null, "", location.pathname); route(); } return; }
   if ((b = z("[data-ansicht]"))) { ansicht = b.dataset.ansicht; merk.setz("ansicht", ansicht); zeichne(); scrollTo(0, 0); return; }
@@ -320,6 +366,9 @@ function geaendert() { merk.setz("filter", filter); filterWerte(); zeichne(); }
 document.addEventListener("input", (e) => {
   const t = e.target;
   if (t.id === "suche") { suche = t.value; zeichne(); }
+  if (t.id === "n-text") entwurf[$("#detail").dataset.id] = t.value;
+  if (t.id === "n-name") merk.setz("name", t.value.trim());
+  planer.eingabe(t);
   if (t.id === "f-max") { filter.max = +t.value; filterWerte(); }
   if (t.id === "f-preis") { filter.preis = +t.value; filterWerte(); }
   if (t.id === "f-saunen") { filter.saunen = +t.value; filterWerte(); }
@@ -328,7 +377,8 @@ document.addEventListener("change", (e) => {
   const t = e.target;
   if (t.id === "sort") { filter.sort = t.value; geaendert(); }
   if (/^f-/.test(t.id)) geaendert();
-  if (t.dataset.datum && t.value && t.checkValidity()) setze(t.dataset.datum, feldVon(NACH[t.dataset.datum]), t.value);
+  if (/^r-/.test(t.id)) planer.geaendert(t);
+  if (t.dataset.datum && t.value && t.checkValidity()) setze(t.dataset.datum, feldVon(), t.value);
 });
 // Fotos, die sich nicht laden lassen, verschwinden samt Rahmen
 document.addEventListener("error", (e) => {
@@ -350,6 +400,8 @@ function einladungPruefen() {
   if (m[1] !== code) { code = m[1]; merk.setz("code", code); if (leitung) { location.reload(); return true; } melde("Gemeinsamer Stand ist eingerichtet"); verbinden(); }
   return true;
 }
+const planer = routenplaner({ $, esc, fahrt, merk, melde, setze, zeichne, oeffneBlatt, blatt, hatWarm, istFavorit, noeGilt, THERMEN, NACH, LAND,
+  besuche: () => besuche, saison: (d) => saisonJahr(d ? ausIso(d) : heute()), stempel: () => JSON.stringify(Object.entries(besuche).filter(([i]) => i !== "_route").map(([i, b]) => [i, b.fav, Object.keys(b).filter((f) => /^n\d/.test(f) && b[f])])) });
 zeichne();
 if (!einladungPruefen()) { route(); verbinden(); }
 if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
